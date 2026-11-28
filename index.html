@@ -111,7 +111,7 @@ const T={
  en:{hello:n=>'Hello, '+n,streak:'day streak',xp:'XP',today:"Today's lesson",start:'Start lesson',again:'Do it again',done:'Completed',preview:'Preview',min:'min',
   cardsDue:'Cards to review',noCards:'No cards due today.',review:'Review',cardsN:n=>n+(n===1?' card':' cards'),thisWeek:'This week',everyone:'The class',past:'Earlier lessons',
   nolesson:'No lesson yet. The first one is on its way.',loading:'Loading...',cant:'Cannot reach the lessons yet. Check your connection.',
-  catchTitle:'To catch up',catchNote:'Lessons you have not finished yet. Do them whenever you can.',catchAll:'Show all',resumeBtn:'Resume',pauseTitle:'Review week',pauseNote:'No new lessons this week. Use it to catch up on lessons, readings, songs and phrasal verbs you missed, and do the daily quiz.',quizTitle:'Daily quiz',quizNote:'20 random questions from everything we have studied. If you stop halfway, nothing is saved.',quizStart:'Start quiz',quizBuilding:'Preparing the quiz...',quizFail:'Not enough questions yet.',quizName:'Daily quiz',cont:'Continue',resumed:'Resumed where you left off.',restart:'Start over',check:'Check',correct:'Correct!',notQuite:'Not quite.',answer:'Answer: ',reset:'Reset',finish:'Lesson complete',
+  practiceTitle:'Extra practice',practiceNote:'Review what we have done so far. Pick a week, or mix everything. Not saved, no points.',practiceAll:'Everything, mixed',practiceName:'Extra practice',reviewN:n=>'Review '+n,nextN:n=>'Next '+n,cardsLeft:n=>n+' left',cardsGroups:'Cards are reviewed in groups of 10. Progress is saved after every card.',catchTitle:'To catch up',catchNote:'Lessons you have not finished yet. Do them whenever you can.',catchAll:'Show all',resumeBtn:'Resume',pauseTitle:'Review week',pauseNote:'No new lessons this week. Use it to catch up on lessons, readings, songs and phrasal verbs you missed, and do the daily quiz.',quizTitle:'Daily quiz',quizNote:'20 random questions from everything we have studied. If you stop halfway, nothing is saved.',quizStart:'Start quiz',quizBuilding:'Preparing the quiz...',quizFail:'Not enough questions yet.',quizName:'Daily quiz',cont:'Continue',resumed:'Resumed where you left off.',restart:'Start over',check:'Check',correct:'Correct!',notQuite:'Not quite.',answer:'Answer: ',reset:'Reset',finish:'Lesson complete',
   score:(a,b)=>'You scored '+a+' out of '+b,gained:n=>'+'+n+' XP',home:'Back home',
   who:'Who is learning?',name:'Name',pin:'4-digit PIN',enter:'Enter',newNote:'New name? Choose a PIN and your profile is created.',
   wrongPin:'That PIN does not match this name.',badPin:'Use exactly 4 digits.',badName:'Please type a name.',switch:'Switch learner',
@@ -122,7 +122,7 @@ const T={
  it:{hello:n=>'Ciao, '+n,streak:'giorni di fila',xp:'XP',today:'Lezione di oggi',start:'Inizia la lezione',again:'Rifai',done:'Completata',preview:'Anteprima',min:'min',
   cardsDue:'Carte da ripassare',noCards:'Nessuna carta da ripassare oggi.',review:'Ripassa',cardsN:n=>n+(n===1?' carta':' carte'),thisWeek:'Questa settimana',everyone:'La classe',past:'Lezioni precedenti',
   nolesson:'Ancora nessuna lezione. La prima sta arrivando.',loading:'Caricamento...',cant:'Impossibile raggiungere le lezioni. Controlla la connessione.',
-  catchTitle:'Da recuperare',catchNote:'Lezioni che non hai ancora finito. Falle quando puoi.',catchAll:'Mostra tutte',resumeBtn:'Riprendi',pauseTitle:'Settimana di ripasso',pauseNote:'Questa settimana non ci sono lezioni nuove. Usala per recuperare lezioni, letture, canzoni e phrasal verbs che ti sono sfuggiti, e fai il quiz del giorno.',quizTitle:'Quiz del giorno',quizNote:'20 domande a caso su tutto quello che abbiamo studiato. Se ti fermi a metà, non viene salvato niente.',quizStart:'Inizia il quiz',quizBuilding:'Preparo il quiz...',quizFail:'Non ci sono ancora abbastanza domande.',quizName:'Quiz del giorno',cont:'Continua',resumed:'Ripresa da dove eri rimasto.',restart:'Ricomincia',check:'Controlla',correct:'Giusto!',notQuite:'Non proprio.',answer:'Risposta: ',reset:'Azzera',finish:'Lezione completata',
+  practiceTitle:'Ripasso extra',practiceNote:'Ripassa quello che abbiamo fatto finora. Scegli una settimana, oppure tutto mescolato. Non viene salvato, niente punti.',practiceAll:'Tutto mescolato',practiceName:'Ripasso extra',reviewN:n=>'Ripassa '+n,nextN:n=>'Prossime '+n,cardsLeft:n=>n+' rimaste',cardsGroups:'Le carte si ripassano a gruppi di 10. I progressi si salvano dopo ogni carta.',catchTitle:'Da recuperare',catchNote:'Lezioni che non hai ancora finito. Falle quando puoi.',catchAll:'Mostra tutte',resumeBtn:'Riprendi',pauseTitle:'Settimana di ripasso',pauseNote:'Questa settimana non ci sono lezioni nuove. Usala per recuperare lezioni, letture, canzoni e phrasal verbs che ti sono sfuggiti, e fai il quiz del giorno.',quizTitle:'Quiz del giorno',quizNote:'20 domande a caso su tutto quello che abbiamo studiato. Se ti fermi a metà, non viene salvato niente.',quizStart:'Inizia il quiz',quizBuilding:'Preparo il quiz...',quizFail:'Non ci sono ancora abbastanza domande.',quizName:'Quiz del giorno',cont:'Continua',resumed:'Ripresa da dove eri rimasto.',restart:'Ricomincia',check:'Controlla',correct:'Giusto!',notQuite:'Non proprio.',answer:'Risposta: ',reset:'Azzera',finish:'Lezione completata',
   score:(a,b)=>'Hai fatto '+a+' su '+b,gained:n=>'+'+n+' XP',home:'Torna alla home',
   who:'Chi studia?',name:'Nome',pin:'PIN di 4 cifre',enter:'Entra',newNote:'Nome nuovo? Scegli un PIN e il profilo viene creato.',
   wrongPin:'Il PIN non corrisponde a questo nome.',badPin:'Usa esattamente 4 cifre.',badName:'Scrivi un nome.',switch:'Cambia utente',
@@ -286,26 +286,36 @@ function catchUp(){
     .sort((a,b)=>((b.week||b.id)+(b.order||0))<((a.week||a.id)+(a.order||0))?-1:1);
 }
 function rng(seed){let a=0;for(const c of seed)a=(a*31+c.charCodeAt(0))>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
-async function startQuiz(){
-  const td=todayStr(),n=(S.pause&&S.pause.quizSize)||20;
+async function loadPool(){
+  if(S.pool)return S.pool;
+  const td=todayStr();
+  const src=S.lessons.filter(l=>!l.kind||l.kind==='phrasal').filter(l=>(l.kind?l.week:l.id)<=td).filter(l=>!/^listening/i.test(l.title||''));
+  const all=await Promise.all(src.map(l=>fetch('lessons/'+l.id+'.json').then(r=>r.ok?r.json():null).catch(()=>null)));
+  S.pool=all.map((f,i)=>({week:src[i].kind?src[i].week:addDays(src[i].id,-dow(src[i].id)),steps:f?(f.steps||[]).filter(x=>(x.type==='mcq'||x.type==='fill'||x.type==='order')&&!x.audio&&!/\b(dialogue|text|passage|story|conversation|paragraph|email|audio)\b/i.test(x.q||'')):[]})).filter(x=>x.steps.length);
+  return S.pool;
+}
+async function startQuiz(opt){
+  opt=opt||{};
+  const td=todayStr(),n=opt.n||(S.pause&&S.pause.quizSize)||20;
   S.quizBusy=true;render();
   try{
-    if(!S.pool){
-      const src=S.lessons.filter(l=>!l.kind||l.kind==='phrasal').filter(l=>(l.kind?l.week:l.id)<=td).filter(l=>!/^listening/i.test(l.title||''));
-      const all=await Promise.all(src.map(l=>fetch('lessons/'+l.id+'.json').then(r=>r.ok?r.json():null).catch(()=>null)));
-      S.pool=all.map((f,i)=>f?(f.steps||[]).filter(x=>(x.type==='mcq'||x.type==='fill'||x.type==='order')&&!x.audio&&!/\b(dialogue|text|passage|story|conversation|paragraph|email|audio)\b/i.test(x.q||'')):[]).filter(a=>a.length);
-    }
-    const rnd=rng(td+':'+S.me);
-    const pools=S.pool.map(a=>{const c=[...a];for(let i=c.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[c[i],c[j]]=[c[j],c[i]];}return c;});
+    const pool=(await loadPool()).filter(x=>!opt.week||x.week===opt.week);
+    const rnd=opt.practice?Math.random:rng(td+':'+S.me);
+    const pools=pool.map(x=>{const c=[...x.steps];for(let i=c.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[c[i],c[j]]=[c[j],c[i]];}return c;});
     for(let i=pools.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[pools[i],pools[j]]=[pools[j],pools[i]];}
     const steps=[];
     for(let k=0;steps.length<n&&pools.some(a=>a.length>k);k++)for(const a of pools){if(a.length>k&&steps.length<n)steps.push(a[k]);}
     for(let i=steps.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[steps[i],steps[j]]=[steps[j],steps[i]];}
     if(steps.length<5){S.quizBusy=false;S.quizFail=true;render();return;}
-    S.run={kind:'lesson',quiz:true,lesson:{id:'quiz-'+td,title:t().quizName,title_it:'Quiz del giorno',minutes:15,cards:[]},steps,i:0,correct:0,total:steps.length,st:{},finished:false};
+    S.run={kind:'lesson',quiz:true,practice:!!opt.practice,lesson:{id:(opt.practice?'practice-':'quiz-')+td,title:opt.practice?t().practiceName:t().quizName,title_it:opt.practice?'Esercizi di ripasso':'Quiz del giorno',minutes:15,cards:[]},steps,i:0,correct:0,total:steps.length,st:{},finished:false};
     S.quizBusy=false;S.view='lesson';render();
   }catch(e){S.quizBusy=false;S.quizFail=true;render();}
 }
+function practiceWeeks(){
+  const td=todayStr();
+  return [...new Set(S.lessons.filter(l=>(!l.kind||l.kind==='phrasal')&&!/^listening/i.test(l.title||'')&&(l.kind?l.week:l.id)<=td).map(l=>l.kind?l.week:addDays(l.id,-dow(l.id))))].sort().reverse();
+}
+const wlabel=ws=>{const f=d=>new Date(d+'T12:00:00Z').toLocaleDateString(S.lang==='it'?'it-IT':'en-GB',{day:'numeric',month:'short',timeZone:'UTC'});return f(ws)+' - '+f(addDays(ws,6));};
 function todaysLesson(){
   const v=visibleLessons();const td=todayStr();
   return v.find(l=>l.id===td)||[...v].reverse().find(l=>!l.future)||v.find(l=>l.future)||null;
@@ -390,7 +400,11 @@ function homeView(){
         h('p',{class:'muted small'},t().quizNote),
         qd?h('p',{class:'small muted'},t().score(qd.best!=null?qd.best:qd.score,qd.total)):null,
         S.quizFail?h('p',{class:'err small'},t().quizFail):null,
-        h('button',{class:'primary',disabled:!!S.quizBusy||!S.loadedL,onclick:()=>{S.quizFail=false;startQuiz();}},S.quizBusy?t().quizBuilding:(qd?t().again:t().quizStart))));
+        h('button',{class:'primary',disabled:!!S.quizBusy||!S.loadedL,onclick:()=>{S.quizFail=false;startQuiz();}},S.quizBusy?t().quizBuilding:(qd?t().again:t().quizStart))),
+      h('div',{class:'card'},h('span',{class:'label'},t().practiceTitle),h('p',{class:'muted small'},t().practiceNote),
+        h('div',{class:'chips'},
+          h('button',{class:'pill',disabled:!!S.quizBusy,onclick:()=>startQuiz({practice:true})},t().practiceAll),
+          practiceWeeks().map(w=>h('button',{class:'pill',disabled:!!S.quizBusy,onclick:()=>startQuiz({practice:true,week:w,n:15})},wlabel(w))))));
   }else wrap.append(lc);
 
   /* weekly readings and songs */
@@ -430,7 +444,8 @@ function homeView(){
   const due=dueCards();
   wrap.append(h('div',{class:'card'},
     h('div',{class:'top'},h('div',null,h('span',{class:'label'},t().cardsDue),h('p',null,due.length?t().cardsN(due.length):t().noCards)),
-    due.length?h('button',{class:'primary',onclick:()=>startReview(due)},t().review):null)));
+    due.length?h('button',{class:'primary',onclick:()=>startReview(due)},t().reviewN(Math.min(10,due.length))):null),
+    due.length>10?h('p',{class:'small muted'},t().cardsGroups):null));
 
   /* class */
   const ppl=Object.entries(S.people).map(([k,v])=>({k,...v})).sort((a,b)=>(b.xp||0)-(a.xp||0));
@@ -499,7 +514,7 @@ async function startLesson(L){
   }catch(e){S.cant=true;render();}
 }
 function startReview(keys){
-  S.run={kind:'review',queue:[...keys],i:0,shown:false,got:0,requeued:{},finished:false};
+  S.run={kind:'review',queue:keys.slice(0,10),i:0,shown:false,got:0,requeued:{},finished:false};
   S.view='review';render();
 }
 function leave(){stopSpeech();S.run=null;S.view='home';render();}
@@ -666,6 +681,7 @@ function viewOrder(s){
 }
 function finishLesson(){
   const r=S.run,p=S.prog,L=r.lesson,td=todayStr();
+  if(r.practice){markDay(p,td);r.gain=0;r.added=0;r.finished=true;saveProg();renderRun();window.scrollTo(0,0);return;}
   const first=!(p.done&&p.done[L.id]);
   let gain=0;
   if(first){gain=r.quiz?r.correct*5+(r.total>0&&r.correct===r.total?10:0):r.correct*10+(r.total>0&&r.correct===r.total?20:0);p.xp=(p.xp||0)+gain;}
@@ -698,7 +714,8 @@ function renderReview(){
   if(r.finished){
     shell(1,h('div',{class:'card center'},h('h1',null,t().reviewDone),
       h('p',{class:'tag gold',style:'align-self:center'},t().gained(r.got*2)),
-      h('button',{class:'primary',onclick:leave},t().home)));
+      (()=>{const left=dueCards();return left.length?h('div',{class:'row'},h('button',{class:'primary',onclick:()=>startReview(left)},t().nextN(Math.min(10,left.length))),h('span',{class:'small muted'},t().cardsLeft(left.length))):null;})(),
+      h('button',{class:dueCards().length?'pill':'primary',onclick:leave},t().home)));
     return;
   }
   const key=r.queue[r.i],c=S.prog.cards[key];
@@ -720,7 +737,8 @@ function rate(key,ok){
   if(ok){c.box=Math.min((c.box||0)+1,4);c.due=addDays(td,INTERVALS[c.box]);r.got++;S.prog.xp=(S.prog.xp||0)+2;}
   else{c.box=0;c.due=addDays(td,1);if(!r.requeued[key]){r.requeued[key]=true;r.queue.push(key);}}
   r.i++;r.shown=false;
-  if(r.i>=r.queue.length){r.finished=true;markDay(S.prog,td);saveProg();}
+  markDay(S.prog,td);saveProg();
+  if(r.i>=r.queue.length){r.finished=true;}
   renderReview();
 }
 
