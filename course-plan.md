@@ -4,7 +4,7 @@ File di lavoro dell'insegnante (Claude). Lo legge e lo aggiorna ogni notte l'att
 
 ## 1. Regole del piano
 
-- PAUSA (admin, 19 novembre): dal 23 novembre al 6 dicembre (due settimane, prolungata il 28 novembre) NON si crea nessun file (vedi sezione 3 e sezione 6). Se domani e' dentro questa pausa, l'attivita' notturna non fa nulla e lo scrive nel riepilogo.
+- PAUSA (admin, 19 novembre): dal 23 novembre al 13 dicembre (tre settimane, prolungata il 28 novembre e il 6 dicembre) NON si crea nessun file (vedi sezione 3 e sezione 6). Se domani e' dentro questa pausa, l'attivita' notturna non fa nulla e lo scrive nel riepilogo.
 
 - PRIORITA' (admin, 15 novembre): la sezione 8 (reading piu' lunghi e interessanti, domande di comprensione difficili) PREVALE sulle istruzioni generiche della procedura notturna per i reading, i listening, le canzoni e le verifiche: dove la procedura dice 10-12 battute, 8 esercizi, 15 minuti, vale la sezione 8.
 - Il piano della settimana (sezione 3) decide gli argomenti. Se manca, usa l'ordine di default della sezione 4 e salta quelli già nel registro (sezione 5).
@@ -72,22 +72,22 @@ REGOLA DELLA SETTIMANA (admin, 15 novembre): in ogni lezione di grammatica il bl
 - Phrasal verbs della settimana 16-22: dieci nuovi (sezione 7).
 - Canzoni: coppia da confermare dall'admin (songs-queue.json). Se non ha ancora confermato, e' in coda la coppia proposta da Claude.
 
-### Settimane 23 novembre - 6 dicembre: DUE SETTIMANE DI PAUSA (deciso dall'admin il 19 novembre, prolungata il 28 novembre perche' erano in viaggio)
+### Settimane 23 novembre - 13 dicembre: TRE SETTIMANE DI PAUSA (deciso dall'admin il 19 novembre, prolungata il 28 novembre perche' erano in viaggio e di nuovo il 6 dicembre)
 
-- NESSUNA lezione nuova, nessun reading, nessuna canzone, nessun phrasal verbs, nessuna voce nuova in topics.json per questi giorni. Le notti da domenica 22 novembre a sabato 5 dicembre l'attivita' NON crea file (domani e' dentro la pausa: salta tutti i punti 2, 3, 3b, 3c, 3d e riassumi "pausa").
+- NESSUNA lezione nuova, nessun reading, nessuna canzone, nessun phrasal verbs, nessuna voce nuova in topics.json per questi giorni. Le notti da domenica 22 novembre a sabato 12 dicembre l'attivita' NON crea file (domani e' dentro la pausa: salta tutti i punti 2, 3, 3b, 3c, 3d e riassumi "pausa").
 - Cosa fa l'app (gia' pronta, configurata da pause.json nella root): ogni giorno un quiz casuale di 20 domande da tutti gli argomenti passati, senza tenere traccia se non si completa; sezione "Da recuperare" con lezioni, reading, canzoni e phrasal verbs non fatti, e il consiglio di recuperarli.
-- Il piano normale riprende lunedi' 7 dicembre: la notte di domenica 6 dicembre l'attivita' crea lezione, reading, canzoni e phrasal verbs della settimana 30 nov - 6 dic.
-- Il piano gia' scritto e' stato spostato di due settimane (sezione sotto). Canzoni (songs-queue.json) e phrasal verbs (sezione 7) slittano di due settimane.
+- Il piano normale riprende lunedi' 14 dicembre: la notte di domenica 13 dicembre l'attivita' crea lezione, reading, canzoni e phrasal verbs della settimana 14-20 dic.
+- Il piano gia' scritto e' stato spostato di tre settimane (sezione sotto). Canzoni (songs-queue.json) e phrasal verbs (sezione 7) slittano di tre settimane.
 
-### Settimana 7-13 dicembre (bozza di Claude, spostata di due settimane per la pausa; da rivedere)
+### Settimana 14-20 dicembre (bozza di Claude, spostata di tre settimane per la pausa; da rivedere)
 
-- Lun 7 dic, grammatica: FUTURO: will contro going to (previsioni, promesse, offerte, piani gia' decisi; present continuous per gli appuntamenti) + a / an e the (prima menzione, cosa chiara, tipo contro uno specifico; sezione 4). Ripasso a rotazione di tutti i tempi.
-- Mar 8 dic, grammatica: COMPARATIVI E SUPERLATIVI (-er/-est, more/most, as...as, than) + countable e uncountable 2 (advice, information, news, luggage, weather...; nomi con due significati). Ripasso a rotazione dei tempi.
-- Mer 9 dic, listening: situazione diversa dalle precedenti (per esempio fare un piano per il weekend o un consiglio a un amico); present perfect, past simple e futuro.
-- Gio 10 dic, grammatica: VERBI MODALI (can / can't / could, must / mustn't, have to / don't have to, should) + richiamo di present perfect simple e continuous. Ripasso a rotazione dei tempi.
-- Ven 11 dic, writing: un'email con consigli e progetti (modali, will, going to, tempi passati).
-- Sab 12 dic: verifica da 20 punti con la scelta del tempo al centro (regola della sezione 2). Dom 13 dic: ripasso.
-- Phrasal verbs: come proposta nella sezione 7 (lista del 7 dicembre).
+- Lun 14 dic, grammatica: FUTURO: will contro going to (previsioni, promesse, offerte, piani gia' decisi; present continuous per gli appuntamenti) + a / an e the (prima menzione, cosa chiara, tipo contro uno specifico; sezione 4). Ripasso a rotazione di tutti i tempi.
+- Mar 15 dic, grammatica: COMPARATIVI E SUPERLATIVI (-er/-est, more/most, as...as, than) + countable e uncountable 2 (advice, information, news, luggage, weather...; nomi con due significati). Ripasso a rotazione dei tempi.
+- Mer 16 dic, listening: situazione diversa dalle precedenti (per esempio fare un piano per il weekend o un consiglio a un amico); present perfect, past simple e futuro.
+- Gio 17 dic, grammatica: VERBI MODALI (can / can't / could, must / mustn't, have to / don't have to, should) + richiamo di present perfect simple e continuous. Ripasso a rotazione dei tempi.
+- Ven 18 dic, writing: un'email con consigli e progetti (modali, will, going to, tempi passati).
+- Sab 19 dic: verifica da 20 punti con la scelta del tempo al centro (regola della sezione 2). Dom 20 dic: ripasso.
+- Phrasal verbs: come proposta nella sezione 7 (lista del 14 dicembre).
 
 ## 4. Linee guida di contenuto per argomento
 
@@ -277,6 +277,8 @@ Reading già fatti: aeroporto, ristorante, indicazioni, hotel, shopping per vest
 
 - 2026-11-28: l'admin prolunga la pausa di una settimana (erano in viaggio): pausa dal 23 novembre al 6 dicembre. Nessun file nuovo fino a sabato 5 dicembre notte; il piano riprende lunedi' 7 dicembre. Nell'app: ripasso extra per settimana, quiz del giorno, "Da recuperare", carte a gruppi di 10.
 
+- 2026-12-06: l'admin prolunga ancora la pausa di una settimana: pausa dal 23 novembre al 13 dicembre. Nessun file nuovo fino a sabato 12 dicembre notte; il piano riprende lunedi' 14 dicembre. Nella notte di domenica 6 dicembre NON creare la lezione di lunedi' 7 dicembre.
+
 ## 7. Phrasal verbs della settimana (nuova sezione dal 9 novembre)
 
 Ogni settimana, la domenica notte (quando domani e' lunedi), insieme a reading e canzoni si crea UN file lessons/phrasal-<lunedi della settimana>.json di tipo kind:"phrasal", che nell'app compare nella sezione "Phrasal verbs della settimana". Modello esatto: lessons/phrasal-2026-11-09.json.
@@ -293,9 +295,9 @@ Verbi gia' fatti:
 
 Proposta per le prossime settimane (da rivedere nel weekend, modificabile):
 - 16 novembre: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down.
-- 23 e 30 novembre: PAUSA, nessun phrasal verb.
-- 7 dicembre: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down.
-- 14 dicembre: take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on.
+- 23 e 30 novembre, 7 dicembre: PAUSA, nessun phrasal verb.
+- 14 dicembre: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down.
+- 21 dicembre: take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on.
 
 ## 8. Standard di qualita' di reading e domande di comprensione (richiesta dell'admin, 15 novembre)
 
