@@ -1,0 +1,596 @@
+{
+ "title": "Future: will and going to + a / an and the",
+ "title_it": "Futuro: will e going to + a / an e the",
+ "goal": "Choose between will, going to and the present continuous for the future, use a / an and the, and refresh all the tenses after the break.",
+ "goal_it": "Scegliere tra will, going to e present continuous per il futuro, usare a / an e the e rinfrescare tutti i tempi dopo la pausa.",
+ "minutes": 30,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "The future with will",
+   "title_it": "Il futuro con will",
+   "en": [
+    "Welcome back. We start again with the future. will + base verb is the same for every person: I will help, she will help. In speech we usually say I'll, you'll, it'll. Negative: won't (will not).",
+    "Use will for a decision made now, at the moment of speaking (The phone is ringing. I'll get it), for offers and promises (I'll carry your bag. I won't tell anyone), and for predictions that are your opinion, often after I think, I'm sure, probably (I think you'll like the film).",
+    "Question: will + subject + base verb. Will you be at home tonight? Yes, I will. / No, I won't. For an offer or a suggestion with I or we, British English often uses Shall: Shall I open the window?"
+   ],
+   "it": [
+    "Bentornati. Si riparte dal futuro. will + verbo base è uguale per tutte le persone: I will help, she will help. Nel parlato si dice di solito I'll, you'll, it'll. Negativa: won't (will not).",
+    "Will si usa per una decisione presa adesso, mentre si parla (The phone is ringing. I'll get it), per offerte e promesse (I'll carry your bag. I won't tell anyone) e per previsioni che sono una tua opinione, spesso dopo I think, I'm sure, probably (I think you'll like the film).",
+    "Domanda: will + soggetto + verbo base. Will you be at home tonight? Yes, I will. / No, I won't. Per un'offerta o una proposta con I o we, in inglese britannico si usa spesso Shall: Shall I open the window?"
+   ],
+   "table": {
+    "head": [
+     "Use",
+     "Example"
+    ],
+    "rows": [
+     [
+      "decision now",
+      "I'm thirsty. I'll have some water."
+     ],
+     [
+      "offer / promise",
+      "I'll help you. I won't be late."
+     ],
+     [
+      "prediction (opinion)",
+      "I think it'll be a good year."
+     ],
+     [
+      "question",
+      "Will they come on Friday?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Don't worry, I'll phone you tonight.",
+     "it": "Non preoccuparti, ti chiamo stasera."
+    },
+    {
+     "en": "She probably won't come to the party.",
+     "it": "Probabilmente non verrà alla festa."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Going to and present continuous",
+   "title_it": "Going to e present continuous",
+   "en": [
+    "be going to + base verb: a plan you decided before speaking (I've saved some money. I'm going to visit Lisbon) and a prediction from something you can see now (Look at those clouds. It's going to rain). Negative: I'm not going to stay. Question: Are you going to stay?",
+    "Present continuous for the future: an arrangement, fixed with another person, a place or a time, often already in your diary (I'm meeting Sara at seven. We're flying on Friday).",
+    "Quick choice. Did you decide before now? going to. Is it arranged, with a time or a person? present continuous (going to is often possible too). Are you deciding now, offering or giving an opinion? will. Careful: in English we do not use the present simple for personal plans: 'Tomorrow I go to the gym' is wrong."
+   ],
+   "it": [
+    "be going to + verbo base: un piano deciso prima di parlare (I've saved some money. I'm going to visit Lisbon) e una previsione basata su qualcosa che si vede ora (Look at those clouds. It's going to rain). Negativa: I'm not going to stay. Domanda: Are you going to stay?",
+    "Present continuous per il futuro: un appuntamento già organizzato, con una persona, un luogo o un orario, spesso già in agenda (I'm meeting Sara at seven. We're flying on Friday).",
+    "Scelta veloce. Hai deciso prima di adesso? going to. È organizzato, con un orario o una persona? present continuous (spesso va bene anche going to). Decidi ora, offri o dai un'opinione? will. Attenzione: per i piani personali l'inglese non usa il present simple: 'Tomorrow I go to the gym' è sbagliato."
+   ],
+   "table": {
+    "head": [
+     "Situation",
+     "Form",
+     "Example"
+    ],
+    "rows": [
+     [
+      "plan already decided",
+      "going to",
+      "We're going to paint the kitchen."
+     ],
+     [
+      "evidence now",
+      "going to",
+      "Careful, you're going to fall!"
+     ],
+     [
+      "arrangement",
+      "present continuous",
+      "I'm seeing the dentist on Monday."
+     ],
+     [
+      "decision now",
+      "will",
+      "There's no bread. I'll buy some."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Are you doing anything on Saturday?",
+     "it": "Fai qualcosa sabato?"
+    },
+    {
+     "en": "He's going to learn to cook.",
+     "it": "Ha intenzione di imparare a cucinare."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "a / an and the",
+   "title_it": "a / an e the",
+   "en": [
+    "a / an goes with a singular countable noun when we mention it for the first time, or when it is one of many and it does not matter which one: I need a pen. an goes before a vowel sound: an apple, an hour, but a university, a European city.",
+    "the is used when both people know which one: we mentioned it before (I bought a coat and a hat. The coat is blue), there is only one (the sun), or the situation makes it clear (Can you close the door? I'm going to the bank).",
+    "Use a / an for jobs (She's a nurse) and for 'per' (twice a week, two pounds a kilo). Plural and uncountable nouns in general take no article: I like dogs. Water is important."
+   ],
+   "it": [
+    "a / an si usa con un nome numerabile singolare quando lo nominiamo per la prima volta, o quando è uno fra tanti e non importa quale: I need a pen. an va davanti a un suono vocalico: an apple, an hour, ma a university, a European city.",
+    "the si usa quando entrambi sanno quale: l'abbiamo già nominato (I bought a coat and a hat. The coat is blue), ce n'è uno solo (the sun), o la situazione lo rende chiaro (Can you close the door? I'm going to the bank).",
+    "a / an si usa per i mestieri (She's a nurse) e nel senso di 'a, al' (twice a week, two pounds a kilo). I plurali e i nomi non numerabili in senso generale non vogliono l'articolo: I like dogs. Water is important."
+   ],
+   "table": {
+    "head": [
+     "a / an (which one is not clear yet)",
+     "the (we know which one)"
+    ],
+    "rows": [
+     [
+      "I'd like a room.",
+      "The room is on the second floor."
+     ],
+     [
+      "We stayed at a cheap hotel.",
+      "We stayed at the hotel next to the station."
+     ],
+     [
+      "Is there a bank near here?",
+      "I'm going to the bank."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "My brother is an engineer.",
+     "it": "Mio fratello è ingegnere."
+    },
+    {
+     "en": "I go swimming twice a week.",
+     "it": "Vado a nuotare due volte a settimana."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Which form? Past, present and future",
+   "title_it": "Quale forma? Passato, presente e futuro",
+   "en": [
+    "Before you choose, look for the time clue and ask what the speaker means. Yesterday and last week point to the past simple; an action in progress with while or when points to the past continuous; ever, yet, just, for and since link the past to now (present perfect); tomorrow and next week point to the future.",
+    "The same verb in different times: I cook every day. I'm cooking now. I cooked last night. I was cooking when you rang. I've cooked dinner. I've been cooking for two hours. I'm going to cook on Sunday. All right, I'll cook!"
+   ],
+   "it": [
+    "Prima di scegliere, cerca l'indizio di tempo e chiediti che cosa vuole dire chi parla. Yesterday e last week portano al past simple; un'azione in corso con while o when al past continuous; ever, yet, just, for e since collegano il passato al presente (present perfect); tomorrow e next week al futuro.",
+    "Lo stesso verbo in tempi diversi: I cook every day. I'm cooking now. I cooked last night. I was cooking when you rang. I've cooked dinner. I've been cooking for two hours. I'm going to cook on Sunday. All right, I'll cook!"
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "A: Oh no, I haven't got any cash. B: Don't worry, I ___ you some.",
+   "q_it": "A: Non ho contanti. B: Tranquillo, te ne presto un po'.",
+   "options": [
+    "am lending",
+    "lend",
+    "'ll lend",
+    "lent"
+   ],
+   "answer": 2,
+   "why": "B decides to help at the moment of speaking: will.",
+   "why_it": "B decide di aiutare mentre parla: will."
+  },
+  {
+   "type": "mcq",
+   "q": "Look at that glass near the edge of the table. It ___.",
+   "q_it": "Guarda quel bicchiere sul bordo del tavolo. Sta per cadere.",
+   "options": [
+    "is going to fall",
+    "falls",
+    "has fallen",
+    "would fall"
+   ],
+   "answer": 0,
+   "why": "We can see the evidence now: going to.",
+   "why_it": "C'è un segnale visibile adesso: going to."
+  },
+  {
+   "type": "fill",
+   "q": "I think our team ___ (win) on Saturday.",
+   "q_it": "Penso che la nostra squadra vincerà sabato.",
+   "answers": [
+    "will win",
+    "'ll win",
+    "is going to win",
+    "'s going to win"
+   ],
+   "hint": "previsione come opinione",
+   "why": "I think + prediction: will is the natural choice (going to is also possible).",
+   "why_it": "I think + previsione: la scelta naturale è will (possibile anche going to)."
+  },
+  {
+   "type": "fill",
+   "q": "We've already bought the paint. We ___ (paint) the bedroom at the weekend.",
+   "q_it": "Abbiamo già comprato la vernice. Dipingeremo la camera nel weekend.",
+   "answers": [
+    "are going to paint",
+    "'re going to paint",
+    "are painting",
+    "'re painting"
+   ],
+   "hint": "piano già deciso",
+   "why": "The decision was made before (the paint is bought): going to or present continuous, not will.",
+   "why_it": "La decisione è già presa (la vernice c'è): going to o present continuous, non will."
+  },
+  {
+   "type": "mcq",
+   "q": "I've got an appointment card here: I ___ the dentist at nine tomorrow.",
+   "q_it": "Ho il promemoria: domani alle nove vedo il dentista.",
+   "options": [
+    "will see",
+    "see",
+    "have seen",
+    "'m seeing"
+   ],
+   "answer": 3,
+   "why": "An arrangement with a time, already in the diary: present continuous.",
+   "why_it": "Un appuntamento fissato con orario: present continuous."
+  },
+  {
+   "type": "fill",
+   "q": "I promise I ___ (not / tell) anyone.",
+   "q_it": "Prometto che non lo dirò a nessuno.",
+   "answers": [
+    "won't tell",
+    "will not tell"
+   ],
+   "hint": "promessa, negativa",
+   "why": "A promise: won't + base verb.",
+   "why_it": "Una promessa: won't + verbo base."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: an offer.",
+   "q_it": "Riordina: un'offerta.",
+   "words": [
+    "Shall",
+    "I",
+    "help",
+    "you",
+    "with",
+    "those",
+    "bags"
+   ],
+   "answers": [
+    "Shall I help you with those bags"
+   ],
+   "why": "Shall I + base verb makes a polite offer.",
+   "why_it": "Shall I + verbo base fa un'offerta gentile."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: a question about plans.",
+   "q_it": "Riordina: una domanda sui piani.",
+   "words": [
+    "What",
+    "are",
+    "you",
+    "going",
+    "to",
+    "do",
+    "tonight"
+   ],
+   "answers": [
+    "What are you going to do tonight"
+   ],
+   "why": "Question word + are + subject + going to + verb.",
+   "why_it": "Parola interrogativa + are + soggetto + going to + verbo."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is wrong?",
+   "q_it": "Quale frase è sbagliata?",
+   "options": [
+    "I'm meeting Tom at six.",
+    "Tomorrow I go to see my parents.",
+    "I think you'll enjoy it.",
+    "Are you going to apply for the job?"
+   ],
+   "answer": 1,
+   "why": "For a personal plan we do not use the present simple: I'm going to see / I'm seeing my parents.",
+   "why_it": "Per un piano personale non si usa il present simple: I'm going to see / I'm seeing my parents."
+  },
+  {
+   "type": "fill",
+   "q": "My sister is ___ architect.",
+   "q_it": "Mia sorella è architetto.",
+   "answers": [
+    "an"
+   ],
+   "hint": "a, an o the",
+   "why": "Jobs take a / an; architect starts with a vowel sound.",
+   "why_it": "I mestieri vogliono a / an; architect inizia con suono vocalico."
+  },
+  {
+   "type": "mcq",
+   "q": "I saw a film and a documentary last night. ___ film was boring.",
+   "q_it": "Ieri sera ho visto un film e un documentario. Il film era noioso.",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "(nothing)"
+   ],
+   "answer": 2,
+   "why": "Second mention: we know which film.",
+   "why_it": "Seconda menzione: sappiamo quale film."
+  },
+  {
+   "type": "fill",
+   "q": "The lesson lasts ___ hour.",
+   "q_it": "La lezione dura un'ora.",
+   "answers": [
+    "an",
+    "one"
+   ],
+   "hint": "attenzione al suono",
+   "why": "The h in hour is silent, so the word starts with a vowel sound: an hour.",
+   "why_it": "La h di hour è muta, quindi la parola inizia con suono vocalico: an hour."
+  },
+  {
+   "type": "fill",
+   "q": "It's very hot in here. Can you open ___ window, please?",
+   "q_it": "Qui fa molto caldo. Puoi aprire la finestra?",
+   "answers": [
+    "the",
+    "a"
+   ],
+   "hint": "quale finestra?",
+   "why": "The window in this room is clear from the situation: the. A window is possible if there are several and any one will do.",
+   "why_it": "La finestra della stanza è chiara dalla situazione: the. A window va bene se ce ne sono diverse e una vale l'altra."
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the correct sentence (speaking in general).",
+   "q_it": "Scegli la frase corretta (in generale).",
+   "options": [
+    "The cats are independent animals.",
+    "Cats are independent animals.",
+    "A cats are independent animals.",
+    "Cats are the independent animals."
+   ],
+   "answer": 1,
+   "why": "Plural nouns in general take no article.",
+   "why_it": "I plurali in senso generale non vogliono articolo."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "I",
+    "go",
+    "to",
+    "the",
+    "gym",
+    "twice",
+    "a",
+    "week"
+   ],
+   "answers": [
+    "I go to the gym twice a week"
+   ],
+   "why": "The gym (the usual one) and twice a week (per week).",
+   "why_it": "The gym (la solita palestra) e twice a week (a settimana)."
+  },
+  {
+   "type": "mcq",
+   "q": "We stayed in ___ small hotel. ___ hotel had ___ lovely garden.",
+   "q_it": "Abbiamo alloggiato in un piccolo albergo. L'albergo aveva un bel giardino.",
+   "options": [
+    "the / A / the",
+    "a / A / the",
+    "the / The / a",
+    "a / The / a"
+   ],
+   "answer": 3,
+   "why": "First mention a hotel, then the hotel; the garden is new: a.",
+   "why_it": "Prima menzione a, poi the; il giardino è nuovo: a."
+  },
+  {
+   "type": "fill",
+   "q": "A: What would you like to drink? B: I ___ (have) a tea, please.",
+   "q_it": "A: Cosa vuoi da bere? B: Prendo un tè.",
+   "answers": [
+    "'ll have",
+    "will have",
+    "I'll have"
+   ],
+   "hint": "decisione al momento",
+   "why": "Ordering is a decision made now: I'll have.",
+   "why_it": "Ordinare è una decisione presa adesso: I'll have."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: an arrangement with an article.",
+   "q_it": "Riordina: un appuntamento.",
+   "words": [
+    "We",
+    "are",
+    "having",
+    "dinner",
+    "with",
+    "a",
+    "friend",
+    "on",
+    "Friday"
+   ],
+   "answers": [
+    "We are having dinner with a friend on Friday",
+    "We are having dinner on Friday with a friend"
+   ],
+   "why": "Present continuous for an arrangement; a friend = one of my friends.",
+   "why_it": "Present continuous per un impegno fissato; a friend = uno dei miei amici."
+  },
+  {
+   "type": "fill",
+   "q": "Review. She usually ___ (leave) home at eight.",
+   "q_it": "Ripasso. Di solito esce di casa alle otto.",
+   "answers": [
+    "leaves"
+   ],
+   "hint": "abitudine",
+   "why": "Usually = habit: present simple with -s. Not will: it is not about one future moment.",
+   "why_it": "Usually = abitudine: present simple con -s. Non will: non è un momento futuro."
+  },
+  {
+   "type": "fill",
+   "q": "Review. Be quiet, please. The baby ___ (sleep).",
+   "q_it": "Ripasso. Silenzio, il bambino dorme.",
+   "answers": [
+    "is sleeping",
+    "'s sleeping"
+   ],
+   "hint": "adesso",
+   "why": "Happening now: present continuous.",
+   "why_it": "Sta succedendo ora: present continuous."
+  },
+  {
+   "type": "fill",
+   "q": "Review. We ___ (not / go) away last summer.",
+   "q_it": "Ripasso. La scorsa estate non siamo andati via.",
+   "answers": [
+    "didn't go",
+    "did not go"
+   ],
+   "hint": "tempo finito",
+   "why": "Last summer is finished: past simple, not present perfect.",
+   "why_it": "Last summer è finito: past simple, non present perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "Review. I ___ to work when I saw the accident.",
+   "q_it": "Ripasso. Stavo andando al lavoro quando ho visto l'incidente.",
+   "options": [
+    "walked",
+    "have walked",
+    "was walking",
+    "am walking"
+   ],
+   "answer": 2,
+   "why": "An action in progress when something else happened: past continuous.",
+   "why_it": "Azione in corso quando è successo altro: past continuous."
+  },
+  {
+   "type": "mcq",
+   "q": "Review. ___ you ever ___ in a different country?",
+   "q_it": "Ripasso. Hai mai lavorato in un altro paese?",
+   "options": [
+    "Have / worked",
+    "Did / worked",
+    "Were / working",
+    "Do / work"
+   ],
+   "answer": 0,
+   "why": "Ever, experience up to now: present perfect.",
+   "why_it": "Ever, esperienza fino a ora: present perfect."
+  },
+  {
+   "type": "order",
+   "q": "Review. Order the words.",
+   "q_it": "Ripasso. Riordina le parole.",
+   "words": [
+    "I",
+    "have",
+    "been",
+    "waiting",
+    "for",
+    "you",
+    "since",
+    "six",
+    "o'clock"
+   ],
+   "answers": [
+    "I have been waiting for you since six o'clock"
+   ],
+   "why": "An activity that started at six and continues: present perfect continuous + since.",
+   "why_it": "Attività iniziata alle sei e ancora in corso: present perfect continuous + since."
+  },
+  {
+   "type": "mcq",
+   "q": "Review. Which sentence means that I still have the job?",
+   "q_it": "Ripasso. Quale frase dice che ho ancora quel lavoro?",
+   "options": [
+    "I worked there for three years.",
+    "I was working there for three years.",
+    "I will work there for three years.",
+    "I've worked there for three years."
+   ],
+   "answer": 3,
+   "why": "Present perfect + for links the past to now. The past simple says it is finished.",
+   "why_it": "Present perfect + for collega passato e presente. Il past simple dice che è finito."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "I'll get it.",
+   "it": "Rispondo io / Ci penso io.",
+   "ex": "The phone is ringing. I'll get it."
+  },
+  {
+   "id": "c2",
+   "en": "I won't...",
+   "it": "Non farò (promessa).",
+   "ex": "I won't be late."
+  },
+  {
+   "id": "c3",
+   "en": "Shall I...?",
+   "it": "Vuoi che io...?",
+   "ex": "Shall I make some coffee?"
+  },
+  {
+   "id": "c4",
+   "en": "be going to",
+   "it": "avere intenzione di, stare per",
+   "ex": "It's going to rain."
+  },
+  {
+   "id": "c5",
+   "en": "I'm seeing...",
+   "it": "Vedo (ho appuntamento con)",
+   "ex": "I'm seeing Anna on Monday."
+  },
+  {
+   "id": "c6",
+   "en": "probably",
+   "it": "probabilmente",
+   "ex": "They'll probably arrive late."
+  },
+  {
+   "id": "c7",
+   "en": "a / an",
+   "it": "un, uno, una",
+   "ex": "She's an engineer."
+  },
+  {
+   "id": "c8",
+   "en": "the",
+   "it": "il, lo, la, i, le",
+   "ex": "Close the door, please."
+  },
+  {
+   "id": "c9",
+   "en": "twice a week",
+   "it": "due volte a settimana",
+   "ex": "I run twice a week."
+  },
+  {
+   "id": "c10",
+   "en": "an hour",
+   "it": "un'ora",
+   "ex": "It takes an hour."
+  }
+ ]
+}

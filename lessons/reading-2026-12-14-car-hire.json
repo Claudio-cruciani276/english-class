@@ -1,0 +1,436 @@
+{
+ "kind": "reading",
+ "week": "2026-12-14",
+ "order": 2,
+ "situation": "Hiring a car",
+ "situation_it": "Noleggiare un'auto",
+ "title": "Reading: Hiring a car",
+ "title_it": "Lettura: Noleggiare un'auto",
+ "goal": "Understand an email with advice about hiring a car in Britain and ask the right questions at the desk.",
+ "goal_it": "Capire un'email con consigli sul noleggio di un'auto in Gran Bretagna e fare le domande giuste al banco.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Key phrases",
+   "title_it": "Frasi chiave",
+   "en": [
+    "Learn these words and phrases first. Some are a little more difficult (B2)."
+   ],
+   "it": [
+    "Impara prima queste parole e frasi. Alcune sono un po' più difficili (B2)."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "to hire a car",
+      "noleggiare un'auto"
+     ],
+     [
+      "driving licence",
+      "patente"
+     ],
+     [
+      "deposit",
+      "cauzione, deposito"
+     ],
+     [
+      "insurance",
+      "assicurazione"
+     ],
+     [
+      "excess (B2)",
+      "franchigia"
+     ],
+     [
+      "full to full",
+      "ritirare e riconsegnare col pieno"
+     ],
+     [
+      "mileage",
+      "chilometraggio (in miglia)"
+     ],
+     [
+      "automatic / manual",
+      "cambio automatico / manuale"
+     ],
+     [
+      "to drop off",
+      "riconsegnare, lasciare"
+     ],
+     [
+      "a scratch",
+      "un graffio"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "An email from Laura",
+   "title_it": "Un'email di Laura",
+   "en": [
+    "Laura lives in Bristol. Her Italian friend Marco is going to visit and wants to hire a car. Read her email.",
+    "Hi Marco, I'm so glad you're coming in April. You asked me about hiring a car, so here is what I've learnt from my own mistakes.",
+    "First, the good news. With a full and valid licence from an EU country, you can drive here as a visitor for up to twelve months, so your Italian one is fine. You will need to get used to driving on the left, and road signs show distances in miles, not kilometres. The first roundabout is usually the hardest.",
+    "Second, age and money. At the time of writing, many companies want drivers to be at least twenty-one, and if you are under twenty-five you will probably pay an extra charge. Luckily, you're thirty! You will also need a credit or debit card in the main driver's name for the deposit. When I hired a car last year, my partner tried to pay with his card, although I was the driver, and they refused.",
+    "Third, fuel and insurance. Choose 'full to full' if you can: you collect the car with a full tank and bring it back full. Some basic insurance is usually included, but the excess can be high. That is the amount you pay if something happens. They will offer you extra cover at the desk. It may be cheaper to buy excess insurance from another company before you travel.",
+    "Last, before you drive away, walk around the car and take photos or a video. If you see a scratch, ask them to write it on the agreement. I didn't, and I've been complaining about it ever since. Are you going to choose an automatic? I would.",
+    "One more thing about parking. In many town centres you have to pay, and the time limits are strict, so read the sign before you leave the car. If you're not sure, ask someone. People here are usually happy to help, even if they apologise three times while they're doing it.",
+    "See you soon, Laura"
+   ],
+   "it": [
+    "Laura vive a Bristol. Il suo amico italiano Marco verrà a trovarla e vuole noleggiare un'auto. Leggi la sua email.",
+    "Ciao Marco, sono felicissima che tu venga ad aprile. Mi hai chiesto del noleggio, quindi ecco che cosa ho imparato dai miei errori.",
+    "Prima la buona notizia. Con una patente completa e valida di un paese UE puoi guidare qui da visitatore fino a dodici mesi, quindi la tua italiana va bene. Dovrai abituarti a guidare a sinistra e i cartelli indicano le distanze in miglia, non in chilometri. La prima rotonda di solito è la più difficile.",
+    "Seconda cosa: età e soldi. Al momento in cui scrivo, molte compagnie richiedono almeno ventun anni e sotto i venticinque si paga probabilmente un supplemento. Per fortuna ne hai trenta! Ti servirà anche una carta di credito o debito intestata al guidatore principale per la cauzione. Quando ho noleggiato l'anno scorso, il mio compagno ha provato a pagare con la sua carta, anche se guidavo io, e hanno rifiutato.",
+    "Terza cosa: carburante e assicurazione. Se puoi scegli 'full to full': ritiri l'auto col pieno e la riporti col pieno. Di solito è inclusa un'assicurazione di base, ma la franchigia può essere alta, cioè la somma che paghi se succede qualcosa. Al banco ti offriranno una copertura extra. Può costare meno comprare un'assicurazione sulla franchigia da un'altra compagnia prima di partire.",
+    "Infine, prima di partire fai il giro dell'auto e scatta foto o un video. Se vedi un graffio, chiedi di scriverlo sul contratto. Io non l'ho fatto e me ne lamento ancora. Sceglierai un'auto automatica? Io lo farei.",
+    "Ancora una cosa sul parcheggio. In molti centri città si paga e i limiti di tempo sono rigidi, quindi leggi il cartello prima di lasciare l'auto. Se hai dubbi, chiedi a qualcuno. Qui di solito aiutano volentieri, anche se nel farlo si scusano tre volte.",
+    "A presto, Laura"
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "At the car hire desk",
+   "title_it": "Al banco del noleggio",
+   "en": [
+    "Read the conversation between Marco and the agent.",
+    "Marco is collecting his car at Bristol airport.",
+    "Agent: Good afternoon. Have you booked a car with us?",
+    "Marco: Yes, I booked a small automatic for five days.",
+    "Agent: Can I see your driving licence and the card for the deposit?",
+    "Marco: Here you are. The card is in my name.",
+    "Agent: Thank you. Is anyone else going to drive?",
+    "Marco: No, just me. My friend says she'll read the map.",
+    "Agent: Would you like to add our full cover? It reduces the excess to zero.",
+    "Marco: No, thank you. I've already bought excess insurance.",
+    "Agent: Fine. We'll still hold the deposit on your card until you return the car.",
+    "Marco: I see. Does it have a full tank?",
+    "Agent: It does. Please bring it back full, or we'll charge you for the fuel.",
+    "Marco: There's a scratch on the back door. Could you add it to the form?",
+    "Agent: Good catch. I'll write it down now.",
+    "Marco: Where do I drop the car off on Sunday?",
+    "Agent: In the same car park. Leave the keys at this desk."
+   ],
+   "it": [
+    "Leggi la conversazione tra Marco e l'addetta.",
+    "Marco ritira l'auto all'aeroporto di Bristol.",
+    "Addetta: Buon pomeriggio. Ha prenotato un'auto con noi?",
+    "Marco: Sì, ho prenotato una piccola automatica per cinque giorni.",
+    "Addetta: Posso vedere la patente e la carta per la cauzione?",
+    "Marco: Ecco. La carta è intestata a me.",
+    "Addetta: Grazie. Guiderà qualcun altro?",
+    "Marco: No, solo io. La mia amica dice che leggerà la mappa.",
+    "Addetta: Vuole aggiungere la copertura completa? Porta la franchigia a zero.",
+    "Marco: No, grazie. Ho già comprato un'assicurazione sulla franchigia.",
+    "Addetta: Bene. Bloccheremo comunque la cauzione sulla carta fino alla riconsegna.",
+    "Marco: Capisco. Ha il pieno?",
+    "Addetta: Sì. La riporti con il pieno, altrimenti le addebitiamo il carburante.",
+    "Marco: C'è un graffio sulla portiera posteriore. Può aggiungerlo al modulo?",
+    "Addetta: Ben visto. Lo scrivo subito.",
+    "Marco: Dove lascio l'auto domenica?",
+    "Addetta: Nello stesso parcheggio. Lasci le chiavi a questo banco."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why did the company refuse the payment when Laura hired a car?",
+   "q_it": "Perché la compagnia ha rifiutato il pagamento quando Laura ha noleggiato?",
+   "options": [
+    "The card did not belong to the driver",
+    "The card was not a credit card",
+    "Her partner was under twenty-five",
+    "The deposit had already been paid"
+   ],
+   "answer": 0,
+   "why": "The card must be in the main driver's name; it was her partner's card. A debit card is also accepted (trap).",
+   "why_it": "La carta deve essere intestata al guidatore principale; era del compagno. Va bene anche la debit card (trappola)."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Laura write 'Luckily, you're thirty'?",
+   "q_it": "Perché Laura scrive 'Per fortuna ne hai trenta'?",
+   "options": [
+    "He can drive without a licence",
+    "He can pay with any card",
+    "He will probably avoid the young driver charge",
+    "He does not need a deposit"
+   ],
+   "answer": 2,
+   "why": "The extra charge is for drivers under twenty-five.",
+   "why_it": "Il supplemento è per chi ha meno di venticinque anni."
+  },
+  {
+   "type": "mcq",
+   "q": "What is the 'excess'?",
+   "q_it": "Che cos'è l'excess?",
+   "options": [
+    "The money paid for extra days",
+    "The part of a damage cost that you pay",
+    "The fuel left in the tank",
+    "The price of a second driver"
+   ],
+   "answer": 1,
+   "why": "'The amount you pay if something happens': the part of the cost that stays with you.",
+   "why_it": "'La somma che paghi se succede qualcosa': la parte del costo che resta a tuo carico."
+  },
+  {
+   "type": "mcq",
+   "q": "'I didn't, and I've been complaining about it ever since.' What didn't Laura do?",
+   "q_it": "'Io non l'ho fatto'. Che cosa non ha fatto Laura?",
+   "options": [
+    "Choose an automatic car",
+    "Buy excess insurance",
+    "Fill the tank before returning",
+    "Get the damage recorded before driving away"
+   ],
+   "answer": 3,
+   "why": "It follows the advice about photos and writing the scratch on the agreement.",
+   "why_it": "Segue il consiglio di fare foto e far scrivere il graffio sul contratto."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true according to the email?",
+   "q_it": "Quale affermazione NON è vera secondo l'email?",
+   "options": [
+    "An Italian licence holder can drive as a visitor",
+    "Distances on signs are in miles",
+    "Basic insurance is never included",
+    "Extra cover will be offered at the desk"
+   ],
+   "answer": 2,
+   "why": "Laura says some basic insurance is usually included.",
+   "why_it": "Laura dice che di solito un'assicurazione di base è inclusa."
+  },
+  {
+   "type": "mcq",
+   "q": "What did Marco do before he arrived at the desk, probably following advice like Laura's?",
+   "q_it": "Che cosa ha fatto Marco prima di arrivare al banco, probabilmente seguendo un consiglio come quello di Laura?",
+   "options": [
+    "He paid for the fuel in advance",
+    "He bought excess insurance elsewhere",
+    "He asked a friend to be second driver",
+    "He took photos of the car at home"
+   ],
+   "answer": 1,
+   "why": "He says 'I've already bought excess insurance'. His friend only reads the map.",
+   "why_it": "Dice 'I've already bought excess insurance'. L'amica legge solo la mappa."
+  },
+  {
+   "type": "mcq",
+   "q": "Marco refuses the full cover. What happens to the deposit?",
+   "q_it": "Marco rifiuta la copertura completa. Che succede alla cauzione?",
+   "options": [
+    "It is returned at once",
+    "It is not needed any more",
+    "It becomes the price of fuel",
+    "It is held until the car comes back"
+   ],
+   "answer": 3,
+   "why": "'We'll still hold the deposit until you return the car.'",
+   "why_it": "'We'll still hold the deposit until you return the car.'"
+  },
+  {
+   "type": "mcq",
+   "q": "Marco is going to return the car at a different airport. (True, False or Not stated?)",
+   "q_it": "Marco riconsegnerà l'auto in un altro aeroporto.",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 1,
+   "why": "The agent says: in the same car park.",
+   "why_it": "L'addetta dice: nello stesso parcheggio."
+  },
+  {
+   "type": "mcq",
+   "q": "In 'Good catch', the agent means that Marco...",
+   "q_it": "Con 'Good catch' l'addetta intende che Marco...",
+   "options": [
+    "has noticed something important",
+    "is a very good driver",
+    "has arrived just in time",
+    "has chosen a good car"
+   ],
+   "answer": 0,
+   "why": "Good catch = well noticed.",
+   "why_it": "Good catch = bravo che l'hai notato."
+  },
+  {
+   "type": "mcq",
+   "q": "'Mileage' is about...",
+   "q_it": "'Mileage' riguarda...",
+   "options": [
+    "the age of the driver",
+    "the size of the tank",
+    "the distance a car travels",
+    "the price of parking"
+   ],
+   "answer": 2,
+   "why": "Mileage = number of miles travelled.",
+   "why_it": "Mileage = le miglia percorse."
+  },
+  {
+   "type": "fill",
+   "q": "You collect the car with a full tank and bring it ___ full.",
+   "q_it": "Ritiri l'auto col pieno e la riporti col pieno.",
+   "answers": [
+    "back"
+   ],
+   "hint": "riportare",
+   "why": "bring back = return something.",
+   "why_it": "bring back = riportare."
+  },
+  {
+   "type": "fill",
+   "q": "The card must be ___ the main driver's name.",
+   "q_it": "La carta deve essere intestata al guidatore principale.",
+   "answers": [
+    "in"
+   ],
+   "hint": "preposizione",
+   "why": "We say in someone's name.",
+   "why_it": "Si dice in someone's name."
+  },
+  {
+   "type": "fill",
+   "q": "Where do I drop the car ___ on Sunday?",
+   "q_it": "Dove lascio l'auto domenica?",
+   "answers": [
+    "off"
+   ],
+   "hint": "phrasal verb",
+   "why": "drop off = leave something at a place.",
+   "why_it": "drop off = lasciare in un posto."
+  },
+  {
+   "type": "order",
+   "q": "Make a polite request.",
+   "q_it": "Forma una richiesta gentile.",
+   "words": [
+    "Could",
+    "you",
+    "add",
+    "it",
+    "to",
+    "the",
+    "form"
+   ],
+   "answers": [
+    "Could you add it to the form"
+   ],
+   "why": "Could you + base verb is a polite request.",
+   "why_it": "Could you + verbo base è una richiesta gentile."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "Is",
+    "anyone",
+    "else",
+    "going",
+    "to",
+    "drive"
+   ],
+   "answers": [
+    "Is anyone else going to drive"
+   ],
+   "why": "Is + anyone else + going to + verb: a question about plans.",
+   "why_it": "Is + anyone else + going to + verbo: domanda sui piani."
+  },
+  {
+   "type": "explain",
+   "title": "Where this comes from",
+   "title_it": "Da dove viene questo testo",
+   "en": [
+    "The licence rule comes from GOV.UK. The ideas about deposits, fuel, excess and checking the car come from general advice by Compare the Market. Ages and charges change between companies, so read the conditions before you book. Laura and Marco are invented characters."
+   ],
+   "it": [
+    "La regola sulla patente viene da GOV.UK. Le idee su cauzione, carburante, franchigia e controllo dell'auto vengono dai consigli generali di Compare the Market. Età e supplementi cambiano tra compagnie, quindi leggi le condizioni prima di prenotare. Laura e Marco sono personaggi inventati."
+   ],
+   "links": [
+    {
+     "label": "GOV.UK: driving with an EU licence",
+     "url": "https://www.gov.uk/driving-nongb-licence/y/a-visitor-to-great-britain/european-union-or-european-economic-area",
+     "note": "Visitatori con patente UE"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "to hire a car",
+   "it": "noleggiare un'auto",
+   "ex": "We're going to hire a car."
+  },
+  {
+   "id": "c2",
+   "en": "driving licence",
+   "it": "patente",
+   "ex": "Can I see your driving licence?"
+  },
+  {
+   "id": "c3",
+   "en": "deposit",
+   "it": "cauzione",
+   "ex": "They hold a deposit."
+  },
+  {
+   "id": "c4",
+   "en": "excess",
+   "it": "franchigia",
+   "ex": "The excess is high."
+  },
+  {
+   "id": "c5",
+   "en": "insurance",
+   "it": "assicurazione",
+   "ex": "Is insurance included?"
+  },
+  {
+   "id": "c6",
+   "en": "full tank",
+   "it": "pieno",
+   "ex": "It has a full tank."
+  },
+  {
+   "id": "c7",
+   "en": "roundabout",
+   "it": "rotonda",
+   "ex": "Turn left at the roundabout."
+  },
+  {
+   "id": "c8",
+   "en": "automatic",
+   "it": "con cambio automatico",
+   "ex": "I'd like an automatic."
+  },
+  {
+   "id": "c9",
+   "en": "scratch",
+   "it": "graffio",
+   "ex": "There's a scratch on the door."
+  },
+  {
+   "id": "c10",
+   "en": "to drop off",
+   "it": "riconsegnare",
+   "ex": "Drop it off on Sunday."
+  },
+  {
+   "id": "c11",
+   "en": "agreement",
+   "it": "contratto",
+   "ex": "Sign the agreement."
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "kind": "song",
+ "week": "2026-12-14",
+ "order": 2,
+ "artist": "Bruno Mars",
+ "title": "Count on Me",
+ "title_it": "Count on Me",
+ "goal": "Learn the words first, notice if + will, can and be supposed to, and think about what the song says a good friend does.",
+ "goal_it": "Impara prima le parole, nota if + will, can e be supposed to, e pensa a che cosa fa un buon amico secondo la canzone.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "About the song",
+   "title_it": "Sulla canzone",
+   "en": [
+    "Title: Count on Me. Artist: Bruno Mars, an American singer and songwriter. The song is from his 2010 album Doo-Wops & Hooligans. It is a light, warm song about friendship.",
+    "Search for the title and the artist in your own music app. Listen three times this week, each time with a different job:",
+    "Listening 1: catch the words from the next screen. Listening 2: notice the grammar points. Listening 3: think about whether the friendship in the song goes in one direction or in both."
+   ],
+   "it": [
+    "Titolo: Count on Me. Artista: Bruno Mars, cantante e autore americano. La canzone è dal suo album del 2010 Doo-Wops & Hooligans. È un pezzo leggero e affettuoso sull'amicizia.",
+    "Cerca titolo e artista nella tua app di musica. Ascoltala tre volte questa settimana, ogni volta con un compito diverso:",
+    "Ascolto 1: individua le parole della prossima schermata. Ascolto 2: nota i punti di grammatica. Ascolto 3: pensa se l'amicizia nella canzone va in una sola direzione o in entrambe."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words you will hear",
+   "title_it": "Parole che sentirai",
+   "en": [
+    "These words are in the song or very close to its world. Learn them first, then try to catch them while you listen."
+   ],
+   "it": [
+    "Queste parole sono nella canzone o molto vicine al suo mondo. Imparale prima, poi prova a riconoscerle mentre ascolti."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano",
+     "Example"
+    ],
+    "rows": [
+     [
+      "to count on",
+      "contare su",
+      "You can count on your sister."
+     ],
+     [
+      "sea",
+      "mare",
+      "The sea was rough last night."
+     ],
+     [
+      "to sail",
+      "navigare",
+      "They sailed along the coast."
+     ],
+     [
+      "stuck",
+      "bloccato",
+      "We were stuck in traffic for an hour."
+     ],
+     [
+      "the dark",
+      "il buio",
+      "My nephew is afraid of the dark."
+     ],
+     [
+      "to guide",
+      "guidare, orientare",
+      "A local man guided us to the station."
+     ],
+     [
+      "to sing",
+      "cantare",
+      "She sings while she cooks."
+     ],
+     [
+      "to forget",
+      "dimenticare",
+      "Don't forget your keys."
+     ],
+     [
+      "to remind",
+      "ricordare a qualcuno",
+      "Remind me to phone Dad."
+     ],
+     [
+      "to need",
+      "avere bisogno di",
+      "I need some advice."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mcq",
+   "q": "'You can count on me.' What is the speaker saying?",
+   "q_it": "'You can count on me.' Che cosa dice chi parla?",
+   "options": [
+    "I am good with numbers",
+    "You can trust me to help",
+    "You should ask someone else",
+    "I am counting the days"
+   ],
+   "answer": 1,
+   "why": "Count on someone = rely on them.",
+   "why_it": "Count on someone = fare affidamento su qualcuno."
+  },
+  {
+   "type": "fill",
+   "q": "Please ___ me to buy some bread on the way home.",
+   "q_it": "Ricordami di comprare il pane tornando a casa.",
+   "answers": [
+    "remind"
+   ],
+   "hint": "remember o remind?",
+   "why": "Remind someone to do something. Remember is for yourself.",
+   "why_it": "Remind someone to do something. Remember si usa per sé stessi."
+  },
+  {
+   "type": "mcq",
+   "q": "The car wouldn't move: we were ___ in the snow.",
+   "q_it": "La macchina non si muoveva: eravamo bloccati nella neve.",
+   "options": [
+    "lost",
+    "forgotten",
+    "stuck",
+    "guided"
+   ],
+   "answer": 2,
+   "why": "Stuck = unable to move. Lost = not knowing where you are.",
+   "why_it": "Stuck = non potersi muovere. Lost = non sapere dove si è."
+  },
+  {
+   "type": "explain",
+   "title": "Three grammar points to watch for",
+   "title_it": "Tre punti di grammatica da notare",
+   "en": [
+    "1. If + present simple, will + base verb: a promise about a possible situation. We do not use will after if. With ever (if you ever...) the meaning is 'at any time'.",
+    "2. Can: what someone is able or ready to do, and what you can expect from them.",
+    "3. Be supposed to + base verb: what people are expected to do (You're supposed to wear a helmet).",
+    "Listening 2: notice these three points."
+   ],
+   "it": [
+    "1. If + present simple, will + verbo base: una promessa su una situazione possibile. Dopo if non si mette will. Con ever (if you ever...) il senso è 'se mai, in qualunque momento'.",
+    "2. Can: che cosa qualcuno è capace o disposto a fare, e che cosa ci si può aspettare da lui.",
+    "3. Be supposed to + verbo base: che cosa ci si aspetta che si faccia (You're supposed to wear a helmet).",
+    "Ascolto 2: nota questi tre punti."
+   ],
+   "examples": [
+    {
+     "en": "If you miss the last bus, I'll drive you home.",
+     "it": "Se perdi l'ultimo autobus, ti porto a casa io."
+    },
+    {
+     "en": "You can call me at any hour.",
+     "it": "Puoi chiamarmi a qualsiasi ora."
+    },
+    {
+     "en": "We're supposed to arrive before nine.",
+     "it": "Dovremmo arrivare prima delle nove."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "If you ___ help, I'll be there.",
+   "q_it": "Se avrai bisogno di aiuto, ci sarò.",
+   "options": [
+    "will need",
+    "need",
+    "needed",
+    "are needing"
+   ],
+   "answer": 1,
+   "why": "After if we use the present simple, even for the future.",
+   "why_it": "Dopo if si usa il present simple, anche per il futuro."
+  },
+  {
+   "type": "fill",
+   "q": "If she phones, I ___ (tell) her the news.",
+   "q_it": "Se chiama, le dico la notizia.",
+   "answers": [
+    "will tell",
+    "'ll tell"
+   ],
+   "hint": "if + present, ...",
+   "why": "The result clause takes will.",
+   "why_it": "La frase del risultato vuole will."
+  },
+  {
+   "type": "fill",
+   "q": "Students are supposed ___ switch off their phones.",
+   "q_it": "Gli studenti dovrebbero spegnere il telefono.",
+   "answers": [
+    "to"
+   ],
+   "hint": "be supposed ...",
+   "why": "Be supposed to + base verb.",
+   "why_it": "Be supposed to + verbo base."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "You",
+    "can",
+    "always",
+    "call",
+    "me",
+    "at",
+    "night"
+   ],
+   "answers": [
+    "You can always call me at night"
+   ],
+   "why": "Can + base verb; always goes after can.",
+   "why_it": "Can + verbo base; always va dopo can."
+  },
+  {
+   "type": "explain",
+   "title": "Now listen",
+   "title_it": "Ora ascolta",
+   "en": [
+    "Now listen to the song two times. First, catch the words from the table. Second, notice the three grammar points.",
+    "Then answer the questions about the meaning. Think about the whole song, not about single words."
+   ],
+   "it": [
+    "Ora ascolta la canzone due volte. Prima individua le parole della tabella. Poi nota i tre punti di grammatica.",
+    "Poi rispondi alle domande sul significato. Pensa a tutta la canzone, non alle singole parole."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "How does the friendship described in the song work?",
+   "q_it": "Come funziona l'amicizia descritta nella canzone?",
+   "options": [
+    "One friend is strong and the other always needs help",
+    "Each one promises help and expects the same in return",
+    "The friends help each other only when it is easy",
+    "The narrator helps but refuses any help"
+   ],
+   "answer": 1,
+   "why": "The offer goes both ways: the narrator will be there and trusts the other to be there too.",
+   "why_it": "L'offerta va nei due sensi: il narratore ci sarà e confida che l'altro ci sia."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the narrator use images of the sea and of darkness?",
+   "q_it": "Perché il narratore usa immagini di mare e buio?",
+   "options": [
+    "To remember a real journey they made",
+    "To say that friendship is dangerous",
+    "To stand for moments when someone feels lost or in trouble",
+    "To show that he works as a sailor"
+   ],
+   "answer": 2,
+   "why": "They are pictures of difficult times, when a friend helps you find your way.",
+   "why_it": "Sono immagini di momenti difficili, in cui un amico ti aiuta a ritrovare la strada."
+  },
+  {
+   "type": "mcq",
+   "q": "What kind of help does the narrator offer when the other person cannot rest?",
+   "q_it": "Che tipo di aiuto offre il narratore quando l'altro non riesce a riposare?",
+   "options": [
+    "Company and comfort, something simple and personal",
+    "A practical solution to the problem that keeps them awake",
+    "Advice to see a specialist",
+    "Silence, so that the friend can be alone"
+   ],
+   "answer": 0,
+   "why": "He offers to be close and to soothe the other person, not to fix the problem.",
+   "why_it": "Offre di stare vicino e di consolare, non di risolvere il problema."
+  },
+  {
+   "type": "mcq",
+   "q": "The narrator wants to remind the friend that...",
+   "q_it": "Il narratore vuole ricordare all'amico che...",
+   "options": [
+    "old mistakes should not be repeated",
+    "they owe each other money",
+    "friends must always agree",
+    "their value and their friendship will not be forgotten"
+   ],
+   "answer": 3,
+   "why": "The reassurance is about the friend's worth and about not being alone.",
+   "why_it": "La rassicurazione riguarda il valore dell'amico e il non essere solo."
+  },
+  {
+   "type": "mcq",
+   "q": "The idea of counting is used to suggest that...",
+   "q_it": "L'idea del contare serve a suggerire che...",
+   "options": [
+    "friendship can be measured in years",
+    "relying on each other is as natural and easy as basic numbers",
+    "the narrator has exactly three friends",
+    "you must wait before you help"
+   ],
+   "answer": 1,
+   "why": "It plays with two meanings of count: numbers, and count on (rely).",
+   "why_it": "Gioca sui due significati di count: contare i numeri e count on (fare affidamento)."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true about the mood of the song?",
+   "q_it": "Quale affermazione NON è vera sull'atmosfera della canzone?",
+   "options": [
+    "It talks about hard moments in a gentle way",
+    "It is full of promises",
+    "It blames the friend for past behaviour",
+    "It sounds optimistic about the relationship"
+   ],
+   "answer": 2,
+   "why": "There is no accusation anywhere: the tone is warm and supportive.",
+   "why_it": "Non c'è nessuna accusa: il tono è caldo e di sostegno."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "If",
+    "you",
+    "are",
+    "stuck",
+    "I",
+    "will",
+    "help",
+    "you"
+   ],
+   "answers": [
+    "If you are stuck I will help you",
+    "I will help you if you are stuck"
+   ],
+   "why": "If + present, will + base verb.",
+   "why_it": "If + present, will + verbo base."
+  },
+  {
+   "type": "fill",
+   "q": "I know I can count ___ you.",
+   "q_it": "So che posso contare su di te.",
+   "answers": [
+    "on"
+   ],
+   "hint": "preposizione",
+   "why": "Count on someone.",
+   "why_it": "Count on someone = contare su qualcuno."
+  },
+  {
+   "type": "explain",
+   "title": "Your task this week",
+   "title_it": "Il tuo compito della settimana",
+   "en": [
+    "Listening 3: listen again and decide if the friendship goes in one direction or in both.",
+    "In your notes write four sentences in your own words: (1) A promise to a friend with If ..., I'll .... (2) Something your friends can count on you for, with can. (3) A rule at your work or home with be supposed to. (4) A time when a friend helped you, with the past simple.",
+    "Do not copy the words of the song."
+   ],
+   "it": [
+    "Ascolto 3: riascolta e decidi se l'amicizia va in una direzione o in entrambe.",
+    "Nelle note scrivi quattro frasi con parole tue: (1) Una promessa a un amico con If ..., I'll .... (2) Qualcosa su cui gli amici possono contare da te, con can. (3) Una regola al lavoro o a casa con be supposed to. (4) Una volta in cui un amico ti ha aiutato, con il past simple.",
+    "Non copiare le parole della canzone."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "to count on",
+   "it": "contare su",
+   "ex": "Count on me."
+  },
+  {
+   "id": "c2",
+   "en": "stuck",
+   "it": "bloccato",
+   "ex": "I'm stuck at work."
+  },
+  {
+   "id": "c3",
+   "en": "to sail",
+   "it": "navigare",
+   "ex": "We sailed to the island."
+  },
+  {
+   "id": "c4",
+   "en": "the dark",
+   "it": "il buio",
+   "ex": "Are you afraid of the dark?"
+  },
+  {
+   "id": "c5",
+   "en": "to guide",
+   "it": "guidare",
+   "ex": "She guided us home."
+  },
+  {
+   "id": "c6",
+   "en": "to remind",
+   "it": "ricordare a qualcuno",
+   "ex": "Remind me later."
+  },
+  {
+   "id": "c7",
+   "en": "to forget",
+   "it": "dimenticare",
+   "ex": "I forgot his name."
+  },
+  {
+   "id": "c8",
+   "en": "if + present, will",
+   "it": "se ..., allora ...",
+   "ex": "If it rains, I'll stay in."
+  },
+  {
+   "id": "c9",
+   "en": "can",
+   "it": "potere, essere in grado",
+   "ex": "You can trust her."
+  },
+  {
+   "id": "c10",
+   "en": "be supposed to",
+   "it": "si suppone che, dovere",
+   "ex": "You're supposed to knock."
+  }
+ ]
+}

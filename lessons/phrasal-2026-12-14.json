@@ -1,0 +1,631 @@
+{
+ "kind": "phrasal",
+ "week": "2026-12-14",
+ "order": 1,
+ "title": "Phrasal verbs of the week",
+ "title_it": "Phrasal verbs della settimana",
+ "goal": "Learn ten new phrasal verbs for shopping, travel and phone calls.",
+ "goal_it": "Imparare dieci nuovi phrasal verbs per spesa, viaggi e telefonate.",
+ "minutes": 20,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: carry on, run out of",
+   "title_it": "Phrasal verbs: carry on, run out of",
+   "en": [
+    "This week there are ten new verbs, for shopping, travel and phone calls. Remember: with a separable verb a pronoun goes in the middle."
+   ],
+   "it": [
+    "Questa settimana dieci verbi nuovi, per spesa, viaggi e telefonate. Ricorda: con un verbo separabile il pronome va in mezzo."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "carry on",
+      "to continue (carry on + -ing, carry on with + noun). Similar: go on. Opposite: stop. Not separable.",
+      "continuare, andare avanti"
+     ],
+     [
+      "run out of",
+      "to have no more of something. Not separable.",
+      "finire, restare senza"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Carry on, I'm listening.",
+     "it": "Continua, ti ascolto."
+    },
+    {
+     "en": "She carried on working until midnight.",
+     "it": "Ha continuato a lavorare fino a mezzanotte."
+    },
+    {
+     "en": "Can we carry on with the lesson?",
+     "it": "Possiamo andare avanti con la lezione?"
+    },
+    {
+     "en": "We've run out of coffee.",
+     "it": "Abbiamo finito il caffè."
+    },
+    {
+     "en": "My phone is running out of battery.",
+     "it": "Il telefono sta finendo la batteria."
+    },
+    {
+     "en": "I ran out of time in the exam.",
+     "it": "All'esame mi è mancato il tempo."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: throw away, work out",
+   "title_it": "Phrasal verbs: throw away, work out",
+   "en": [
+    "Work out has three different meanings: read the examples carefully."
+   ],
+   "it": [
+    "Work out ha tre significati diversi: leggi bene gli esempi."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "throw away",
+      "to put something in the bin; also, to waste a chance. Related: keep (opposite). Separable.",
+      "buttare via; sprecare"
+     ],
+     [
+      "work out",
+      "to find an answer (separable); to do physical exercise; to end well (not separable).",
+      "capire, calcolare; allenarsi; andare a buon fine"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Don't throw away that receipt.",
+     "it": "Non buttare via quello scontrino."
+    },
+    {
+     "en": "This milk smells bad. Throw it away.",
+     "it": "Questo latte ha un cattivo odore. Buttalo."
+    },
+    {
+     "en": "Don't throw away this opportunity.",
+     "it": "Non sprecare questa occasione."
+    },
+    {
+     "en": "I can't work out this bill. Can you work it out?",
+     "it": "Non capisco questo conto. Ci riesci tu?"
+    },
+    {
+     "en": "He works out at the gym on Mondays.",
+     "it": "Il lunedì si allena in palestra."
+    },
+    {
+     "en": "I'm sure everything will work out.",
+     "it": "Sono sicuro che andrà tutto bene."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: check in, check out",
+   "title_it": "Phrasal verbs: check in, check out",
+   "en": [
+    "Check in and check out are very useful when you travel."
+   ],
+   "it": [
+    "Check in e check out sono utilissimi in viaggio."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "check in",
+      "to say you have arrived at a hotel or airport; to leave your bags at the airport. Separable with an object.",
+      "fare il check-in; imbarcare"
+     ],
+     [
+      "check out",
+      "to pay and leave a hotel (opposite of check in); also, to look at something (separable).",
+      "lasciare l'albergo; dare un'occhiata"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "We checked in at about four.",
+     "it": "Abbiamo fatto il check-in verso le quattro."
+    },
+    {
+     "en": "Have you checked in online?",
+     "it": "Hai fatto il check-in online?"
+    },
+    {
+     "en": "I checked two bags in.",
+     "it": "Ho imbarcato due valigie."
+    },
+    {
+     "en": "You have to check out by eleven.",
+     "it": "Bisogna lasciare la camera entro le undici."
+    },
+    {
+     "en": "They checked out early this morning.",
+     "it": "Hanno lasciato l'albergo stamattina presto."
+    },
+    {
+     "en": "Check out this website. Check it out!",
+     "it": "Dai un'occhiata a questo sito. Guardalo!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: call back, fill in",
+   "title_it": "Phrasal verbs: call back, fill in",
+   "en": [
+    "With me, you, him, her, it, us, them: call me back, fill it in."
+   ],
+   "it": [
+    "Con me, you, him, her, it, us, them: call me back, fill it in."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "call back",
+      "to phone someone again, or to return a call. Related: ring back. Separable.",
+      "richiamare"
+     ],
+     [
+      "fill in",
+      "to write information on a form. Similar: fill out. Separable.",
+      "compilare"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'm busy now. Can I call you back?",
+     "it": "Ora sono occupato. Posso richiamarti?"
+    },
+    {
+     "en": "She called back an hour later.",
+     "it": "Ha richiamato un'ora dopo."
+    },
+    {
+     "en": "Call the customer back before five.",
+     "it": "Richiama il cliente prima delle cinque."
+    },
+    {
+     "en": "Please fill in this form.",
+     "it": "Compila questo modulo, per favore."
+    },
+    {
+     "en": "I filled it in online.",
+     "it": "L'ho compilato online."
+    },
+    {
+     "en": "Have you filled your address in?",
+     "it": "Hai inserito l'indirizzo?"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: hurry up, slow down",
+   "title_it": "Phrasal verbs: hurry up, slow down",
+   "en": [
+    "These two are opposites: learn them together."
+   ],
+   "it": [
+    "Questi due sono contrari: imparali insieme."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "hurry up",
+      "to do something more quickly. Opposite: take your time. Separable with a person (hurry someone up).",
+      "sbrigarsi"
+     ],
+     [
+      "slow down",
+      "to go or do something more slowly. Opposite: speed up. Separable with an object.",
+      "rallentare"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Hurry up! The bus is coming.",
+     "it": "Sbrigati! Arriva l'autobus."
+    },
+    {
+     "en": "We'll miss the film if we don't hurry up.",
+     "it": "Perderemo il film se non ci sbrighiamo."
+    },
+    {
+     "en": "Can you hurry the children up?",
+     "it": "Puoi far sbrigare i bambini?"
+    },
+    {
+     "en": "Slow down, you're driving too fast.",
+     "it": "Rallenta, vai troppo veloce."
+    },
+    {
+     "en": "Could you slow down, please? I don't understand.",
+     "it": "Può parlare più lentamente? Non capisco."
+    },
+    {
+     "en": "The traffic slowed us down.",
+     "it": "Il traffico ci ha rallentato."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "We haven't got any eggs. We've ___ them.",
+   "q_it": "Non abbiamo uova. Le abbiamo finite.",
+   "options": [
+    "carried on",
+    "thrown in",
+    "run out of",
+    "worked out"
+   ],
+   "answer": 2,
+   "why": "Run out of = have no more.",
+   "why_it": "Run out of = non averne più."
+  },
+  {
+   "type": "mcq",
+   "q": "The speaker stopped for a moment and then ___ talking.",
+   "q_it": "L'oratore si è fermato un attimo e poi ha continuato.",
+   "options": [
+    "carried on",
+    "checked out",
+    "called back",
+    "filled in"
+   ],
+   "answer": 0,
+   "why": "Carry on + -ing = continue.",
+   "why_it": "Carry on + -ing = continuare."
+  },
+  {
+   "type": "mcq",
+   "q": "You arrive at a hotel. What do you do first?",
+   "q_it": "Arrivi in albergo. Che cosa fai per prima cosa?",
+   "options": [
+    "check out",
+    "check in",
+    "call back",
+    "work out"
+   ],
+   "answer": 1,
+   "why": "Check in on arrival; check out when you leave.",
+   "why_it": "Check in all'arrivo; check out quando parti."
+  },
+  {
+   "type": "mcq",
+   "q": "These shoes are broken. You can ___.",
+   "q_it": "Queste scarpe sono rotte. Puoi buttarle.",
+   "options": [
+    "throw away them",
+    "throw them away",
+    "throw away it",
+    "them throw away"
+   ],
+   "answer": 1,
+   "why": "Separable verb: the pronoun goes in the middle.",
+   "why_it": "Verbo separabile: il pronome va in mezzo."
+  },
+  {
+   "type": "mcq",
+   "q": "'I go to the gym to work out.' Here 'work out' means...",
+   "q_it": "Qui 'work out' significa...",
+   "options": [
+    "to find a solution",
+    "to finish a job",
+    "to end well",
+    "to do exercise"
+   ],
+   "answer": 3,
+   "why": "In a gym, work out = exercise.",
+   "why_it": "In palestra work out = allenarsi."
+  },
+  {
+   "type": "mcq",
+   "q": "The road is icy, so you should ___.",
+   "q_it": "La strada è ghiacciata, quindi dovresti rallentare.",
+   "options": [
+    "hurry up",
+    "carry on",
+    "slow down",
+    "check in"
+   ],
+   "answer": 2,
+   "why": "Icy road: go more slowly.",
+   "why_it": "Strada ghiacciata: andare più piano."
+  },
+  {
+   "type": "mcq",
+   "q": "'Sorry, I'm driving. I'll call you back.' What will the speaker do?",
+   "q_it": "Che cosa farà chi parla?",
+   "options": [
+    "phone later",
+    "shout at you",
+    "come to your house",
+    "write an email"
+   ],
+   "answer": 0,
+   "why": "Call back = phone again later.",
+   "why_it": "Call back = richiamare dopo."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "Please fill this form on.",
+    "Please fill the in form.",
+    "Please fill in it.",
+    "Please fill it in."
+   ],
+   "answer": 3,
+   "why": "Fill in is separable; the pronoun goes between fill and in.",
+   "why_it": "Fill in è separabile; il pronome va tra fill e in."
+  },
+  {
+   "type": "fill",
+   "q": "Can you ___ in this form, please?",
+   "q_it": "Può compilare questo modulo?",
+   "answers": [
+    "fill"
+   ],
+   "hint": "compilare",
+   "why": "Fill in = write the information.",
+   "why_it": "Fill in = compilare."
+  },
+  {
+   "type": "fill",
+   "q": "We have to check ___ before ten on our last day.",
+   "q_it": "L'ultimo giorno dobbiamo lasciare la camera prima delle dieci.",
+   "answers": [
+    "out"
+   ],
+   "hint": "lasciare l'albergo",
+   "why": "Check out = leave the hotel.",
+   "why_it": "Check out = lasciare l'albergo."
+  },
+  {
+   "type": "fill",
+   "q": "Hurry ___! We're late.",
+   "q_it": "Sbrigati! Siamo in ritardo.",
+   "answers": [
+    "up"
+   ],
+   "hint": "sbrigarsi",
+   "why": "Hurry up = be quick.",
+   "why_it": "Hurry up = sbrigarsi."
+  },
+  {
+   "type": "fill",
+   "q": "The printer has run out ___ paper.",
+   "q_it": "La stampante ha finito la carta.",
+   "answers": [
+    "of"
+   ],
+   "hint": "finire qualcosa",
+   "why": "Run out of + noun.",
+   "why_it": "Run out of + nome."
+  },
+  {
+   "type": "fill",
+   "q": "I rang Paul but he was in a meeting. He's going to call me ___.",
+   "q_it": "Ha detto che mi richiama.",
+   "answers": [
+    "back"
+   ],
+   "hint": "richiamare",
+   "why": "Call someone back.",
+   "why_it": "Call someone back = richiamare."
+  },
+  {
+   "type": "fill",
+   "q": "Don't stop. Carry ___ reading.",
+   "q_it": "Non fermarti. Continua a leggere.",
+   "answers": [
+    "on"
+   ],
+   "hint": "continuare",
+   "why": "Carry on + -ing.",
+   "why_it": "Carry on + -ing."
+  },
+  {
+   "type": "fill",
+   "q": "I threw ___ the old newspapers yesterday.",
+   "q_it": "Ieri ho buttato i vecchi giornali.",
+   "answers": [
+    "away",
+    "out"
+   ],
+   "hint": "buttare via",
+   "why": "Throw away (throw out is also used).",
+   "why_it": "Throw away (si usa anche throw out)."
+  },
+  {
+   "type": "fill",
+   "q": "It took me ages to ___ out the answer.",
+   "q_it": "Mi ci è voluto un sacco per capire la risposta.",
+   "answers": [
+    "work",
+    "figure",
+    "find"
+   ],
+   "hint": "capire, calcolare",
+   "why": "Work out = find the answer (figure out and find out are also possible).",
+   "why_it": "Work out = trovare la risposta (anche figure out e find out)."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "Could",
+    "you",
+    "slow",
+    "down",
+    "a",
+    "bit",
+    "please"
+   ],
+   "answers": [
+    "Could you slow down a bit please"
+   ],
+   "why": "Slow down = speak or go more slowly.",
+   "why_it": "Slow down = parlare o andare più piano."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "I",
+    "will",
+    "call",
+    "you",
+    "back",
+    "after",
+    "lunch"
+   ],
+   "answers": [
+    "I will call you back after lunch"
+   ],
+   "why": "Call + pronoun + back.",
+   "why_it": "Call + pronome + back."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "What",
+    "time",
+    "did",
+    "you",
+    "check",
+    "in"
+   ],
+   "answers": [
+    "What time did you check in"
+   ],
+   "why": "Did + subject + base verb for a past question.",
+   "why_it": "Did + soggetto + verbo base per una domanda al passato."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "We",
+    "are",
+    "running",
+    "out",
+    "of",
+    "time"
+   ],
+   "answers": [
+    "We are running out of time"
+   ],
+   "why": "Run out of in the present continuous: it is happening now.",
+   "why_it": "Run out of al present continuous: sta succedendo ora."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "carry on",
+   "it": "continuare",
+   "ex": "Carry on, please."
+  },
+  {
+   "id": "c2",
+   "en": "run out of",
+   "it": "restare senza",
+   "ex": "We've run out of bread."
+  },
+  {
+   "id": "c3",
+   "en": "throw away",
+   "it": "buttare via",
+   "ex": "Don't throw it away."
+  },
+  {
+   "id": "c4",
+   "en": "work out",
+   "it": "capire; allenarsi",
+   "ex": "I can't work it out."
+  },
+  {
+   "id": "c5",
+   "en": "check in",
+   "it": "fare il check-in",
+   "ex": "We checked in at six."
+  },
+  {
+   "id": "c6",
+   "en": "check out",
+   "it": "lasciare l'albergo; dare un'occhiata",
+   "ex": "Check out before noon."
+  },
+  {
+   "id": "c7",
+   "en": "call back",
+   "it": "richiamare",
+   "ex": "I'll call you back."
+  },
+  {
+   "id": "c8",
+   "en": "fill in",
+   "it": "compilare",
+   "ex": "Fill in the form."
+  },
+  {
+   "id": "c9",
+   "en": "hurry up",
+   "it": "sbrigarsi",
+   "ex": "Hurry up!"
+  },
+  {
+   "id": "c10",
+   "en": "slow down",
+   "it": "rallentare",
+   "ex": "Slow down, please."
+  }
+ ]
+}

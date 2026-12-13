@@ -49,6 +49,16 @@
           "label": "Present perfect continuous",
           "label_it": "Present perfect continuous",
           "date": "2026-11-19"
+        },
+        {
+          "label": "Future: will / going to",
+          "label_it": "Futuro: will / going to",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "Present continuous (future)",
+          "label_it": "Present continuous (futuro)",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -103,6 +113,11 @@
           "label": "too much / too many",
           "label_it": "too much / too many",
           "date": "2026-11-20"
+        },
+        {
+          "label": "Articles: a / an / the",
+          "label_it": "Articoli: a / an / the",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -224,6 +239,11 @@
           "label": "Week of 16 Nov: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down",
           "label_it": "Settimana del 16 nov: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down",
           "date": "2026-11-16"
+        },
+        {
+          "label": "Week of 14 Dec: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
+          "label_it": "Settimana del 14 dic: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -333,6 +353,21 @@
           "label": "Meeting people at a party",
           "label_it": "Conoscere persone a una festa",
           "date": "2026-11-16"
+        },
+        {
+          "label": "At the supermarket",
+          "label_it": "Al supermercato",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "Hiring a car",
+          "label_it": "Noleggiare un'auto",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "A short job interview",
+          "label_it": "Un breve colloquio",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -370,6 +405,16 @@
           "label": "Haven't Met You Yet (Michael Buble)",
           "label_it": "Haven't Met You Yet (Michael Buble)",
           "date": "2026-11-16"
+        },
+        {
+          "label": "What a Wonderful World (Louis Armstrong)",
+          "label_it": "What a Wonderful World (Louis Armstrong)",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "Count on Me (Bruno Mars)",
+          "label_it": "Count on Me (Bruno Mars)",
+          "date": "2026-12-14"
         }
       ]
     }

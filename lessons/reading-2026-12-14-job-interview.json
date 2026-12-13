@@ -1,0 +1,436 @@
+{
+ "kind": "reading",
+ "week": "2026-12-14",
+ "order": 3,
+ "situation": "A short job interview",
+ "situation_it": "Un breve colloquio di lavoro",
+ "title": "Reading: A short job interview",
+ "title_it": "Lettura: Un breve colloquio di lavoro",
+ "goal": "Understand a blog post about interviews and talk about your experience and plans in a short online interview.",
+ "goal_it": "Capire un post sui colloqui e parlare di esperienza e progetti in un breve colloquio online.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Key phrases",
+   "title_it": "Frasi chiave",
+   "en": [
+    "Learn these words and phrases first. Some are a little more difficult (B2)."
+   ],
+   "it": [
+    "Impara prima queste parole e frasi. Alcune sono un po' più difficili (B2)."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "interview",
+      "colloquio"
+     ],
+     [
+      "to apply for",
+      "candidarsi per"
+     ],
+     [
+      "CV",
+      "curriculum"
+     ],
+     [
+      "employer",
+      "datore di lavoro"
+     ],
+     [
+      "strength / weakness",
+      "punto di forza / debolezza"
+     ],
+     [
+      "to mute / unmute",
+      "disattivare / riattivare il microfono"
+     ],
+     [
+      "shift",
+      "turno"
+     ],
+     [
+      "Could you repeat that, please?",
+      "Può ripetere, per favore?"
+     ],
+     [
+      "to get back to someone",
+      "ricontattare qualcuno"
+     ],
+     [
+      "notice period (B2)",
+      "periodo di preavviso"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Blog: the interview I nearly spoiled",
+   "title_it": "Blog: il colloquio che stavo per rovinare",
+   "en": [
+    "Read the post once for the story, then again for the advice.",
+    "Last month I had my first video interview for years. I had applied for a part-time job in a bookshop, and I thought it would be easy because I love books. I was wrong, and I learnt a lot.",
+    "The manager asked, 'Tell me about a time when you solved a problem.' My mind went blank. Later a friend told me about the STAR method, which careers advisers often recommend. You describe the Situation, then the Task you had, then the Action you took, and finally the Result. It stops you from talking for five minutes without getting anywhere. Short, real examples from work, home or volunteering are all fine.",
+    "The technology was another lesson. I joined one minute before the start and my microphone did not work. The advice I read afterwards is to test the sound and the software in advance, and to log in at least half an hour early. It also helps to put the camera at eye level, to sit facing a window or a lamp, and to look at the camera, not at your own face. There is often a small delay, so wait a moment before you answer.",
+    "The part I did well was the end. I had written down two questions, about the training and about weekend shifts. The manager seemed pleased that I wanted to know. After the call, I sent a short email to thank her.",
+    "A few things helped me to feel calmer. I read the job description again and underlined what the shop was looking for. Then I recorded myself on my phone. It was painful to watch, but I noticed that I was speaking much too fast and saying 'um' in every sentence.",
+    "Did I get the job? Not that one. But I asked for feedback, and she said my examples were too general. I've been practising since then, and I've got another interview next week. This time I'm going to be ready."
+   ],
+   "it": [
+    "Leggi il post una volta per la storia, poi di nuovo per i consigli.",
+    "Il mese scorso ho fatto il primo colloquio in video dopo anni. Mi ero candidata per un lavoro part-time in una libreria e pensavo che sarebbe stato facile perché amo i libri. Mi sbagliavo, e ho imparato molto.",
+    "La responsabile mi ha chiesto: 'Mi parli di una volta in cui ha risolto un problema'. Vuoto totale. Poi un amico mi ha parlato del metodo STAR, spesso consigliato dagli orientatori. Descrivi la Situazione, poi il Compito che avevi, poi l'Azione che hai fatto e infine il Risultato. Ti evita di parlare cinque minuti senza arrivare a niente. Vanno bene esempi brevi e veri di lavoro, casa o volontariato.",
+    "La tecnologia è stata un'altra lezione. Sono entrata un minuto prima e il microfono non funzionava. Il consiglio letto dopo è di provare audio e programma in anticipo e di collegarsi almeno mezz'ora prima. Aiuta anche mettere la videocamera all'altezza degli occhi, stare di fronte a una finestra o a una lampada e guardare la videocamera, non la propria faccia. C'è spesso un piccolo ritardo, quindi aspetta un attimo prima di rispondere.",
+    "La parte che è andata bene è stata la fine. Avevo scritto due domande, sulla formazione e sui turni del weekend. La responsabile sembrava contenta che volessi saperlo. Dopo la chiamata le ho mandato una breve email di ringraziamento.",
+    "Alcune cose mi hanno aiutato a stare più calma. Ho riletto la descrizione del lavoro e ho sottolineato che cosa cercava il negozio. Poi mi sono registrata con il telefono. Rivedermi è stato penoso, ma ho notato che parlavo troppo in fretta e dicevo 'um' in ogni frase.",
+    "Ho avuto il posto? Quello no. Ma ho chiesto un parere e lei ha detto che i miei esempi erano troppo generici. Da allora mi esercito e la prossima settimana ho un altro colloquio. Stavolta sarò pronta."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "A short online interview",
+   "title_it": "Un breve colloquio online",
+   "en": [
+    "Read the conversation between Ms Carter and Elena.",
+    "Elena is having a video interview for a job in a cafe.",
+    "Ms Carter: Hello, Elena. Can you hear me all right?",
+    "Elena: Sorry, you're breaking up a little. Could you repeat that, please?",
+    "Ms Carter: Of course. I asked if you could hear me.",
+    "Elena: Yes, it's much better now.",
+    "Ms Carter: Good. Why have you applied for this job?",
+    "Elena: I enjoy working with people, and I'd like to improve my English.",
+    "Ms Carter: Have you worked in a cafe before?",
+    "Elena: Not in a cafe, but I worked in a bakery for two years.",
+    "Ms Carter: Tell me about a busy day there.",
+    "Elena: One Saturday the till stopped working. I wrote the orders on paper, and nobody had to wait long.",
+    "Ms Carter: Very good. Can you work at weekends?",
+    "Elena: I can work on Saturdays, but I'm not available on Sunday mornings.",
+    "Ms Carter: That's fine. Have you got any questions for me?",
+    "Elena: Yes. When will I hear from you?",
+    "Ms Carter: I'll get back to you by Friday."
+   ],
+   "it": [
+    "Leggi la conversazione tra Ms Carter ed Elena.",
+    "Elena fa un colloquio in video per un lavoro in un bar.",
+    "Ms Carter: Ciao Elena. Mi sente bene?",
+    "Elena: Scusi, va un po' a scatti. Può ripetere, per favore?",
+    "Ms Carter: Certo. Le ho chiesto se mi sente.",
+    "Elena: Sì, ora va molto meglio.",
+    "Ms Carter: Bene. Perché si è candidata per questo lavoro?",
+    "Elena: Mi piace lavorare con le persone e vorrei migliorare l'inglese.",
+    "Ms Carter: Ha già lavorato in un bar?",
+    "Elena: In un bar no, ma ho lavorato in una panetteria per due anni.",
+    "Ms Carter: Mi racconti una giornata intensa lì.",
+    "Elena: Un sabato la cassa si è bloccata. Ho scritto gli ordini su carta e nessuno ha dovuto aspettare molto.",
+    "Ms Carter: Molto bene. Può lavorare nel weekend?",
+    "Elena: Posso il sabato, ma la domenica mattina non sono disponibile.",
+    "Ms Carter: Va bene. Ha domande per me?",
+    "Elena: Sì. Quando avrò notizie?",
+    "Ms Carter: La ricontatto entro venerdì."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why did the writer expect the interview to be easy?",
+   "q_it": "Perché l'autrice pensava che il colloquio sarebbe stato facile?",
+   "options": [
+    "She had done many video calls",
+    "She liked what the shop sold",
+    "She had worked in a bookshop before",
+    "She already knew the manager"
+   ],
+   "answer": 1,
+   "why": "'Because I love books'. It was her first video interview for years, and no earlier bookshop job is mentioned.",
+   "why_it": "'Because I love books'. Era il primo colloquio video da anni e non si parla di precedenti in libreria."
+  },
+  {
+   "type": "mcq",
+   "q": "What problem does the STAR method help to avoid?",
+   "q_it": "Quale problema aiuta a evitare il metodo STAR?",
+   "options": [
+    "A long answer with no clear point",
+    "A microphone that does not work",
+    "A question about weekend shifts",
+    "A delay before the answer"
+   ],
+   "answer": 0,
+   "why": "It 'stops you from talking for five minutes without getting anywhere'.",
+   "why_it": "'Stops you from talking for five minutes without getting anywhere'."
+  },
+  {
+   "type": "mcq",
+   "q": "In STAR, 'I rang every customer to change the time' is the...",
+   "q_it": "In STAR, 'ho chiamato tutti i clienti per cambiare orario' è la...",
+   "options": [
+    "Situation",
+    "Task",
+    "Action",
+    "Result"
+   ],
+   "answer": 2,
+   "why": "It is what you did: the Action. The Result is what happened afterwards.",
+   "why_it": "È quello che hai fatto: Action. Il Result è ciò che è successo dopo."
+  },
+  {
+   "type": "mcq",
+   "q": "How was the writer's own timing different from the advice?",
+   "q_it": "In che cosa il comportamento dell'autrice differiva dal consiglio?",
+   "options": [
+    "She logged in thirty minutes late",
+    "She answered before the question ended",
+    "She sent her email before the call",
+    "She joined far too close to the start"
+   ],
+   "answer": 3,
+   "why": "She joined one minute before; the advice is at least half an hour early.",
+   "why_it": "È entrata un minuto prima; il consiglio è almeno mezz'ora prima."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true about the writer?",
+   "q_it": "Quale affermazione NON è vera sull'autrice?",
+   "options": [
+    "She had prepared questions in advance",
+    "She got the job after sending an email",
+    "She asked why she was not chosen",
+    "She has another interview soon"
+   ],
+   "answer": 1,
+   "why": "She says 'Not that one': she did not get the job.",
+   "why_it": "Dice 'Not that one': non ha avuto il posto."
+  },
+  {
+   "type": "mcq",
+   "q": "The manager's feedback suggests that next time the writer should...",
+   "q_it": "Il parere della responsabile suggerisce che la prossima volta l'autrice dovrebbe...",
+   "options": [
+    "ask fewer questions",
+    "choose a better camera",
+    "give more precise examples",
+    "talk for longer about books"
+   ],
+   "answer": 2,
+   "why": "Her examples were 'too general', so they should be more specific.",
+   "why_it": "Gli esempi erano 'too general', quindi vanno resi precisi."
+  },
+  {
+   "type": "mcq",
+   "q": "In the dialogue, what does Elena's bakery story show?",
+   "q_it": "Nel dialogo, che cosa mostra la storia della panetteria?",
+   "options": [
+    "She can find a solution when something goes wrong",
+    "She knows how to repair a till",
+    "She prefers working alone",
+    "She has never worked on a Saturday"
+   ],
+   "answer": 0,
+   "why": "The till broke and she used paper. She did not repair it (trap).",
+   "why_it": "La cassa si è rotta e lei ha usato la carta. Non l'ha riparata (trappola)."
+  },
+  {
+   "type": "mcq",
+   "q": "Elena can work any time at the weekend. (True, False or Not stated?)",
+   "q_it": "Elena può lavorare a qualsiasi ora nel weekend.",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 1,
+   "why": "She is not available on Sunday mornings.",
+   "why_it": "La domenica mattina non è disponibile."
+  },
+  {
+   "type": "mcq",
+   "q": "Elena's microphone was the cause of the bad sound. (True, False or Not stated?)",
+   "q_it": "Il microfono di Elena era la causa dell'audio disturbato.",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 2,
+   "why": "We only know the call was breaking up, not why.",
+   "why_it": "Sappiamo solo che la chiamata andava a scatti, non perché."
+  },
+  {
+   "type": "mcq",
+   "q": "'You're breaking up' means that...",
+   "q_it": "'You're breaking up' significa che...",
+   "options": [
+    "the call is going to end for ever",
+    "the person is upset",
+    "the person is taking a break",
+    "the sound keeps cutting out"
+   ],
+   "answer": 3,
+   "why": "On a call, breaking up = the sound is not continuous.",
+   "why_it": "In chiamata, breaking up = l'audio si interrompe."
+  },
+  {
+   "type": "fill",
+   "q": "Why have you applied ___ this job?",
+   "q_it": "Perché si è candidata per questo lavoro?",
+   "answers": [
+    "for"
+   ],
+   "hint": "preposizione",
+   "why": "apply for a job.",
+   "why_it": "apply for = candidarsi per."
+  },
+  {
+   "type": "fill",
+   "q": "I'll get ___ to you by Friday.",
+   "q_it": "La ricontatto entro venerdì.",
+   "answers": [
+    "back"
+   ],
+   "hint": "phrasal verb",
+   "why": "get back to someone = contact them again.",
+   "why_it": "get back to someone = ricontattare."
+  },
+  {
+   "type": "fill",
+   "q": "I enjoy ___ (work) with people.",
+   "q_it": "Mi piace lavorare con le persone.",
+   "answers": [
+    "working"
+   ],
+   "hint": "verbo + -ing",
+   "why": "enjoy + -ing.",
+   "why_it": "enjoy + -ing."
+  },
+  {
+   "type": "order",
+   "q": "Make a polite request.",
+   "q_it": "Forma una richiesta gentile.",
+   "words": [
+    "Could",
+    "you",
+    "repeat",
+    "that",
+    "please"
+   ],
+   "answers": [
+    "Could you repeat that please"
+   ],
+   "why": "Could you + base verb + please.",
+   "why_it": "Could you + verbo base + please."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "When",
+    "will",
+    "I",
+    "hear",
+    "from",
+    "you"
+   ],
+   "answers": [
+    "When will I hear from you"
+   ],
+   "why": "Question word + will + subject + base verb.",
+   "why_it": "Parola interrogativa + will + soggetto + verbo base."
+  },
+  {
+   "type": "explain",
+   "title": "Where this comes from",
+   "title_it": "Da dove viene questo testo",
+   "en": [
+    "The advice about STAR, preparation and video interviews comes from the National Careers Service (England). The blog writer, Elena and Ms Carter are invented."
+   ],
+   "it": [
+    "I consigli su STAR, preparazione e colloqui in video vengono dal National Careers Service (Inghilterra). L'autrice del blog, Elena e Ms Carter sono inventate."
+   ],
+   "links": [
+    {
+     "label": "National Careers Service: STAR method",
+     "url": "https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method",
+     "note": "Come usare il metodo STAR"
+    },
+    {
+     "label": "National Careers Service: video interviews",
+     "url": "https://nationalcareers.service.gov.uk/careers-advice/how-to-do-well-in-video-interviews",
+     "note": "Consigli per i colloqui in video"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "interview",
+   "it": "colloquio",
+   "ex": "I've got an interview next week."
+  },
+  {
+   "id": "c2",
+   "en": "to apply for",
+   "it": "candidarsi per",
+   "ex": "She applied for a job."
+  },
+  {
+   "id": "c3",
+   "en": "CV",
+   "it": "curriculum",
+   "ex": "Send us your CV."
+  },
+  {
+   "id": "c4",
+   "en": "feedback",
+   "it": "parere, riscontro",
+   "ex": "Can you give me some feedback?"
+  },
+  {
+   "id": "c5",
+   "en": "to mute",
+   "it": "disattivare il microfono",
+   "ex": "Please mute your microphone."
+  },
+  {
+   "id": "c6",
+   "en": "shift",
+   "it": "turno",
+   "ex": "I work the evening shift."
+  },
+  {
+   "id": "c7",
+   "en": "available",
+   "it": "disponibile",
+   "ex": "I'm available on Saturdays."
+  },
+  {
+   "id": "c8",
+   "en": "to get back to",
+   "it": "ricontattare",
+   "ex": "I'll get back to you."
+  },
+  {
+   "id": "c9",
+   "en": "till",
+   "it": "cassa",
+   "ex": "The till isn't working."
+  },
+  {
+   "id": "c10",
+   "en": "delay",
+   "it": "ritardo",
+   "ex": "There's a small delay."
+  },
+  {
+   "id": "c11",
+   "en": "volunteering",
+   "it": "volontariato",
+   "ex": "I learnt a lot from volunteering."
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "kind": "reading",
+ "week": "2026-12-14",
+ "order": 1,
+ "situation": "At the supermarket",
+ "situation_it": "Al supermercato e alla cassa",
+ "title": "Reading: At the supermarket",
+ "title_it": "Lettura: Al supermercato e alla cassa",
+ "goal": "Understand an article about British supermarkets and deal with the checkout politely.",
+ "goal_it": "Capire un articolo sui supermercati britannici e cavarsela alla cassa con gentilezza.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Key phrases",
+   "title_it": "Frasi chiave",
+   "en": [
+    "Learn these words and phrases first. Some are a little more difficult (B2)."
+   ],
+   "it": [
+    "Impara prima queste parole e frasi. Alcune sono un po' più difficili (B2)."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "checkout",
+      "cassa"
+     ],
+     [
+      "self-checkout",
+      "cassa automatica"
+     ],
+     [
+      "trolley / basket",
+      "carrello / cestino"
+     ],
+     [
+      "aisle",
+      "corsia"
+     ],
+     [
+      "use-by date",
+      "data di scadenza (sicurezza)"
+     ],
+     [
+      "best before date",
+      "da consumarsi preferibilmente entro (qualità)"
+     ],
+     [
+      "to run out of",
+      "finire, restare senza"
+     ],
+     [
+      "Would you like a bag?",
+      "Vuole un sacchetto?"
+     ],
+     [
+      "loyalty card",
+      "carta fedeltà"
+     ],
+     [
+      "reduced (B2)",
+      "scontato, a prezzo ridotto"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "A smarter trip to the supermarket",
+   "title_it": "Una spesa più furba",
+   "en": [
+    "Read the article once for the general idea, then again for the details.",
+    "Most of us think we know how to do the shopping. You take a trolley, you walk up and down the aisles, you pay and you go home. However, a visitor to Britain may notice a few small things that are worth knowing.",
+    "Start with the bags. In England, shops must charge at least ten pence for a single-use carrier bag, and the rule has applied to shops of all sizes since May 2021. There are exceptions, for example some bags for uncooked meat or for medicine from a pharmacy, but in the usual situation the bag is not free. That is why many people keep a folded bag in a coat pocket or in the car. It costs nothing to carry, and it saves money every week.",
+    "The second thing is the date on the food. There are two different labels, and people often confuse them. A use-by date is about safety. You should not eat the food after that day, even if it looks and smells fine, unless you cooked or froze it in time. A best before date is about quality. After it, the food is usually still safe, but it may not taste as good. A packet of dry pasta one week past its best before date is not a problem; chicken past its use-by date is.",
+    "Freezing is a useful trick. If you know you are not going to use something in time, you can freeze it before the use-by date and eat it later. Once you have defrosted it, you should use it within a day.",
+    "Finally, have a look for yellow price stickers. Many supermarkets reduce food that is close to its date, often later in the day. It can be a real bargain, but only if you are going to eat it soon. Cheap food that ends up in the bin is not cheap at all."
+   ],
+   "it": [
+    "Leggi l'articolo una volta per l'idea generale, poi di nuovo per i dettagli.",
+    "Quasi tutti pensiamo di saper fare la spesa. Prendi un carrello, giri per le corsie, paghi e torni a casa. Però chi visita la Gran Bretagna può notare alcune piccole cose che vale la pena sapere.",
+    "Cominciamo dai sacchetti. In Inghilterra i negozi devono far pagare almeno dieci pence un sacchetto monouso, e la regola vale per i negozi di ogni dimensione da maggio 2021. Ci sono eccezioni, per esempio alcuni sacchetti per la carne cruda o per le medicine in farmacia, ma di norma il sacchetto non è gratis. Per questo molti tengono una borsa piegata nella tasca del cappotto o in macchina. Portarla non costa nulla e fa risparmiare ogni settimana.",
+    "La seconda cosa è la data sul cibo. Ci sono due etichette diverse, che spesso si confondono. La data use-by riguarda la sicurezza: non dovresti mangiare il prodotto dopo quel giorno, anche se ha un bell'aspetto e un buon odore, a meno che tu l'abbia cucinato o congelato in tempo. La data best before riguarda la qualità: dopo, il cibo di solito è ancora sicuro ma può avere meno sapore. Un pacco di pasta secca oltre il best before di una settimana non è un problema; il pollo oltre la use-by sì.",
+    "Congelare è un trucco utile. Se sai che non userai qualcosa in tempo, puoi congelarlo prima della data use-by e mangiarlo più avanti. Una volta scongelato, va consumato entro un giorno.",
+    "Infine, cerca le etichette gialle con il prezzo. Molti supermercati scontano il cibo vicino alla scadenza, spesso più tardi nella giornata. Può essere un vero affare, ma solo se lo mangerai presto. Il cibo economico che finisce nel bidone non è affatto economico."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "At the checkout",
+   "title_it": "Alla cassa",
+   "en": [
+    "Read the conversation between Nina and the assistant.",
+    "Nina has finished her shopping and is waiting at the checkout.",
+    "Assistant: Hello there. Have you got a loyalty card?",
+    "Nina: No, I haven't. I'm only here for a week.",
+    "Assistant: No problem. Would you like a bag?",
+    "Nina: No, thanks. I've brought my own.",
+    "Assistant: Great. Just so you know, this salad has to be eaten today.",
+    "Nina: That's fine. I'm going to have it for lunch.",
+    "Assistant: And the chicken is dated tomorrow.",
+    "Nina: Oh, I'm cooking for friends on Saturday. I didn't notice.",
+    "Assistant: You could freeze it tonight, or I'll find you one with a later date.",
+    "Nina: Don't worry, I'll freeze it. Is there any fresh bread left?",
+    "Assistant: I'm afraid we've run out. There are some rolls in aisle two.",
+    "Nina: I'll leave it, thanks. There's a queue behind me.",
+    "Assistant: That's twelve pounds forty, please.",
+    "Nina: Can I pay with my phone?",
+    "Assistant: Of course. Just hold it over the reader."
+   ],
+   "it": [
+    "Leggi la conversazione tra Nina e il commesso.",
+    "Nina ha finito la spesa e aspetta alla cassa.",
+    "Commesso: Salve. Ha la carta fedeltà?",
+    "Nina: No. Sono qui solo per una settimana.",
+    "Commesso: Nessun problema. Vuole un sacchetto?",
+    "Nina: No, grazie. Ho portato la mia.",
+    "Commesso: Bene. La avviso che questa insalata va mangiata oggi.",
+    "Nina: Va bene. La mangio a pranzo.",
+    "Commesso: E il pollo scade domani.",
+    "Nina: Oh, cucino per degli amici sabato. Non ci avevo fatto caso.",
+    "Commesso: Può congelarlo stasera, oppure gliene trovo uno con una data successiva.",
+    "Nina: Non si preoccupi, lo congelo. È rimasto del pane fresco?",
+    "Commesso: Purtroppo l'abbiamo finito. Ci sono dei panini nella corsia due.",
+    "Nina: Lascio stare, grazie. C'è la fila dietro di me.",
+    "Commesso: Sono dodici sterline e quaranta.",
+    "Nina: Posso pagare con il telefono?",
+    "Commesso: Certo. Lo avvicini al lettore."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the writer mention a folded bag in a coat pocket?",
+   "q_it": "Perché l'autore parla di una borsa piegata nella tasca del cappotto?",
+   "options": [
+    "It is a way to avoid paying each time",
+    "It is required by law in England",
+    "It keeps food fresh for longer",
+    "It is the only bag shops accept"
+   ],
+   "answer": 0,
+   "why": "It 'saves money every week' because single-use bags cost at least 10p. No law says you must carry one (trap: the law is about charging).",
+   "why_it": "'Saves money every week' perché i sacchetti monouso costano almeno 10p. La legge riguarda il far pagare, non il portare una borsa (trappola)."
+  },
+  {
+   "type": "mcq",
+   "q": "You find a yoghurt-style product with a use-by date of yesterday. It smells fine. According to the article, you should...",
+   "q_it": "Trovi un prodotto con use-by di ieri. Ha un buon odore. Secondo l'articolo dovresti...",
+   "options": [
+    "eat it quickly, today",
+    "not eat it",
+    "eat it if it was kept cold",
+    "freeze it now for later"
+   ],
+   "answer": 1,
+   "why": "Use-by is about safety, even if it looks and smells fine. Freezing only works before the date (trap).",
+   "why_it": "Use-by riguarda la sicurezza, anche se ha un buon odore. Congelare vale solo prima della data (trappola)."
+  },
+  {
+   "type": "mcq",
+   "q": "Which example does the writer use to show that not all old dates are a problem?",
+   "q_it": "Quale esempio usa l'autore per mostrare che non tutte le date passate sono un problema?",
+   "options": [
+    "Chicken frozen in time",
+    "A salad at the checkout",
+    "Dry pasta a week past best before",
+    "Meat in a free bag"
+   ],
+   "answer": 2,
+   "why": "Paragraph 3 compares dry pasta (fine) with chicken past its use-by date (not fine).",
+   "why_it": "Il terzo paragrafo confronta la pasta secca (nessun problema) con il pollo oltre la use-by (problema)."
+  },
+  {
+   "type": "mcq",
+   "q": "What is the writer's advice about reduced food?",
+   "q_it": "Qual è il consiglio dell'autore sul cibo scontato?",
+   "options": [
+    "Buy as much as possible late in the day",
+    "Avoid it because it is not safe",
+    "Buy it only if it can't be frozen",
+    "Buy it only if you will really use it soon"
+   ],
+   "answer": 3,
+   "why": "'Only if you are going to eat it soon': food in the bin is not cheap.",
+   "why_it": "'Only if you are going to eat it soon': il cibo buttato non è economico."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true according to the article?",
+   "q_it": "Quale affermazione NON è vera secondo l'articolo?",
+   "options": [
+    "Some bags can be given without a charge",
+    "Defrosted food should be used within a day",
+    "The bag charge is only for large shops",
+    "Best before is mainly about quality"
+   ],
+   "answer": 2,
+   "why": "The article says the charge applies to shops of all sizes. The other three are stated.",
+   "why_it": "L'articolo dice che l'addebito vale per negozi di ogni dimensione. Le altre tre ci sono."
+  },
+  {
+   "type": "mcq",
+   "q": "In the dialogue, why does the date on the chicken matter to Nina?",
+   "q_it": "Nel dialogo, perché la data del pollo è importante per Nina?",
+   "options": [
+    "She wants to eat it for lunch",
+    "She plans to cook it some days later",
+    "She has run out of space at home",
+    "She thinks it is too expensive"
+   ],
+   "answer": 1,
+   "why": "It is dated tomorrow, but she is cooking on Saturday. Lunch is about the salad (trap).",
+   "why_it": "Scade domani, ma lei cucina sabato. Il pranzo riguarda l'insalata (trappola)."
+  },
+  {
+   "type": "mcq",
+   "q": "Nina says 'I'll leave it, thanks.' What does she decide not to do?",
+   "q_it": "Nina dice 'I'll leave it'. Che cosa decide di non fare?",
+   "options": [
+    "Pay for the chicken",
+    "Use her phone to pay",
+    "Join the queue again tomorrow",
+    "Go and get rolls from aisle two"
+   ],
+   "answer": 3,
+   "why": "'It' refers to the bread alternative: the rolls. She leaves them because of the queue.",
+   "why_it": "'It' si riferisce all'alternativa al pane: i panini. Rinuncia per la fila."
+  },
+  {
+   "type": "mcq",
+   "q": "Nina has visited this supermarket many times before. (True, False or Not stated?)",
+   "q_it": "Nina è già stata molte volte in questo supermercato.",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 2,
+   "why": "We know she is here for a week and has no loyalty card, but nothing says how many times she has visited.",
+   "why_it": "Sappiamo che è qui per una settimana e non ha la carta, ma non si dice quante volte è venuta."
+  },
+  {
+   "type": "mcq",
+   "q": "'We've run out' means that the shop...",
+   "q_it": "'We've run out' significa che il negozio...",
+   "options": [
+    "has no more of it",
+    "has just received it",
+    "is about to close",
+    "has put it in another aisle"
+   ],
+   "answer": 0,
+   "why": "Run out (of) = have no more left.",
+   "why_it": "Run out (of) = non averne più."
+  },
+  {
+   "type": "mcq",
+   "q": "A 'reduced' product is one that...",
+   "q_it": "Un prodotto 'reduced' è uno che...",
+   "options": [
+    "is smaller than usual",
+    "costs less than before",
+    "contains less sugar",
+    "has been returned"
+   ],
+   "answer": 1,
+   "why": "In a shop, reduced means the price has gone down.",
+   "why_it": "In negozio reduced significa che il prezzo è sceso."
+  },
+  {
+   "type": "fill",
+   "q": "Would you ___ a bag?",
+   "q_it": "Vuole un sacchetto?",
+   "answers": [
+    "like"
+   ],
+   "hint": "offerta gentile",
+   "why": "Would you like...? is the polite offer.",
+   "why_it": "Would you like...? è l'offerta gentile."
+  },
+  {
+   "type": "fill",
+   "q": "I'm afraid we've run out ___ milk.",
+   "q_it": "Purtroppo abbiamo finito il latte.",
+   "answers": [
+    "of"
+   ],
+   "hint": "preposizione",
+   "why": "run out of + noun.",
+   "why_it": "run out of + nome."
+  },
+  {
+   "type": "fill",
+   "q": "This salad has to be ___ today.",
+   "q_it": "Questa insalata va mangiata oggi.",
+   "answers": [
+    "eaten"
+   ],
+   "hint": "participio di eat",
+   "why": "has to be + past participle.",
+   "why_it": "has to be + participio passato."
+  },
+  {
+   "type": "order",
+   "q": "Make a polite question.",
+   "q_it": "Forma una domanda gentile.",
+   "words": [
+    "Can",
+    "I",
+    "pay",
+    "with",
+    "my",
+    "phone"
+   ],
+   "answers": [
+    "Can I pay with my phone"
+   ],
+   "why": "Can I + base verb asks for permission.",
+   "why_it": "Can I + verbo base chiede il permesso."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "Is",
+    "there",
+    "any",
+    "fresh",
+    "bread",
+    "left"
+   ],
+   "answers": [
+    "Is there any fresh bread left"
+   ],
+   "why": "Is there any + noun + left?",
+   "why_it": "Is there any + nome + left?"
+  },
+  {
+   "type": "explain",
+   "title": "Where this comes from",
+   "title_it": "Da dove viene questo testo",
+   "en": [
+    "The facts about carrier bags and food dates come from GOV.UK. The article is written in my own words. Rules can change, so check the official pages. They are about England for the bag charge."
+   ],
+   "it": [
+    "Le informazioni su sacchetti e scadenze vengono da GOV.UK. L'articolo è scritto con parole mie. Le regole possono cambiare, quindi controlla le pagine ufficiali. L'addebito dei sacchetti descritto riguarda l'Inghilterra."
+   ],
+   "links": [
+    {
+     "label": "GOV.UK: carrier bag charges",
+     "url": "https://www.gov.uk/guidance/carrier-bag-charges-retailers-responsibilities",
+     "note": "Regole sui sacchetti in Inghilterra"
+    },
+    {
+     "label": "GOV.UK: best before and use-by dates",
+     "url": "https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates",
+     "note": "Le due date sul cibo"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "checkout",
+   "it": "cassa",
+   "ex": "There's a queue at the checkout."
+  },
+  {
+   "id": "c2",
+   "en": "aisle",
+   "it": "corsia",
+   "ex": "The rice is in aisle three."
+  },
+  {
+   "id": "c3",
+   "en": "trolley",
+   "it": "carrello",
+   "ex": "Take a trolley."
+  },
+  {
+   "id": "c4",
+   "en": "use-by date",
+   "it": "data di scadenza (sicurezza)",
+   "ex": "Check the use-by date."
+  },
+  {
+   "id": "c5",
+   "en": "best before date",
+   "it": "da consumarsi preferibilmente entro",
+   "ex": "It's past its best before date."
+  },
+  {
+   "id": "c6",
+   "en": "to run out of",
+   "it": "restare senza",
+   "ex": "We've run out of eggs."
+  },
+  {
+   "id": "c7",
+   "en": "reduced",
+   "it": "scontato",
+   "ex": "I bought a reduced loaf."
+  },
+  {
+   "id": "c8",
+   "en": "to defrost",
+   "it": "scongelare",
+   "ex": "Defrost it in the fridge."
+  },
+  {
+   "id": "c9",
+   "en": "loyalty card",
+   "it": "carta fedeltà",
+   "ex": "Have you got a loyalty card?"
+  },
+  {
+   "id": "c10",
+   "en": "single-use",
+   "it": "monouso",
+   "ex": "A single-use bag."
+  },
+  {
+   "id": "c11",
+   "en": "bargain",
+   "it": "affare",
+   "ex": "It was a real bargain."
+  }
+ ]
+}

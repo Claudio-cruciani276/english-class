@@ -189,6 +189,15 @@
     "exercises": 45
   },
   {
+    "id": "2026-12-14",
+    "title": "Future: will and going to + a / an and the",
+    "title_it": "Futuro: will e going to + a / an e the",
+    "goal": "Choose between will, going to and the present continuous for the future, use a / an and the, and refresh all the tenses after the break.",
+    "goal_it": "Scegliere tra will, going to e present continuous per il futuro, usare a / an e the e rinfrescare tutti i tempi dopo la pausa.",
+    "minutes": 30,
+    "exercises": 25
+  },
+  {
     "id": "phrasal-2026-11-09",
     "kind": "phrasal",
     "week": "2026-11-09",
@@ -209,6 +218,18 @@
     "title_it": "Phrasal verbs della settimana",
     "goal": "Learn ten more phrasal verbs for travel and daily life and see how to use them in different sentences.",
     "goal_it": "Imparare altri dieci phrasal verbs per viaggi e vita quotidiana e vedere come usarli in frasi diverse.",
+    "minutes": 20,
+    "exercises": 20
+  },
+  {
+    "id": "phrasal-2026-12-14",
+    "kind": "phrasal",
+    "week": "2026-12-14",
+    "order": 1,
+    "title": "Phrasal verbs of the week",
+    "title_it": "Phrasal verbs della settimana",
+    "goal": "Learn ten new phrasal verbs for shopping, travel and phone calls.",
+    "goal_it": "Imparare dieci nuovi phrasal verbs per spesa, viaggi e telefonate.",
     "minutes": 20,
     "exercises": 20
   },
@@ -321,6 +342,42 @@
     "exercises": 16
   },
   {
+    "id": "reading-2026-12-14-car-hire",
+    "kind": "reading",
+    "week": "2026-12-14",
+    "order": 2,
+    "title": "Reading: Hiring a car",
+    "title_it": "Lettura: Noleggiare un'auto",
+    "goal": "Understand an email with advice about hiring a car in Britain and ask the right questions at the desk.",
+    "goal_it": "Capire un'email con consigli sul noleggio di un'auto in Gran Bretagna e fare le domande giuste al banco.",
+    "minutes": 25,
+    "exercises": 15
+  },
+  {
+    "id": "reading-2026-12-14-job-interview",
+    "kind": "reading",
+    "week": "2026-12-14",
+    "order": 3,
+    "title": "Reading: A short job interview",
+    "title_it": "Lettura: Un breve colloquio di lavoro",
+    "goal": "Understand a blog post about interviews and talk about your experience and plans in a short online interview.",
+    "goal_it": "Capire un post sui colloqui e parlare di esperienza e progetti in un breve colloquio online.",
+    "minutes": 25,
+    "exercises": 15
+  },
+  {
+    "id": "reading-2026-12-14-supermarket",
+    "kind": "reading",
+    "week": "2026-12-14",
+    "order": 1,
+    "title": "Reading: At the supermarket",
+    "title_it": "Lettura: Al supermercato e alla cassa",
+    "goal": "Understand an article about British supermarkets and deal with the checkout politely.",
+    "goal_it": "Capire un articolo sui supermercati britannici e cavarsela alla cassa con gentilezza.",
+    "minutes": 25,
+    "exercises": 15
+  },
+  {
     "id": "song-2026-11-02-yellow",
     "kind": "song",
     "week": "2026-11-02",
@@ -397,5 +454,31 @@
     "goal_it": "Impara prima le parole, nota haven't ... yet e il modo in cui la canzone parla del futuro, e pensa alla differenza tra aspettare e sperare.",
     "minutes": 25,
     "exercises": 14
+  },
+  {
+    "id": "song-2026-12-14-count-on-me",
+    "kind": "song",
+    "week": "2026-12-14",
+    "order": 2,
+    "artist": "Bruno Mars",
+    "title": "Count on Me",
+    "title_it": "Count on Me",
+    "goal": "Learn the words first, notice if + will, can and be supposed to, and think about what the song says a good friend does.",
+    "goal_it": "Impara prima le parole, nota if + will, can e be supposed to, e pensa a che cosa fa un buon amico secondo la canzone.",
+    "minutes": 25,
+    "exercises": 15
+  },
+  {
+    "id": "song-2026-12-14-what-a-wonderful-world",
+    "kind": "song",
+    "week": "2026-12-14",
+    "order": 1,
+    "artist": "Louis Armstrong",
+    "title": "What a Wonderful World",
+    "title_it": "What a Wonderful World",
+    "goal": "Learn the words first, notice What a ..., see + verb and will, and think about why small, ordinary things can matter so much.",
+    "goal_it": "Impara prima le parole, nota What a ..., see + verbo e will, e pensa a perché le piccole cose quotidiane possano contare così tanto.",
+    "minutes": 25,
+    "exercises": 15
   }
 ]

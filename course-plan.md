@@ -89,6 +89,16 @@ REGOLA DELLA SETTIMANA (admin, 15 novembre): in ogni lezione di grammatica il bl
 - Sab 19 dic: verifica da 20 punti con la scelta del tempo al centro (regola della sezione 2). Dom 20 dic: ripasso.
 - Phrasal verbs: come proposta nella sezione 7 (lista del 14 dicembre).
 
+### Settimana 21-27 dicembre (bozza di Claude, da rivedere nel weekend)
+
+- Lun 21 dic, grammatica: FIRST CONDITIONAL (if + present simple, will + verbo base; niente will dopo if; unless come cenno) + when / as soon as / before / after con il presente per il futuro. Ripasso a rotazione di tutti i tempi e di will / going to.
+- Mar 22 dic, grammatica: PRESENT SIMPLE per orari futuri e confronto con present continuous, going to, will (quale futuro?) + articoli con i luoghi (go to school / to the school, at home, go to bed, the cinema). Ripasso dei comparativi e superlativi.
+- Mer 23 dic, listening: i programmi per le feste (due amici organizzano una cena e i regali): futuro, first conditional, comparativi.
+- Gio 24 dic, grammatica: USED TO (abitudini passate che non ci sono più; did you use to...?) contro past simple e present simple con usually. Ripasso dei verbi modali e di countable / uncountable. Lezione da fare con calma (vigilia).
+- Ven 25 dic, writing: un biglietto di auguri e tre buoni propositi (will, going to, first conditional). Testo leggero, è Natale.
+- Sab 26 dic: verifica da 20 punti con la scelta del tempo al centro (regola della sezione 2: passati, present perfect, futuri). Dom 27 dic: ripasso.
+- Phrasal verbs: lista proposta nella sezione 7 (21 dicembre). Canzoni: coppia in coda (songs-queue.json). Reading: alla reception di un ufficio, reclamare un prodotto in negozio, prenotare un tavolo al telefono.
+
 ## 4. Linee guida di contenuto per argomento
 
 ### Past simple
@@ -254,6 +264,10 @@ Esempi originali con una scena di stanza (la lampada e' sopra il tavolo, il gatt
 | 2026-11-20 ven | writing | Email di una vacanza (present perfect, past simple, going to / would like to) | Language boost: no, a little / a few, too much / too many, too + aggettivo; here / there / over there; modello di email, checklist, 26 esercizi, compito libero (non corretto dall'app). Weekend 21-22: due test speciali come da piano |
 | 2026-11-21 sab | verifica speciale | Test 1 (grammatica): 30 esercizi di grammatica (17 sulla scelta del tempo), 8 correzioni di errori tipici, 7 domande su 2 testi brevi | 45 punti, 50 minuti, niente audio. Argomenti: tutti i tempi, in/on/at, stanza, whose, this/those, quantificatori, pronomi, possessivi, genitivo, doppia negazione, will/going to, love + -ing. Domani test 2 (vocabolario e phrasal verbs) |
 | 2026-11-22 dom | verifica speciale | Test 2 (vocabolario e phrasal verbs): 30 domande di vocabolario (aeroporto, medico, ristorante, indicazioni, treni, vestiti, stanza, tempo, canzoni, frasi di small talk) + 15 sui phrasal verbs delle settimane 9 e 16 novembre | 45 punti, 50 minuti, niente audio. Da domani PAUSA fino al 29 novembre, si riprende il 30 |
+| 2026-12-14 lun | grammatica | Futuro: will e going to (+ present continuous per appuntamenti) | a / an e the; ripasso a rotazione di tutti i tempi (7 esercizi). 25 esercizi, 4 schermate. Prima lezione dopo la pausa |
+| 2026-12-14 lun | reading | supermercato e cassa (articolo), noleggio auto (email), breve colloquio di lavoro (post di blog) | settimana 14-20 dicembre, standard sezione 8; fatti da GOV.UK, Compare the Market, National Careers Service |
+| 2026-12-14 lun | canzoni | What a Wonderful World (Louis Armstrong), Count on Me (Bruno Mars) | coppia in coda (status proposed) |
+| 2026-12-14 lun | phrasal verbs | carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down | dieci verbi nuovi |
 
 Reading già fatti: aeroporto, ristorante, indicazioni, hotel, shopping per vestiti, dal medico e in farmacia, biglietti di treno e autobus, piano al telefono, festa e small talk. Canzoni già fatte: Young and Beautiful, Yellow (settimana 2-8 novembre), This Is the Life, Starlight (settimana 9-15 novembre), Have You Ever Seen the Rain?, Haven't Met You Yet (settimana 16-22 novembre).
 
@@ -292,6 +306,7 @@ Ogni settimana, la domenica notte (quando domani e' lunedi), insieme a reading e
 Verbi gia' fatti:
 - Settimana 9 novembre: get up, come back, turn on, turn off, put on, take off, find out, give up, break down, look forward to.
 - Settimana 16 novembre: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down.
+- Settimana 14 dicembre: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down.
 
 Proposta per le prossime settimane (da rivedere nel weekend, modificabile):
 - 16 novembre: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down.

@@ -1,0 +1,431 @@
+{
+ "kind": "song",
+ "week": "2026-12-14",
+ "order": 1,
+ "artist": "Louis Armstrong",
+ "title": "What a Wonderful World",
+ "title_it": "What a Wonderful World",
+ "goal": "Learn the words first, notice What a ..., see + verb and will, and think about why small, ordinary things can matter so much.",
+ "goal_it": "Impara prima le parole, nota What a ..., see + verbo e will, e pensa a perché le piccole cose quotidiane possano contare così tanto.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "About the song",
+   "title_it": "Sulla canzone",
+   "en": [
+    "Title: What a Wonderful World. Artist: Louis Armstrong, an American singer and trumpet player. The song was released in 1967. It is slow and calm, and it looks at the world with gratitude.",
+    "Search for the title and the artist in your own music app. Listen three times this week, each time with a different job:",
+    "Listening 1: catch the words from the next screen. Listening 2: notice the grammar points. Listening 3: think about what the singer chooses to notice, and what he leaves out."
+   ],
+   "it": [
+    "Titolo: What a Wonderful World. Artista: Louis Armstrong, cantante e trombettista americano. La canzone è uscita nel 1967. È lenta e calma e guarda il mondo con gratitudine.",
+    "Cerca titolo e artista nella tua app di musica. Ascoltala tre volte questa settimana, ogni volta con un compito diverso:",
+    "Ascolto 1: individua le parole della prossima schermata. Ascolto 2: nota i punti di grammatica. Ascolto 3: pensa a che cosa il cantante sceglie di notare e a che cosa lascia fuori."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words you will hear",
+   "title_it": "Parole che sentirai",
+   "en": [
+    "These words are in the song or very close to its world. Learn them first, then try to catch them while you listen."
+   ],
+   "it": [
+    "Queste parole sono nella canzone o molto vicine al suo mondo. Imparale prima, poi prova a riconoscerle mentre ascolti."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano",
+     "Example"
+    ],
+    "rows": [
+     [
+      "to bloom",
+      "fiorire",
+      "The cherry trees bloom in spring."
+     ],
+     [
+      "sky",
+      "cielo",
+      "The sky was clear this morning."
+     ],
+     [
+      "cloud",
+      "nuvola",
+      "There isn't a single cloud today."
+     ],
+     [
+      "bright",
+      "luminoso",
+      "It's a bright, cold day."
+     ],
+     [
+      "blessed",
+      "benedetto, fortunato",
+      "We felt blessed to have such good neighbours."
+     ],
+     [
+      "rainbow",
+      "arcobaleno",
+      "We saw a rainbow after the storm."
+     ],
+     [
+      "face",
+      "viso, faccia",
+      "I never forget a face."
+     ],
+     [
+      "to shake hands",
+      "stringersi la mano",
+      "The two managers shook hands."
+     ],
+     [
+      "to cry",
+      "piangere",
+      "The baby cried all night."
+     ],
+     [
+      "to grow",
+      "crescere",
+      "Children grow so quickly."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mcq",
+   "q": "We planted the seeds in March and they ___ in June.",
+   "q_it": "Abbiamo piantato i semi a marzo e sono fioriti a giugno.",
+   "options": [
+    "cried",
+    "bloomed",
+    "shook",
+    "shone"
+   ],
+   "answer": 1,
+   "why": "Flowers bloom when they open.",
+   "why_it": "I fiori 'bloom' quando si aprono."
+  },
+  {
+   "type": "fill",
+   "q": "They met for the first time and shook ___.",
+   "q_it": "Si sono incontrati per la prima volta e si sono stretti la mano.",
+   "answers": [
+    "hands"
+   ],
+   "hint": "plurale",
+   "why": "To shake hands is always plural.",
+   "why_it": "To shake hands è sempre al plurale."
+  },
+  {
+   "type": "mcq",
+   "q": "'We were blessed with good weather.' This means we...",
+   "q_it": "Significa che noi...",
+   "options": [
+    "complained about the weather",
+    "checked the weather",
+    "were very lucky with the weather",
+    "did not expect any weather"
+   ],
+   "answer": 2,
+   "why": "Blessed = lucky, grateful for something good.",
+   "why_it": "Blessed = fortunati, grati per qualcosa di buono."
+  },
+  {
+   "type": "explain",
+   "title": "Three grammar points to watch for",
+   "title_it": "Tre punti di grammatica da notare",
+   "en": [
+    "1. Exclamations: What a + adjective + singular noun! With uncountable or plural nouns there is no a: What lovely weather! What kind people!",
+    "2. Verbs of perception: see, hear, watch + person or thing + verb. Base verb for the whole action (I saw him leave), -ing for an action in progress (I saw him waiting).",
+    "3. Will for a prediction: the singer looks ahead and guesses what younger people will do and know. Notice also much more than, a strong comparison.",
+    "Listening 2: notice these three points."
+   ],
+   "it": [
+    "1. Esclamazioni: What a + aggettivo + nome singolare! Con nomi non numerabili o plurali non si mette a: What lovely weather! What kind people!",
+    "2. Verbi di percezione: see, hear, watch + persona o cosa + verbo. Verbo base per l'azione intera (I saw him leave), -ing per un'azione in corso (I saw him waiting).",
+    "3. Will per una previsione: il cantante guarda avanti e immagina che cosa faranno e sapranno i più giovani. Nota anche much more than, un confronto forte.",
+    "Ascolto 2: nota questi tre punti."
+   ],
+   "examples": [
+    {
+     "en": "What a beautiful garden!",
+     "it": "Che bel giardino!"
+    },
+    {
+     "en": "I heard my neighbour singing in the shower.",
+     "it": "Ho sentito il mio vicino che cantava sotto la doccia."
+    },
+    {
+     "en": "My niece will know much more about computers than I do.",
+     "it": "Mia nipote ne saprà molto più di me di computer."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the correct exclamation.",
+   "q_it": "Scegli l'esclamazione corretta.",
+   "options": [
+    "What beautiful day!",
+    "What a beautiful weather!",
+    "How a beautiful day!",
+    "What beautiful flowers!"
+   ],
+   "answer": 3,
+   "why": "Plural noun: What + adjective + noun, without a.",
+   "why_it": "Nome plurale: What + aggettivo + nome, senza a."
+  },
+  {
+   "type": "fill",
+   "q": "What ___ amazing view!",
+   "q_it": "Che vista incredibile!",
+   "answers": [
+    "an"
+   ],
+   "hint": "a o an?",
+   "why": "Singular countable noun; amazing starts with a vowel sound.",
+   "why_it": "Nome singolare; amazing inizia con suono vocalico."
+  },
+  {
+   "type": "mcq",
+   "q": "I looked out of the window and saw some children ___ football.",
+   "q_it": "Ho guardato dalla finestra e ho visto dei bambini che giocavano a calcio.",
+   "options": [
+    "playing",
+    "to play",
+    "played",
+    "are playing"
+   ],
+   "answer": 0,
+   "why": "See + people + -ing: the action was in progress.",
+   "why_it": "See + persone + -ing: l'azione era in corso."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "I",
+    "think",
+    "they",
+    "will",
+    "learn",
+    "a",
+    "lot"
+   ],
+   "answers": [
+    "I think they will learn a lot"
+   ],
+   "why": "I think + will: a prediction.",
+   "why_it": "I think + will: una previsione."
+  },
+  {
+   "type": "explain",
+   "title": "Now listen",
+   "title_it": "Ora ascolta",
+   "en": [
+    "Now listen to the song two times. First, catch the words from the table. Second, notice the three grammar points.",
+    "Then answer the questions about the meaning. Think about the whole song, not about single words."
+   ],
+   "it": [
+    "Ora ascolta la canzone due volte. Prima individua le parole della tabella. Poi nota i tre punti di grammatica.",
+    "Poi rispondi alle domande sul significato. Pensa a tutta la canzone, non alle singole parole."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "What is the narrator's main way of showing that the world is wonderful?",
+   "q_it": "In che modo principale il narratore mostra che il mondo è meraviglioso?",
+   "options": [
+    "By describing one special day in his life",
+    "By listing ordinary things he can see and hear",
+    "By comparing his country with other places",
+    "By telling the story of how he became happy"
+   ],
+   "answer": 1,
+   "why": "The song collects everyday sights: nature, the sky, people. There is no story and no comparison.",
+   "why_it": "La canzone raccoglie immagini quotidiane: natura, cielo, persone. Non c'è una storia né un confronto."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the narrator pay attention to friends greeting each other?",
+   "q_it": "Perché il narratore si sofferma sugli amici che si salutano?",
+   "options": [
+    "He feels left out of their group",
+    "He wants to show that manners have changed",
+    "He hears real affection behind a simple habit",
+    "He thinks their words are not sincere"
+   ],
+   "answer": 2,
+   "why": "A normal greeting becomes, for him, a sign of love between people.",
+   "why_it": "Un saluto normale diventa per lui un segno di affetto fra le persone."
+  },
+  {
+   "type": "mcq",
+   "q": "What do the colours in the song mainly do?",
+   "q_it": "Che funzione hanno soprattutto i colori nella canzone?",
+   "options": [
+    "They make familiar things feel fresh, as if seen for the first time",
+    "They show the different seasons of one year",
+    "They stand for different moods, some of them angry",
+    "They describe a painting that the singer owns"
+   ],
+   "answer": 0,
+   "why": "Simple colours attached to nature and sky invite us to look again. No painting, no anger.",
+   "why_it": "Colori semplici legati a natura e cielo invitano a guardare di nuovo. Niente quadro, niente rabbia."
+  },
+  {
+   "type": "mcq",
+   "q": "The part about babies suggests that the narrator...",
+   "q_it": "La parte sui bambini suggerisce che il narratore...",
+   "options": [
+    "is sad that he will not have children",
+    "believes children should not have to learn so much",
+    "remembers his own childhood with regret",
+    "accepts that the next generation will go further than him"
+   ],
+   "answer": 3,
+   "why": "He predicts they will know far more than he will, and he says it calmly, without jealousy.",
+   "why_it": "Prevede che sapranno molto più di lui e lo dice con serenità, senza invidia."
+  },
+  {
+   "type": "mcq",
+   "q": "Which idea is NOT really part of the song?",
+   "q_it": "Quale idea NON fa davvero parte della canzone?",
+   "options": [
+    "Day and night can both be good",
+    "The world's problems must be solved before we can enjoy it",
+    "People's faces are part of what makes the world beautiful",
+    "Reflecting quietly is a way of appreciating life"
+   ],
+   "answer": 1,
+   "why": "The song does not put conditions on gratitude and does not discuss problems.",
+   "why_it": "La canzone non mette condizioni alla gratitudine e non discute i problemi."
+  },
+  {
+   "type": "mcq",
+   "q": "Which summary is best?",
+   "q_it": "Quale riassunto è il migliore?",
+   "options": [
+    "An old man misses a world that has disappeared",
+    "A man tries to forget his troubles by travelling",
+    "A man chooses to notice the good around him and finds hope in it",
+    "A man explains to a child how nature works"
+   ],
+   "answer": 2,
+   "why": "The focus is on present, visible good things and on the future with hope. Nothing is lost or travelled.",
+   "why_it": "L'attenzione è su cose buone presenti e sul futuro con speranza. Niente è perduto, nessun viaggio."
+  },
+  {
+   "type": "fill",
+   "q": "From my window I can hear birds ___ (sing).",
+   "q_it": "Dalla finestra sento gli uccelli cantare.",
+   "answers": [
+    "singing",
+    "sing"
+   ],
+   "hint": "-ing o forma base",
+   "why": "Hear + noun + -ing (in progress) or base verb.",
+   "why_it": "Hear + nome + -ing (in corso) o verbo base."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "What",
+    "a",
+    "lovely",
+    "colour",
+    "the",
+    "sky",
+    "is"
+   ],
+   "answers": [
+    "What a lovely colour the sky is"
+   ],
+   "why": "What a + adjective + noun + subject + verb.",
+   "why_it": "What a + aggettivo + nome + soggetto + verbo."
+  },
+  {
+   "type": "explain",
+   "title": "Your task this week",
+   "title_it": "Il tuo compito della settimana",
+   "en": [
+    "Listening 3: listen again and think about what the singer notices and what he leaves out.",
+    "In your notes write four sentences in your own words: (1) An exclamation with What a about something you saw today. (2) A sentence with see or hear + someone + -ing. (3) A prediction with will about a child you know or about the future. (4) One ordinary thing that makes your day better, and why.",
+    "Do not copy the words of the song."
+   ],
+   "it": [
+    "Ascolto 3: riascolta e pensa a che cosa il cantante nota e che cosa lascia fuori.",
+    "Nelle note scrivi quattro frasi con parole tue: (1) Un'esclamazione con What a su qualcosa visto oggi. (2) Una frase con see o hear + qualcuno + -ing. (3) Una previsione con will su un bambino che conosci o sul futuro. (4) Una cosa normale che migliora la tua giornata, e perché.",
+    "Non copiare le parole della canzone."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "to bloom",
+   "it": "fiorire",
+   "ex": "The roses bloom in June."
+  },
+  {
+   "id": "c2",
+   "en": "sky",
+   "it": "cielo",
+   "ex": "A grey sky."
+  },
+  {
+   "id": "c3",
+   "en": "bright",
+   "it": "luminoso",
+   "ex": "A bright morning."
+  },
+  {
+   "id": "c4",
+   "en": "blessed",
+   "it": "fortunato, benedetto",
+   "ex": "We feel blessed."
+  },
+  {
+   "id": "c5",
+   "en": "rainbow",
+   "it": "arcobaleno",
+   "ex": "Look, a rainbow!"
+  },
+  {
+   "id": "c6",
+   "en": "to shake hands",
+   "it": "stringersi la mano",
+   "ex": "They shook hands."
+  },
+  {
+   "id": "c7",
+   "en": "to grow",
+   "it": "crescere",
+   "ex": "Plants grow fast."
+  },
+  {
+   "id": "c8",
+   "en": "What a + noun!",
+   "it": "Che ...!",
+   "ex": "What a surprise!"
+  },
+  {
+   "id": "c9",
+   "en": "see / hear + someone + -ing",
+   "it": "vedere / sentire qualcuno che...",
+   "ex": "I saw her running."
+  },
+  {
+   "id": "c10",
+   "en": "will (prediction)",
+   "it": "previsione",
+   "ex": "It will be a good year."
+  }
+ ]
+}
