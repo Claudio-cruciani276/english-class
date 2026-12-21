@@ -1,0 +1,648 @@
+{
+  "title": "Comparatives and superlatives + countable and uncountable 2",
+  "title_it": "Comparativi e superlativi + countable e uncountable 2",
+  "goal": "Compare things with -er / more, -est / most and as ... as, use advice, information, news and luggage correctly, and refresh all the tenses.",
+  "goal_it": "Confrontare con -er / more, -est / most e as ... as, usare correttamente advice, information, news e luggage e rinfrescare tutti i tempi.",
+  "minutes": 30,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Comparatives",
+      "title_it": "Il comparativo",
+      "en": [
+        "We use the comparative to compare two things or people. Short adjectives (one syllable) take -er: cheap, cheaper; small, smaller. If the adjective ends in -e, add -r (nice, nicer). With one vowel and one consonant, double the consonant (big, bigger; hot, hotter). Adjectives ending in -y change to -ier (easy, easier; heavy, heavier).",
+        "Long adjectives (two or more syllables, except those ending in -y) take more: more expensive, more comfortable, more interesting. Never use both: more taller is wrong. After the comparative we use than: My flat is smaller than yours.",
+        "Irregular forms to learn by heart: good, better; bad, worse; far, farther or further. Use much, a lot or a bit before a comparative to say how big the difference is: It's much cheaper by train. / It's a bit colder today."
+      ],
+      "it": [
+        "Il comparativo serve a confrontare due cose o persone. Gli aggettivi corti (una sillaba) prendono -er: cheap, cheaper; small, smaller. Se finiscono in -e si aggiunge solo -r (nice, nicer). Con una vocale e una consonante si raddoppia la consonante (big, bigger; hot, hotter). Gli aggettivi in -y diventano -ier (easy, easier; heavy, heavier).",
+        "Gli aggettivi lunghi (due o più sillabe, tranne quelli in -y) prendono more: more expensive, more comfortable, more interesting. Mai usare tutti e due: more taller è sbagliato. Dopo il comparativo si usa than: My flat is smaller than yours.",
+        "Forme irregolari da imparare a memoria: good, better; bad, worse; far, farther o further. Prima del comparativo si possono usare much, a lot o a bit per dire quanto è grande la differenza: It's much cheaper by train. / It's a bit colder today."
+      ],
+      "table": {
+        "head": [
+          "Adjective",
+          "Comparative",
+          "Example"
+        ],
+        "rows": [
+          [
+            "cheap",
+            "cheaper than",
+            "The bus is cheaper than the train."
+          ],
+          [
+            "big",
+            "bigger than",
+            "Her car is bigger than mine."
+          ],
+          [
+            "easy",
+            "easier than",
+            "English is easier than I thought."
+          ],
+          [
+            "expensive",
+            "more expensive than",
+            "Hotels are more expensive in July."
+          ],
+          [
+            "good",
+            "better than",
+            "Today is better than yesterday."
+          ],
+          [
+            "bad",
+            "worse than",
+            "The traffic is worse than usual."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Edinburgh is smaller than London.",
+          "it": "Edimburgo è più piccola di Londra."
+        },
+        {
+          "en": "This exercise is a bit more difficult than the last one.",
+          "it": "Questo esercizio è un po' più difficile dell'ultimo."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Superlatives and as ... as",
+      "title_it": "Il superlativo e as ... as",
+      "en": [
+        "We use the superlative to say that something is the number one in a group. Short adjectives: the + -est (the cheapest, the biggest, the easiest). Long adjectives: the most + adjective (the most expensive, the most interesting). Irregular: the best, the worst, the furthest. After the superlative we use in or of: the tallest building in the city, the best day of my life.",
+        "A very common pattern is the superlative with the present perfect and ever: It's the best film I've ever seen. This is the most beautiful place we've ever visited.",
+        "To say that two things are equal, use as + adjective + as: Tom is as tall as Dan. To say that they are not equal, use not as ... as: My phone is not as expensive as yours (yours is more expensive). Compare with the same, different and similar: We have the same teacher. Your bag is different from mine."
+      ],
+      "it": [
+        "Il superlativo dice che una cosa è la numero uno di un gruppo. Aggettivi corti: the + -est (the cheapest, the biggest, the easiest). Aggettivi lunghi: the most + aggettivo (the most expensive, the most interesting). Irregolari: the best, the worst, the furthest. Dopo il superlativo si usa in o of: the tallest building in the city, the best day of my life.",
+        "Un modello molto comune è il superlativo con il present perfect e ever: It's the best film I've ever seen. This is the most beautiful place we've ever visited.",
+        "Per dire che due cose sono uguali si usa as + aggettivo + as: Tom is as tall as Dan. Per dire che non sono uguali si usa not as ... as: My phone is not as expensive as yours (il tuo costa di più). Si confronta anche con the same, different e similar: We have the same teacher. Your bag is different from mine."
+      ],
+      "table": {
+        "head": [
+          "Adjective",
+          "Superlative",
+          "Example"
+        ],
+        "rows": [
+          [
+            "cold",
+            "the coldest",
+            "It was the coldest night of the winter."
+          ],
+          [
+            "happy",
+            "the happiest",
+            "That was the happiest day of my life."
+          ],
+          [
+            "interesting",
+            "the most interesting",
+            "It's the most interesting book I've ever read."
+          ],
+          [
+            "good",
+            "the best",
+            "She is the best singer in the group."
+          ],
+          [
+            "bad",
+            "the worst",
+            "This is the worst coffee in town."
+          ],
+          [
+            "tall (equal)",
+            "as tall as",
+            "Tom is as tall as Dan."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "This is the longest journey we have ever made.",
+          "it": "Questo è il viaggio più lungo che abbiamo mai fatto."
+        },
+        {
+          "en": "The hotel wasn't as clean as the photos.",
+          "it": "L'albergo non era pulito come nelle foto."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Uncountable nouns: advice, information, news, luggage, weather",
+      "title_it": "Nomi non numerabili: advice, information, news, luggage, weather",
+      "en": [
+        "Some nouns are uncountable in English even if in Italian they can be plural. They have no plural form and we do not use a / an with them: advice, information, news, luggage (or baggage), weather, traffic, furniture, work, progress, accommodation, travel, scenery, luck, bread.",
+        "Wrong: I have two luggages. She gave me an advice. The news are good. Correct: I have two bags / two pieces of luggage. She gave me some advice / a piece of advice. The news is good. Notice that news ends in -s but it is singular, so the verb is is, not are.",
+        "To count them, use a unit: a piece of advice, a piece of information, a piece of news, two pieces of luggage, a loaf of bread, a bit of luck. With quantities use much, a lot of, a little, some and any, not many or a few: How much luggage have you got? There isn't much traffic today."
+      ],
+      "it": [
+        "Alcuni nomi sono non numerabili in inglese anche se in italiano possono avere il plurale. Non hanno plurale e non si usa a / an: advice, information, news, luggage (o baggage), weather, traffic, furniture, work, progress, accommodation, travel, scenery, luck, bread.",
+        "Sbagliato: I have two luggages. She gave me an advice. The news are good. Corretto: I have two bags / two pieces of luggage. She gave me some advice / a piece of advice. The news is good. Attenzione: news finisce in -s ma è singolare, quindi il verbo è is, non are.",
+        "Per contarli si usa un'unità: a piece of advice, a piece of information, a piece of news, two pieces of luggage, a loaf of bread, a bit of luck. Con le quantità si usano much, a lot of, a little, some e any, non many o a few: How much luggage have you got? There isn't much traffic today."
+      ],
+      "table": {
+        "head": [
+          "Uncountable",
+          "With a unit",
+          "Example"
+        ],
+        "rows": [
+          [
+            "advice",
+            "a piece of advice",
+            "Can I give you a piece of advice?"
+          ],
+          [
+            "information",
+            "a piece of information",
+            "I need some information about the course."
+          ],
+          [
+            "news",
+            "a piece of news",
+            "I've got some good news."
+          ],
+          [
+            "luggage",
+            "two pieces of luggage",
+            "We have three pieces of luggage."
+          ],
+          [
+            "weather",
+            "(no unit)",
+            "The weather is lovely today."
+          ],
+          [
+            "traffic",
+            "(no unit)",
+            "There was a lot of traffic this morning."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The information on the website was very useful.",
+          "it": "Le informazioni sul sito erano molto utili."
+        },
+        {
+          "en": "Where is your luggage? It's at the hotel.",
+          "it": "Dov'è il tuo bagaglio? È in albergo."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Nouns with two meanings",
+      "title_it": "Nomi con due significati",
+      "en": [
+        "Some nouns can be uncountable with one meaning and countable with another. Uncountable: the general idea, the material or the activity. Countable: one particular thing or event.",
+        "time (general) and a time / times (occasions): I haven't got much time. / I've been to Paris three times. paper (material) and a paper (a newspaper or an essay): I need some paper. / He's reading a paper. room (space) and a room (a part of a house): Is there room for me? / We've booked a room. experience (what you learn from doing something) and an experience (something that happened to you): She has a lot of experience. / Diving was an amazing experience. coffee (the drink in general) and a coffee (a cup of coffee): I don't like coffee. / Two coffees, please.",
+        "Use the question How much? with the uncountable meaning and How many? with the countable one: How much time have you got? How many times have you been there?"
+      ],
+      "it": [
+        "Alcuni nomi possono essere non numerabili con un significato e numerabili con un altro. Non numerabile: l'idea generale, il materiale o l'attività. Numerabile: una cosa o un evento preciso.",
+        "time (in generale, il tempo) e a time / times (le volte): I haven't got much time. / I've been to Paris three times. paper (la carta) e a paper (un giornale o un saggio): I need some paper. / He's reading a paper. room (lo spazio) e a room (una stanza): Is there room for me? / We've booked a room. experience (l'esperienza che si accumula) e an experience (qualcosa che ti è successo): She has a lot of experience. / Diving was an amazing experience. coffee (la bevanda) e a coffee (una tazza di caffè): I don't like coffee. / Two coffees, please.",
+        "Con il significato non numerabile si usa How much?, con quello numerabile How many?: How much time have you got? How many times have you been there?"
+      ],
+      "examples": [
+        {
+          "en": "We haven't got enough room for a big table.",
+          "it": "Non abbiamo abbastanza spazio per un tavolo grande."
+        },
+        {
+          "en": "Can we have two coffees and a tea, please?",
+          "it": "Possiamo avere due caffè e un tè, per favore?"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "This suitcase is ___ than that one.",
+      "q_it": "Questa valigia è più pesante di quella.",
+      "options": [
+        "heavier",
+        "more heavy",
+        "heavyer",
+        "the heaviest"
+      ],
+      "answer": 0,
+      "why": "Heavy ends in -y: heavy, heavier. We use than because we compare two things, so not the superlative.",
+      "why_it": "Heavy finisce in -y: heavy, heavier. Si usa than perché si confrontano due cose, quindi non il superlativo."
+    },
+    {
+      "type": "fill",
+      "q": "The film was ___ (long) than I expected.",
+      "q_it": "Il film era più lungo di quanto mi aspettassi.",
+      "answers": [
+        "longer"
+      ],
+      "hint": "aggettivo corto",
+      "why": "Long is a short adjective: long, longer + than.",
+      "why_it": "Long è un aggettivo corto: long, longer + than."
+    },
+    {
+      "type": "fill",
+      "q": "Learning to drive is ___ (difficult) than I thought.",
+      "q_it": "Imparare a guidare è più difficile di quanto pensassi.",
+      "answers": [
+        "more difficult"
+      ],
+      "hint": "aggettivo lungo",
+      "why": "Difficult has three syllables, so we use more + adjective, not difficulter.",
+      "why_it": "Difficult ha tre sillabe, quindi si usa more + aggettivo, non difficulter."
+    },
+    {
+      "type": "order",
+      "q": "Order the words: compare your new flat and your old one.",
+      "q_it": "Riordina le parole: confronta il tuo nuovo appartamento con il vecchio.",
+      "words": [
+        "My",
+        "new",
+        "flat",
+        "is",
+        "bigger",
+        "than",
+        "my",
+        "old",
+        "one"
+      ],
+      "answers": [
+        "My new flat is bigger than my old one"
+      ],
+      "why": "Subject + is + comparative + than + the thing we compare it with.",
+      "why_it": "Soggetto + is + comparativo + than + l'altro termine di paragone."
+    },
+    {
+      "type": "fill",
+      "q": "Today the weather is ___ (good) than yesterday.",
+      "q_it": "Oggi il tempo è migliore di ieri.",
+      "answers": [
+        "better"
+      ],
+      "hint": "irregolare",
+      "why": "Good is irregular: good, better, best. Weather is uncountable, so the verb is singular.",
+      "why_it": "Good è irregolare: good, better, best. Weather è non numerabile, quindi il verbo è singolare."
+    },
+    {
+      "type": "mcq",
+      "q": "Which sentence is correct?",
+      "q_it": "Quale frase è corretta?",
+      "options": [
+        "My brother is more tall than me.",
+        "My brother is taller that me.",
+        "My brother is more taller than me.",
+        "My brother is taller than me."
+      ],
+      "answer": 3,
+      "why": "Tall is short: taller + than. More tall and more taller are wrong, and that cannot replace than.",
+      "why_it": "Tall è corto: taller + than. More tall e more taller sono sbagliati e that non sostituisce than."
+    },
+    {
+      "type": "fill",
+      "q": "It was the ___ (cold) night of the winter.",
+      "q_it": "Fu la notte più fredda dell'inverno.",
+      "answers": [
+        "coldest"
+      ],
+      "hint": "superlativo",
+      "why": "The + short adjective + -est: the coldest.",
+      "why_it": "The + aggettivo corto + -est: the coldest."
+    },
+    {
+      "type": "fill",
+      "q": "This is the ___ (interesting) book I've ever read.",
+      "q_it": "Questo è il libro più interessante che abbia mai letto.",
+      "answers": [
+        "most interesting"
+      ],
+      "hint": "aggettivo lungo",
+      "why": "Long adjectives take the most. Notice the present perfect with ever: I've ever read.",
+      "why_it": "Gli aggettivi lunghi prendono the most. Nota il present perfect con ever: I've ever read."
+    },
+    {
+      "type": "mcq",
+      "q": "Tom is 1.80 m. Dan is 1.80 m too. Tom is ___ Dan.",
+      "q_it": "Tom è alto 1,80. Anche Dan è alto 1,80. Tom è ___ Dan.",
+      "options": [
+        "taller than",
+        "as tall as",
+        "not as tall as",
+        "the tallest"
+      ],
+      "answer": 1,
+      "why": "The two heights are equal: as + adjective + as. Taller than and not as tall as would mean that they are different.",
+      "why_it": "Le altezze sono uguali: as + aggettivo + as. Taller than e not as tall as indicherebbero che sono diverse."
+    },
+    {
+      "type": "order",
+      "q": "Order the words: a hotel you did not like.",
+      "q_it": "Riordina le parole: un albergo che non ti è piaciuto.",
+      "words": [
+        "This",
+        "is",
+        "the",
+        "worst",
+        "hotel",
+        "we",
+        "have",
+        "ever",
+        "stayed",
+        "in"
+      ],
+      "answers": [
+        "This is the worst hotel we have ever stayed in"
+      ],
+      "why": "Superlative + present perfect with ever; the preposition in goes at the end because the sentence is a relative clause without that.",
+      "why_it": "Superlativo + present perfect con ever; la preposizione in va in fondo perché la frase è una relativa senza that."
+    },
+    {
+      "type": "fill",
+      "q": "Cats are not as friendly as dogs. In other words, dogs are ___ (friendly) than cats.",
+      "q_it": "I gatti non sono amichevoli come i cani. Cioè i cani sono più amichevoli dei gatti.",
+      "answers": [
+        "friendlier",
+        "more friendly"
+      ],
+      "hint": "comparativo",
+      "why": "Friendly ends in -y: friendlier. More friendly is also possible. 'Not as ... as' and the comparative say the same thing.",
+      "why_it": "Friendly finisce in -y: friendlier. Anche more friendly è possibile. 'Not as ... as' e il comparativo dicono la stessa cosa."
+    },
+    {
+      "type": "mcq",
+      "q": "Can you give me some ___ about trains to Leeds, please?",
+      "q_it": "Puoi darmi alcune informazioni sui treni per Leeds, per favore?",
+      "options": [
+        "informations",
+        "an information",
+        "information",
+        "a information"
+      ],
+      "answer": 2,
+      "why": "Information is uncountable: no plural and no a / an. Some information is correct.",
+      "why_it": "Information è non numerabile: niente plurale e niente a / an. Some information è corretto."
+    },
+    {
+      "type": "fill",
+      "q": "Have you heard the news? It ___ (be) great!",
+      "q_it": "Hai sentito la notizia? È fantastica!",
+      "answers": [
+        "is",
+        "'s"
+      ],
+      "hint": "singolare",
+      "why": "News ends in -s but it is singular: the news is.",
+      "why_it": "News finisce in -s ma è singolare: the news is."
+    },
+    {
+      "type": "fill",
+      "q": "My teacher gave me some very good ___ about learning English. (advice)",
+      "q_it": "La mia insegnante mi ha dato dei consigli molto utili per imparare l'inglese.",
+      "answers": [
+        "advice"
+      ],
+      "hint": "uncountable",
+      "why": "Advice is uncountable: some advice. We cannot say advices.",
+      "why_it": "Advice è non numerabile: some advice. Non si dice advices."
+    },
+    {
+      "type": "mcq",
+      "q": "Which sentence is correct?",
+      "q_it": "Quale frase è corretta?",
+      "options": [
+        "I've got three luggages.",
+        "My luggage are very heavy.",
+        "I've got a luggage.",
+        "I've got three pieces of luggage."
+      ],
+      "answer": 3,
+      "why": "Luggage is uncountable. We count it with a unit: three pieces of luggage. It also takes a singular verb: my luggage is heavy.",
+      "why_it": "Luggage è non numerabile. Si conta con un'unità: three pieces of luggage. Vuole anche il verbo singolare: my luggage is heavy."
+    },
+    {
+      "type": "fill",
+      "q": "I've been to Edinburgh three ___ (time).",
+      "q_it": "Sono stato a Edimburgo tre volte.",
+      "answers": [
+        "times"
+      ],
+      "hint": "plurale",
+      "why": "Here time means occasions and is countable: three times. In the meaning of 'hours and minutes' it is uncountable: I haven't got much time.",
+      "why_it": "Qui time significa volte ed è numerabile: three times. Nel significato di 'ore e minuti' è non numerabile: I haven't got much time."
+    },
+    {
+      "type": "order",
+      "q": "Order the words: compare the weather in two places.",
+      "q_it": "Riordina le parole: confronta il tempo in due posti.",
+      "words": [
+        "The",
+        "weather",
+        "in",
+        "Scotland",
+        "is",
+        "usually",
+        "colder",
+        "than",
+        "in",
+        "Wales"
+      ],
+      "answers": [
+        "The weather in Scotland is usually colder than in Wales"
+      ],
+      "why": "Weather is uncountable and singular, so we use is. Colder than compares two places.",
+      "why_it": "Weather è non numerabile e singolare, quindi si usa is. Colder than confronta due luoghi."
+    },
+    {
+      "type": "fill",
+      "q": "I think the journey ___ (be) shorter than last time, because there is less traffic.",
+      "q_it": "Penso che il viaggio sarà più breve dell'ultima volta, perché c'è meno traffico.",
+      "answers": [
+        "will be",
+        "'ll be",
+        "is going to be",
+        "'s going to be"
+      ],
+      "hint": "futuro",
+      "why": "A prediction with I think: will (going to is also possible). Traffic is uncountable: less traffic.",
+      "why_it": "Una previsione con I think: will (anche going to è possibile). Traffic è non numerabile: less traffic."
+    },
+    {
+      "type": "mcq",
+      "q": "Which sentence is NOT correct?",
+      "q_it": "Quale frase NON è corretta?",
+      "options": [
+        "He is the tallest boy in the class.",
+        "This chair is more comfortable than that one.",
+        "It was the baddest day of my life.",
+        "I have less money than you."
+      ],
+      "answer": 2,
+      "why": "Bad is irregular: bad, worse, the worst. Baddest does not exist. The other sentences are correct.",
+      "why_it": "Bad è irregolare: bad, worse, the worst. Baddest non esiste. Le altre frasi sono corrette."
+    },
+    {
+      "type": "fill",
+      "q": "Review. Look! It ___ (snow).",
+      "q_it": "Ripasso. Guarda! Sta nevicando.",
+      "answers": [
+        "is snowing",
+        "'s snowing"
+      ],
+      "hint": "adesso",
+      "why": "Look! shows an action happening now: present continuous.",
+      "why_it": "Look! indica un'azione che succede ora: present continuous."
+    },
+    {
+      "type": "fill",
+      "q": "Review. I ___ (not / see) Laura yesterday.",
+      "q_it": "Ripasso. Ieri non ho visto Laura.",
+      "answers": [
+        "didn't see",
+        "did not see"
+      ],
+      "hint": "ieri",
+      "why": "Yesterday is a finished time: past simple. Negative: did not + base verb.",
+      "why_it": "Yesterday è un tempo finito: past simple. Negativa: did not + verbo base."
+    },
+    {
+      "type": "mcq",
+      "q": "Review. She ___ the news when the phone rang.",
+      "q_it": "Ripasso. Stava leggendo le notizie quando squillò il telefono.",
+      "options": [
+        "reads",
+        "has read",
+        "is reading",
+        "was reading"
+      ],
+      "answer": 3,
+      "why": "A longer action in progress in the past interrupted by a shorter one (rang): past continuous.",
+      "why_it": "Un'azione più lunga in corso nel passato interrotta da una più breve (rang): past continuous."
+    },
+    {
+      "type": "mcq",
+      "q": "Review. We ___ in this town since 2019.",
+      "q_it": "Ripasso. Viviamo in questa città dal 2019.",
+      "options": [
+        "have lived",
+        "live",
+        "lived",
+        "are living"
+      ],
+      "answer": 0,
+      "why": "Since + a starting point, and we still live here: present perfect.",
+      "why_it": "Since + un punto di inizio, e viviamo ancora qui: present perfect."
+    },
+    {
+      "type": "fill",
+      "q": "Review. She is tired because she ___ (work) all day.",
+      "q_it": "Ripasso. È stanca perché ha lavorato tutto il giorno.",
+      "answers": [
+        "has been working",
+        "'s been working"
+      ],
+      "hint": "attività fino ad ora",
+      "why": "An activity that began in the past, lasted all day and has a result now: present perfect continuous.",
+      "why_it": "Un'attività iniziata nel passato, durata tutto il giorno, con un risultato adesso: present perfect continuous."
+    },
+    {
+      "type": "order",
+      "q": "Review. Order the words: a promise.",
+      "q_it": "Ripasso. Riordina le parole: una promessa.",
+      "words": [
+        "I",
+        "won't",
+        "tell",
+        "anyone",
+        "your",
+        "secret"
+      ],
+      "answers": [
+        "I won't tell anyone your secret"
+      ],
+      "why": "A promise: will / won't + base verb.",
+      "why_it": "Una promessa: will / won't + verbo base."
+    },
+    {
+      "type": "mcq",
+      "q": "Review. A: Have you got plans for Christmas? B: Yes, we ___ my parents in Bologna.",
+      "q_it": "Ripasso. A: Avete programmi per Natale? B: Sì, andiamo a trovare i miei genitori a Bologna.",
+      "options": [
+        "will visit",
+        "are visiting",
+        "visited",
+        "visit"
+      ],
+      "answer": 1,
+      "why": "An arrangement already made for the near future: present continuous. Will is for decisions made now.",
+      "why_it": "Un accordo già preso per il futuro vicino: present continuous. Will è per decisioni prese ora."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "en": "bigger than",
+      "it": "più grande di",
+      "ex": "My new flat is bigger than my old one."
+    },
+    {
+      "id": "c2",
+      "en": "the best ... I've ever ...",
+      "it": "il migliore ... che abbia mai ...",
+      "ex": "It's the best film I've ever seen."
+    },
+    {
+      "id": "c3",
+      "en": "as tall as",
+      "it": "alto quanto",
+      "ex": "Tom is as tall as Dan."
+    },
+    {
+      "id": "c4",
+      "en": "not as ... as",
+      "it": "non così ... come",
+      "ex": "My phone is not as expensive as yours."
+    },
+    {
+      "id": "c5",
+      "en": "worse than",
+      "it": "peggiore di",
+      "ex": "The traffic is worse than usual."
+    },
+    {
+      "id": "c6",
+      "en": "a piece of advice",
+      "it": "un consiglio",
+      "ex": "Can I give you a piece of advice?"
+    },
+    {
+      "id": "c7",
+      "en": "some information",
+      "it": "alcune informazioni",
+      "ex": "I need some information about the course."
+    },
+    {
+      "id": "c8",
+      "en": "The news is good.",
+      "it": "La notizia è buona (singolare).",
+      "ex": "The news is very good today."
+    },
+    {
+      "id": "c9",
+      "en": "luggage",
+      "it": "bagaglio (non numerabile)",
+      "ex": "How much luggage have you got?"
+    },
+    {
+      "id": "c10",
+      "en": "three times / enough time",
+      "it": "tre volte / abbastanza tempo",
+      "ex": "I've been there three times, but I haven't got enough time now."
+    }
+  ]
+}

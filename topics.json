@@ -118,6 +118,16 @@
           "label": "Articles: a / an / the",
           "label_it": "Articoli: a / an / the",
           "date": "2026-12-21"
+        },
+        {
+          "label": "advice / information / news / luggage",
+          "label_it": "Nomi non numerabili: advice, news, luggage",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "Nouns with two meanings",
+          "label_it": "Nomi con due significati",
+          "date": "2026-12-22"
         }
       ]
     },
@@ -222,6 +232,16 @@
           "label": "here / there / over there",
           "label_it": "here / there / over there",
           "date": "2026-11-20"
+        },
+        {
+          "label": "Comparatives / superlatives",
+          "label_it": "Comparativi e superlativi",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "as ... as",
+          "label_it": "as ... as",
+          "date": "2026-12-22"
         }
       ]
     },

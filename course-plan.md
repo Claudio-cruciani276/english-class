@@ -268,6 +268,7 @@ Esempi originali con una scena di stanza (la lampada e' sopra il tavolo, il gatt
 | 2026-12-21 lun | reading | supermercato e cassa (articolo), noleggio auto (email), breve colloquio di lavoro (post di blog) | settimana 21-27 dicembre (spostata dal 14), standard sezione 8; fatti da GOV.UK, Compare the Market, National Careers Service |
 | 2026-12-21 lun | canzoni | What a Wonderful World (Louis Armstrong), Count on Me (Bruno Mars) | coppia in coda (status proposed); preparate il 14 dicembre e spostate al 21 per la pausa |
 | 2026-12-21 lun | phrasal verbs | carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down | dieci verbi nuovi |
+| 2026-12-22 mar | grammatica | Comparativi e superlativi (-er/-est, more/most, than, as ... as, irregolari) | countable e uncountable 2 (advice, information, news, luggage, weather; time/times, room, coffee); ripasso a rotazione di tutti i tempi (7 esercizi). 26 esercizi, 4 schermate. Creata la notte del 21 dicembre |
 
 Reading già fatti: aeroporto, ristorante, indicazioni, hotel, shopping per vestiti, dal medico e in farmacia, biglietti di treno e autobus, piano al telefono, festa e small talk. Canzoni già fatte: Young and Beautiful, Yellow (settimana 2-8 novembre), This Is the Life, Starlight (settimana 9-15 novembre), Have You Ever Seen the Rain?, Haven't Met You Yet (settimana 16-22 novembre).
 
