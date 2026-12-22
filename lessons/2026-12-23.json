@@ -1,0 +1,550 @@
+{
+ "title": "Listening: Christmas travel plans",
+ "title_it": "Ascolto: i viaggi di Natale",
+ "goal": "Understand two friends planning Christmas travel, and notice advice, the present perfect with yet and just, the past simple, going to, will and comparatives.",
+ "goal_it": "Capire due amici che organizzano il viaggio di Natale e notare i consigli, il present perfect con yet e just, il past simple, going to, will e i comparativi.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Today's situation",
+   "title_it": "La situazione di oggi",
+   "en": [
+    "You will hear two friends, Nora and Dan, talking a few days before Christmas. Dan has not booked his train home yet. Nora gives him some advice, and they talk about their plans for Christmas Eve and Christmas Day.",
+    "Listen for three things: why Nora is going to travel in the morning, what problem Dan has with his railcard, and who is going to do which job on Christmas Day."
+   ],
+   "it": [
+    "Sentirai due amici, Nora e Dan, che parlano pochi giorni prima di Natale. Dan non ha ancora prenotato il treno per tornare a casa. Nora gli dà qualche consiglio e parlano dei loro programmi per la vigilia e per il giorno di Natale.",
+    "Ascolta tre cose: perché Nora viaggerà la mattina, che problema ha Dan con la sua tessera sconto e chi farà quale compito il giorno di Natale."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words you need",
+   "title_it": "Le parole che servono",
+   "en": [
+    "Learn these words before you listen."
+   ],
+   "it": [
+    "Impara queste parole prima di ascoltare."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "to book a train",
+      "prenotare un treno"
+     ],
+     [
+      "railcard",
+      "tessera sconto per il treno"
+     ],
+     [
+      "seat reservation",
+      "prenotazione del posto"
+     ],
+     [
+      "crowded",
+      "affollato"
+     ],
+     [
+      "luggage",
+      "bagaglio, bagagli (non numerabile)"
+     ],
+     [
+      "to be worth the money",
+      "valere la spesa"
+     ],
+     [
+      "to wait until",
+      "aspettare fino a"
+     ],
+     [
+      "double",
+      "il doppio"
+     ],
+     [
+      "to wash up",
+      "lavare i piatti (inglese britannico)"
+     ],
+     [
+      "Christmas Eve",
+      "la vigilia di Natale"
+     ],
+     [
+      "I told you!",
+      "Te l'avevo detto!"
+     ],
+     [
+      "Lucky you!",
+      "Beato te! Fortunato!"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Advice, plans and what has happened",
+   "title_it": "Consigli, progetti e cosa è successo",
+   "en": [
+    "Advice is uncountable: we say some advice or a piece of advice, never an advice or advices. To give advice we use should, could or an imperative: You should book now. You could ask Hannah. Don't buy the cheapest ticket.",
+    "When friends plan, they mix tenses. Present perfect with yet and just for news that matters now: Have you booked it yet? I've just checked. Past simple for a finished time: Last year I waited until the twentieth. Going to for a plan already made: I'm going to leave early. Will for a decision made now: I'll phone the company tonight.",
+    "We also compare: the trains are less crowded, a reservation is easier than standing, the cheapest ticket, the best dinner."
+   ],
+   "it": [
+    "Advice è non numerabile: si dice some advice oppure a piece of advice, mai an advice o advices. Per dare un consiglio si usano should, could o l'imperativo: You should book now. You could ask Hannah. Don't buy the cheapest ticket.",
+    "Quando gli amici fanno progetti mescolano i tempi. Present perfect con yet e just per notizie che contano adesso: Have you booked it yet? I've just checked. Past simple per un tempo finito: Last year I waited until the twentieth. Going to per un piano già deciso: I'm going to leave early. Will per una decisione presa ora: I'll phone the company tonight.",
+    "Si fanno anche confronti: the trains are less crowded, a reservation is easier than standing, the cheapest ticket, the best dinner."
+   ],
+   "examples": [
+    {
+     "en": "You should book now. That is good advice.",
+     "it": "Dovresti prenotare adesso. È un buon consiglio."
+    },
+    {
+     "en": "I've just seen the price. It's higher than last week.",
+     "it": "Ho appena visto il prezzo. È più alto della settimana scorsa."
+    },
+    {
+     "en": "I'm going to leave early, and I'll buy a seat reservation now.",
+     "it": "Partirò presto e compro adesso la prenotazione del posto."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "What is a 'seat reservation'?",
+   "q_it": "Che cos'è una 'seat reservation'?",
+   "options": [
+    "a ticket for a cheaper train",
+    "a card that gives you a discount",
+    "a place on the train that is kept for you",
+    "a bag you can carry on board"
+   ],
+   "answer": 2,
+   "why": "A seat reservation keeps a particular seat for you, so you do not have to stand.",
+   "why_it": "La seat reservation tiene un posto per te, così non devi stare in piedi."
+  },
+  {
+   "type": "mcq",
+   "q": "Last year I ___ until the twentieth and paid double.",
+   "q_it": "L'anno scorso ___ fino al venti e ho pagato il doppio.",
+   "options": [
+    "waited",
+    "have waited",
+    "was waiting",
+    "will wait"
+   ],
+   "answer": 0,
+   "why": "Last year is a finished time: past simple.",
+   "why_it": "Last year è un tempo finito: past simple."
+  },
+  {
+   "type": "fill",
+   "q": "I've ___ checked the price. It's very high.",
+   "q_it": "Ho appena controllato il prezzo. È molto alto.",
+   "answers": [
+    "just"
+   ],
+   "hint": "appena",
+   "why": "Just goes between have and the past participle: I've just checked.",
+   "why_it": "Just va tra have e il participio passato: I've just checked."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "She gave me an advice.",
+    "She gave me some advices.",
+    "She gave me a good advice.",
+    "She gave me a useful piece of advice."
+   ],
+   "answer": 3,
+   "why": "Advice is uncountable: some advice or a piece of advice.",
+   "why_it": "Advice è non numerabile: some advice oppure a piece of advice."
+  },
+  {
+   "type": "fill",
+   "q": "Taking the train is ___ (cheap) than flying.",
+   "q_it": "Prendere il treno costa meno che volare.",
+   "answers": [
+    "cheaper"
+   ],
+   "hint": "comparativo",
+   "why": "Short adjective + -er + than: cheaper than.",
+   "why_it": "Aggettivo corto + -er + than: cheaper than."
+  },
+  {
+   "type": "listen",
+   "title": "Listen to the conversation",
+   "title_it": "Ascolta la conversazione",
+   "en": [
+    "Press Listen. You can listen as many times as you like. Try to find out: Has Dan booked his ticket? Why does Nora want to travel in the morning? What is Dan going to do on Christmas Day?"
+   ],
+   "it": [
+    "Premi Ascolta. Puoi riascoltare quante volte vuoi. Cerca di capire: Dan ha già prenotato il biglietto? Perché Nora vuole viaggiare la mattina? Cosa farà Dan il giorno di Natale?"
+   ],
+   "showText": false,
+   "script": [
+    {
+     "speaker": "Nora",
+     "text": "Dan, have you booked your train home for Christmas yet?",
+     "it": "Dan, hai già prenotato il treno per tornare a casa per Natale?"
+    },
+    {
+     "speaker": "Dan",
+     "text": "Not yet. I've just checked the prices, and they're much higher than last week.",
+     "it": "Non ancora. Ho appena controllato i prezzi e sono molto più alti della settimana scorsa."
+    },
+    {
+     "speaker": "Nora",
+     "text": "I told you! Last year I waited until the twentieth and paid double. This year I'm going to leave early on Christmas Eve, because the trains are less crowded in the morning.",
+     "it": "Te l'avevo detto! L'anno scorso ho aspettato fino al venti e ho pagato il doppio. Quest'anno partirò presto la vigilia di Natale, perché i treni sono meno affollati la mattina."
+    },
+    {
+     "speaker": "Dan",
+     "text": "That's good advice. But I'll have a lot of luggage this time. I'm taking presents for the whole family.",
+     "it": "È un buon consiglio. Ma questa volta avrò molto bagaglio. Porto regali per tutta la famiglia."
+    },
+    {
+     "speaker": "Nora",
+     "text": "Then don't buy the cheapest ticket. A seat reservation is worth the money. It's easier than standing for four hours.",
+     "it": "Allora non comprare il biglietto più economico. Una prenotazione del posto vale la spesa. È più facile che stare in piedi per quattro ore."
+    },
+    {
+     "speaker": "Dan",
+     "text": "You're right. Oh, and I've lost my railcard. I'll phone the company tonight.",
+     "it": "Hai ragione. Ah, e ho perso la mia tessera sconto per il treno. Telefonerò alla compagnia stasera."
+    },
+    {
+     "speaker": "Nora",
+     "text": "Or you could ask Hannah. She had the same problem in October, and they sent her a new card in two days.",
+     "it": "Oppure potresti chiedere a Hannah. Ha avuto lo stesso problema a ottobre e le hanno mandato una tessera nuova in due giorni."
+    },
+    {
+     "speaker": "Dan",
+     "text": "Brilliant. I'll message her now. What are you going to do on Christmas Day?",
+     "it": "Ottimo. Le scrivo adesso. Cosa farai il giorno di Natale?"
+    },
+    {
+     "speaker": "Nora",
+     "text": "We're going to stay at my sister's. She's cooking, so it's going to be the best dinner of the year. I'm only bringing the dessert, which is the easiest job.",
+     "it": "Staremo da mia sorella. Cucina lei, quindi sarà la cena migliore dell'anno. Io porto solo il dolce, che è il compito più facile."
+    },
+    {
+     "speaker": "Dan",
+     "text": "Lucky you! I'm going to wash up with my brothers, as always.",
+     "it": "Fortunata! Io laverò i piatti con i miei fratelli, come sempre."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Nora say 'I told you!'?",
+   "q_it": "Perché Nora dice 'I told you!'?",
+   "options": [
+    "She is angry that Dan has lost his railcard",
+    "She had already warned Dan that waiting makes tickets dearer",
+    "She has bought her ticket earlier than Dan",
+    "She wants Dan to travel with her"
+   ],
+   "answer": 1,
+   "why": "Dan says the prices are higher than last week. Nora had warned him, and she repeats that waiting is a mistake: last year she paid double.",
+   "why_it": "Dan dice che i prezzi sono più alti della settimana scorsa. Nora lo aveva avvertito e ripete che aspettare è un errore: l'anno scorso ha pagato il doppio."
+  },
+  {
+   "type": "mcq",
+   "q": "Why is Nora going to leave in the morning?",
+   "q_it": "Perché Nora partirà la mattina?",
+   "options": [
+    "The tickets are cheaper before lunch",
+    "She wants to arrive before her sister starts cooking",
+    "The trains are less full early in the day",
+    "She has a lot of luggage to carry"
+   ],
+   "answer": 2,
+   "why": "She says the trains are less crowded in the morning. The other reasons are not in the conversation.",
+   "why_it": "Dice che i treni sono meno affollati la mattina. Gli altri motivi non sono nella conversazione."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Nora think a seat reservation is a good idea for Dan?",
+   "q_it": "Perché Nora pensa che la prenotazione del posto sia una buona idea per Dan?",
+   "options": [
+    "Dan has a lot of luggage and the journey is long, so a seat will be more comfortable",
+    "It is cheaper than the standard ticket",
+    "The company asks everybody to book a seat at Christmas",
+    "Dan has lost his railcard and needs a different ticket"
+   ],
+   "answer": 0,
+   "why": "Dan will carry a lot of luggage and the journey takes four hours. Nora says the reservation is worth the money because standing is harder. She does not say it is cheaper.",
+   "why_it": "Dan avrà molti bagagli e il viaggio dura quattro ore. Nora dice che la prenotazione vale la spesa perché stare in piedi è più faticoso. Non dice che costa meno."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Nora mention Hannah?",
+   "q_it": "Perché Nora nomina Hannah?",
+   "options": [
+    "Hannah is travelling on the same train as Dan",
+    "Hannah has a spare railcard she can give to Dan",
+    "Hannah works for the railway company",
+    "Hannah had the same problem and knows how quickly it can be solved"
+   ],
+   "answer": 3,
+   "why": "Hannah lost her card in October and got a new one in two days, so she can tell Dan what to do. It is a suggestion, not a favour with a spare card.",
+   "why_it": "Hannah ha perso la tessera a ottobre e ne ha avuta una nuova in due giorni, quindi può dire a Dan cosa fare. È un suggerimento, non una tessera di scorta."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true?",
+   "q_it": "Quale affermazione NON è vera?",
+   "options": [
+    "Nora paid twice the normal price last year.",
+    "Dan is taking presents for his family.",
+    "Dan has already bought his ticket.",
+    "Nora's sister is cooking on Christmas Day."
+   ],
+   "answer": 2,
+   "why": "Dan says he has only checked the prices: he has not booked yet. The other three are said in the conversation.",
+   "why_it": "Dan dice di avere solo controllato i prezzi: non ha ancora prenotato. Le altre tre cose sono dette nella conversazione."
+  },
+  {
+   "type": "mcq",
+   "q": "What does Dan mean by 'Lucky you!'?",
+   "q_it": "Cosa intende Dan con 'Lucky you!'?",
+   "options": [
+    "He thinks Nora's job on Christmas Day is nicer than his",
+    "He is happy because Nora is going to cook",
+    "He would like to have dinner at Nora's sister's",
+    "He thinks Nora is lucky to find a cheap ticket"
+   ],
+   "answer": 0,
+   "why": "Nora only brings the dessert, the easiest job. Dan has to wash up, so he thinks she is lucky.",
+   "why_it": "Nora porta solo il dolce, il compito più facile. Dan deve lavare i piatti, quindi pensa che sia fortunata."
+  },
+  {
+   "type": "listen",
+   "title": "Listen again with the text",
+   "title_it": "Riascolta con il testo",
+   "en": [
+    "Now read and listen at the same time. Notice yet and just, the past simple, going to, will, and the comparatives."
+   ],
+   "it": [
+    "Ora leggi e ascolta insieme. Nota yet e just, il past simple, going to, will e i comparativi."
+   ],
+   "showText": true,
+   "script": [
+    {
+     "speaker": "Nora",
+     "text": "Dan, have you booked your train home for Christmas yet?",
+     "it": "Dan, hai già prenotato il treno per tornare a casa per Natale?"
+    },
+    {
+     "speaker": "Dan",
+     "text": "Not yet. I've just checked the prices, and they're much higher than last week.",
+     "it": "Non ancora. Ho appena controllato i prezzi e sono molto più alti della settimana scorsa."
+    },
+    {
+     "speaker": "Nora",
+     "text": "I told you! Last year I waited until the twentieth and paid double. This year I'm going to leave early on Christmas Eve, because the trains are less crowded in the morning.",
+     "it": "Te l'avevo detto! L'anno scorso ho aspettato fino al venti e ho pagato il doppio. Quest'anno partirò presto la vigilia di Natale, perché i treni sono meno affollati la mattina."
+    },
+    {
+     "speaker": "Dan",
+     "text": "That's good advice. But I'll have a lot of luggage this time. I'm taking presents for the whole family.",
+     "it": "È un buon consiglio. Ma questa volta avrò molto bagaglio. Porto regali per tutta la famiglia."
+    },
+    {
+     "speaker": "Nora",
+     "text": "Then don't buy the cheapest ticket. A seat reservation is worth the money. It's easier than standing for four hours.",
+     "it": "Allora non comprare il biglietto più economico. Una prenotazione del posto vale la spesa. È più facile che stare in piedi per quattro ore."
+    },
+    {
+     "speaker": "Dan",
+     "text": "You're right. Oh, and I've lost my railcard. I'll phone the company tonight.",
+     "it": "Hai ragione. Ah, e ho perso la mia tessera sconto per il treno. Telefonerò alla compagnia stasera."
+    },
+    {
+     "speaker": "Nora",
+     "text": "Or you could ask Hannah. She had the same problem in October, and they sent her a new card in two days.",
+     "it": "Oppure potresti chiedere a Hannah. Ha avuto lo stesso problema a ottobre e le hanno mandato una tessera nuova in due giorni."
+    },
+    {
+     "speaker": "Dan",
+     "text": "Brilliant. I'll message her now. What are you going to do on Christmas Day?",
+     "it": "Ottimo. Le scrivo adesso. Cosa farai il giorno di Natale?"
+    },
+    {
+     "speaker": "Nora",
+     "text": "We're going to stay at my sister's. She's cooking, so it's going to be the best dinner of the year. I'm only bringing the dessert, which is the easiest job.",
+     "it": "Staremo da mia sorella. Cucina lei, quindi sarà la cena migliore dell'anno. Io porto solo il dolce, che è il compito più facile."
+    },
+    {
+     "speaker": "Dan",
+     "text": "Lucky you! I'm going to wash up with my brothers, as always.",
+     "it": "Fortunata! Io laverò i piatti con i miei fratelli, come sempre."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "What is Dan taking home?",
+   "q_it": "Cosa porta a casa Dan?",
+   "options": [
+    "Food for the Christmas dinner",
+    "Only a small bag",
+    "Presents for the whole family",
+    "A new railcard"
+   ],
+   "answer": 2,
+   "why": "You hear: I'm taking presents for the whole family.",
+   "why_it": "Si sente: I'm taking presents for the whole family.",
+   "audio": "I'm taking presents for the whole family."
+  },
+  {
+   "type": "mcq",
+   "q": "When did Hannah have the problem?",
+   "q_it": "Quando ha avuto il problema Hannah?",
+   "options": [
+    "In October",
+    "Last week",
+    "Last Christmas",
+    "Two days ago"
+   ],
+   "answer": 0,
+   "why": "You hear: She had the same problem in October.",
+   "why_it": "Si sente: She had the same problem in October.",
+   "audio": "She had the same problem in October."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "I've just checked the prices",
+    "I have just checked the prices"
+   ],
+   "hint": "present perfect",
+   "why": "Present perfect with just: I've just checked.",
+   "why_it": "Present perfect con just: I've just checked.",
+   "audio": "I've just checked the prices."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "Last year I waited until the twentieth and paid double",
+    "Last year I waited until the 20th and paid double"
+   ],
+   "hint": "past simple",
+   "why": "Last year: past simple (waited, paid).",
+   "why_it": "Last year: past simple (waited, paid).",
+   "audio": "Last year I waited until the twentieth and paid double."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "A seat reservation is worth the money"
+   ],
+   "hint": "a good price",
+   "why": "Worth the money means it is a good price for what you get.",
+   "why_it": "Worth the money significa che il prezzo è giusto per ciò che si ottiene.",
+   "audio": "A seat reservation is worth the money."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "I'll message her now",
+    "I will message her now"
+   ],
+   "hint": "a decision now",
+   "why": "I'll = I will, a decision made at the moment of speaking.",
+   "why_it": "I'll = I will, una decisione presa sul momento.",
+   "audio": "I'll message her now."
+  },
+  {
+   "type": "explain",
+   "title": "Keep listening this week",
+   "title_it": "Continua ad ascoltare questa settimana",
+   "en": [
+    "Choose one short recording at B1 level and listen twice. The first time, listen without help. The second time, read the transcript if there is one.",
+    "BBC Learning English also has the programme 6 Minute English: you can find it in your podcast app."
+   ],
+   "it": [
+    "Scegli una breve registrazione di livello B1 e ascoltala due volte. La prima volta senza aiuti. La seconda leggi la trascrizione, se c'e'.",
+    "Anche BBC Learning English ha il programma 6 Minute English: lo trovi nella tua app di podcast."
+   ],
+   "links": [
+    {
+     "label": "British Council LearnEnglish: B1 listening",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/listening/b1",
+     "note": "short recordings at B1 level with exercises"
+    },
+    {
+     "label": "British Council LearnEnglish: Big City Small World",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-series/bcsw",
+     "note": "an audio series about everyday life"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "seat reservation",
+   "it": "prenotazione del posto",
+   "ex": "A seat reservation is worth the money."
+  },
+  {
+   "id": "c2",
+   "en": "railcard",
+   "it": "tessera sconto per il treno",
+   "ex": "I've lost my railcard."
+  },
+  {
+   "id": "c3",
+   "en": "crowded",
+   "it": "affollato",
+   "ex": "The morning train is less crowded."
+  },
+  {
+   "id": "c4",
+   "en": "to be worth the money",
+   "it": "valere la spesa",
+   "ex": "A good coat is worth the money."
+  },
+  {
+   "id": "c5",
+   "en": "a piece of advice",
+   "it": "un consiglio",
+   "ex": "She gave me a useful piece of advice."
+  },
+  {
+   "id": "c6",
+   "en": "I told you!",
+   "it": "Te l'avevo detto!",
+   "ex": "The shop is closed. I told you!"
+  },
+  {
+   "id": "c7",
+   "en": "Lucky you!",
+   "it": "Beato te!",
+   "ex": "You are on holiday next week? Lucky you!"
+  },
+  {
+   "id": "c8",
+   "en": "to wash up",
+   "it": "lavare i piatti",
+   "ex": "I always wash up after dinner."
+  }
+ ]
+}

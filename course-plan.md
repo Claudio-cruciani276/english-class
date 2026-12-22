@@ -269,6 +269,7 @@ Esempi originali con una scena di stanza (la lampada e' sopra il tavolo, il gatt
 | 2026-12-21 lun | canzoni | What a Wonderful World (Louis Armstrong), Count on Me (Bruno Mars) | coppia in coda (status proposed); preparate il 14 dicembre e spostate al 21 per la pausa |
 | 2026-12-21 lun | phrasal verbs | carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down | dieci verbi nuovi |
 | 2026-12-22 mar | grammatica | Comparativi e superlativi (-er/-est, more/most, than, as ... as, irregolari) | countable e uncountable 2 (advice, information, news, luggage, weather; time/times, room, coffee); ripasso a rotazione di tutti i tempi (7 esercizi). 26 esercizi, 4 schermate. Creata la notte del 21 dicembre |
+| 2026-12-23 mer | listening | Consigli per il viaggio di Natale (Nora e Dan, treno e programmi) | advice (non numerabile, should / could), present perfect con yet / just, past simple, going to / will, comparativi e superlativi (richiamo di martedi'); 17 esercizi, 2 ascolti, domande con inferenza e una NOT true. Creata la notte del 22 dicembre |
 
 Reading già fatti: aeroporto, ristorante, indicazioni, hotel, shopping per vestiti, dal medico e in farmacia, biglietti di treno e autobus, piano al telefono, festa e small talk. Canzoni già fatte: Young and Beautiful, Yellow (settimana 2-8 novembre), This Is the Life, Starlight (settimana 9-15 novembre), Have You Ever Seen the Rain?, Haven't Met You Yet (settimana 16-22 novembre).
 
