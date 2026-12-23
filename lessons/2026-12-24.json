@@ -1,0 +1,591 @@
+{
+ "title": "Modal verbs + present perfect simple and continuous",
+ "title_it": "Verbi modali + present perfect simple e continuous",
+ "goal": "Use can, could, must, mustn't, have to, don't have to and should correctly, choose between present perfect simple and continuous, and refresh all the tenses.",
+ "goal_it": "Usare correttamente can, could, must, mustn't, have to, don't have to e should, scegliere tra present perfect simple e continuous e rinfrescare tutti i tempi.",
+ "minutes": 30,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Can, can't and could",
+   "title_it": "Can, can't e could",
+   "en": [
+    "Can, could, must and should are modal verbs. They have three special rules: no -s with he / she / it (she can swim, not she cans), the verb after them has no to (I can swim, not I can to swim), and we make questions and negatives without do / does (Can you help me? I can't come).",
+    "Can is for ability (I can cook), for permission and requests (Can I sit here?) and for possibility. Can't means 'not able to' or 'not allowed to': I can't swim. / You can't park here.",
+    "Could is the past of can for general ability: When I was five, I could read. It is also more polite for requests (Could you open the window, please?) and for suggestions (We could take the train). For one particular success in the past use was / were able to: I was able to book the tickets yesterday."
+   ],
+   "it": [
+    "Can, could, must e should sono verbi modali. Hanno tre regole speciali: niente -s alla terza persona (she can swim, non she cans), il verbo dopo non vuole to (I can swim, non I can to swim), domande e negative senza do / does (Can you help me? I can't come).",
+    "Can serve per la capacità (I can cook), per il permesso e le richieste (Can I sit here?) e per la possibilità. Can't significa 'non essere capace' oppure 'non avere il permesso': I can't swim. / You can't park here.",
+    "Could è il passato di can per la capacità in generale: When I was five, I could read. È anche più gentile nelle richieste (Could you open the window, please?) e nei suggerimenti (We could take the train). Per un successo preciso nel passato si usa was / were able to: I was able to book the tickets yesterday."
+   ],
+   "examples": [
+    {
+     "en": "She can speak three languages.",
+     "it": "Sa parlare tre lingue."
+    },
+    {
+     "en": "Could you help me with my bag, please?",
+     "it": "Potresti aiutarmi con la borsa, per favore?"
+    },
+    {
+     "en": "We can't use our phones in the exam.",
+     "it": "Non possiamo usare il telefono durante l'esame."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Must, have to and should",
+   "title_it": "Must, have to e should",
+   "en": [
+    "We use must and have to for obligation. Must is usually a personal feeling or a strong rule: I must call my mum tonight. Have to is an obligation that comes from outside (a rule, a boss, a timetable): I have to wear a uniform at work. In the present they are very similar, but only have to works in all tenses and takes do / does: Do you have to work on Saturdays? She has to leave at six.",
+    "Must has no past form. For the past we use had to: Last week I had to work on Sunday. Questions and negatives use did: Did you have to pay?",
+    "Should is for advice or a good idea: You should see a doctor. You shouldn't eat so much chocolate. It is softer than must: if you do not follow advice, nothing terrible happens."
+   ],
+   "it": [
+    "Usiamo must e have to per l'obbligo. Must è di solito un sentimento personale o una regola forte: I must call my mum tonight. Have to è un obbligo che viene da fuori (una regola, il capo, un orario): I have to wear a uniform at work. Al presente sono molto simili, ma solo have to funziona in tutti i tempi e vuole do / does: Do you have to work on Saturdays? She has to leave at six.",
+    "Must non ha il passato. Per il passato si usa had to: Last week I had to work on Sunday. Domande e negative si fanno con did: Did you have to pay?",
+    "Should serve per il consiglio o una buona idea: You should see a doctor. You shouldn't eat so much chocolate. È più morbido di must: se non segui il consiglio non succede niente di grave."
+   ],
+   "examples": [
+    {
+     "en": "I must remember to buy some milk.",
+     "it": "Devo ricordarmi di comprare il latte."
+    },
+    {
+     "en": "Does he have to wear a tie?",
+     "it": "Deve portare la cravatta?"
+    },
+    {
+     "en": "You should drink more water.",
+     "it": "Dovresti bere più acqua."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Mustn't or don't have to?",
+   "title_it": "Mustn't o don't have to?",
+   "en": [
+    "These two negatives look similar but have very different meanings. Mustn't means it is forbidden: You mustn't use your phone while you are driving. Don't have to means it is not necessary, you can choose: You don't have to come with us, but you can.",
+    "Think of a sign. 'No smoking' means you mustn't smoke. 'Free entry' means you don't have to pay. Can't is also possible for rules (You can't smoke here), and it is very common in speaking.",
+    "Careful with the Italian: 'non devi' can be either, so decide first: is it forbidden (mustn't) or not necessary (don't have to)?"
+   ],
+   "it": [
+    "Queste due negative sembrano simili ma hanno significati molto diversi. Mustn't significa che è vietato: You mustn't use your phone while you are driving. Don't have to significa che non è necessario, puoi scegliere: You don't have to come with us, but you can.",
+    "Pensa a un cartello. 'Vietato fumare' vuol dire che you mustn't smoke. 'Ingresso gratuito' vuol dire che you don't have to pay. Per le regole si può usare anche can't (You can't smoke here), molto comune nel parlato.",
+    "Attenzione all'italiano: 'non devi' può voler dire entrambe le cose, quindi decidi prima: è vietato (mustn't) o non è necessario (don't have to)?"
+   ],
+   "table": {
+    "head": [
+     "Form",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "must",
+      "strong obligation",
+      "I must finish this today."
+     ],
+     [
+      "have to / has to",
+      "obligation from a rule or a person",
+      "We have to wear a helmet."
+     ],
+     [
+      "mustn't",
+      "forbidden",
+      "You mustn't touch the paintings."
+     ],
+     [
+      "don't have to",
+      "not necessary",
+      "You don't have to book a table."
+     ],
+     [
+      "should",
+      "advice",
+      "You should try the soup."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Present perfect: simple or continuous?",
+   "title_it": "Present perfect: simple o continuous?",
+   "en": [
+    "Both tenses connect the past with the present. We use the present perfect simple (have / has + past participle) when the focus is on the RESULT or on how MANY things are finished: I've painted the kitchen. How many rooms have you painted?",
+    "We use the present perfect continuous (have / has been + -ing) when the focus is on the ACTIVITY, how LONG it has lasted, or when it has just stopped and we can see the effect: I've been painting all day. How long have you been painting? Your hands are blue because you've been painting.",
+    "Verbs of state (know, have, like, be) do not normally take the continuous form: I've known Carla since 2015, not I've been knowing. With for and since, both forms are often possible: She has lived / has been living here for ten years."
+   ],
+   "it": [
+    "Entrambi i tempi collegano il passato al presente. Usiamo il present perfect simple (have / has + participio passato) quando conta il RISULTATO o quante cose sono finite: I've painted the kitchen. How many rooms have you painted?",
+    "Usiamo il present perfect continuous (have / has been + -ing) quando conta l'ATTIVITÀ, quanto è DURATA, oppure è appena finita e se ne vede l'effetto: I've been painting all day. How long have you been painting? Hai le mani blu perché hai dipinto fino a ora.",
+    "I verbi di stato (know, have, like, be) di solito non vogliono la forma continua: I've known Carla since 2015, non I've been knowing. Con for e since sono spesso possibili entrambe le forme: She has lived / has been living here for ten years."
+   ],
+   "table": {
+    "head": [
+     "",
+     "Present perfect simple",
+     "Present perfect continuous"
+    ],
+    "rows": [
+     [
+      "Focus",
+      "result, quantity",
+      "activity, duration"
+     ],
+     [
+      "Question",
+      "How many ...?",
+      "How long ...?"
+     ],
+     [
+      "Example",
+      "I've read two chapters.",
+      "I've been reading for an hour."
+     ],
+     [
+      "Verbs of state",
+      "I've known him for years.",
+      "(not used)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mcq",
+   "q": "When I was five, I ___ ride a bike.",
+   "q_it": "Quando avevo cinque anni, sapevo andare in bicicletta.",
+   "options": [
+    "can",
+    "must",
+    "could",
+    "should"
+   ],
+   "answer": 2,
+   "why": "Could is the past of can for general ability. Can is present, must is obligation and should is advice.",
+   "why_it": "Could è il passato di can per la capacità in generale. Can è presente, must è obbligo e should è consiglio."
+  },
+  {
+   "type": "fill",
+   "q": "___ you open the window, please?",
+   "q_it": "___ aprire la finestra, per favore?",
+   "answers": [
+    "Can",
+    "Could",
+    "can",
+    "could"
+   ],
+   "hint": "richiesta gentile",
+   "why": "Can and could are both used for requests. Could is a little more polite.",
+   "why_it": "Can e could si usano entrambi per le richieste. Could è un po' più gentile."
+  },
+  {
+   "type": "fill",
+   "q": "You ___ park here. There is a sign that says No parking.",
+   "q_it": "___ parcheggiare qui. C'è un cartello con scritto Divieto di sosta.",
+   "answers": [
+    "can't",
+    "cannot",
+    "can not",
+    "mustn't",
+    "must not"
+   ],
+   "hint": "vietato",
+   "why": "Can't (or mustn't) says that something is not allowed.",
+   "why_it": "Can't (oppure mustn't) dice che una cosa non è permessa."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: ask a friend for help with your suitcase.",
+   "q_it": "Riordina le parole: chiedi aiuto a un amico per la valigia.",
+   "words": [
+    "Can",
+    "you",
+    "help",
+    "me",
+    "with",
+    "my",
+    "suitcase"
+   ],
+   "answers": [
+    "Can you help me with my suitcase"
+   ],
+   "why": "Modal + subject + base verb: the verb after can has no to and no -s.",
+   "why_it": "Modale + soggetto + verbo base: dopo can il verbo non ha né to né -s."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ wear a seat belt in the car. It is the law.",
+   "q_it": "___ allacciare la cintura in macchina. È la legge.",
+   "options": [
+    "can",
+    "could",
+    "don't have to",
+    "have to"
+   ],
+   "answer": 3,
+   "why": "The law is an outside rule, so we use have to. Don't have to would mean the opposite (it is not necessary).",
+   "why_it": "La legge è una regola esterna, quindi si usa have to. Don't have to vorrebbe dire il contrario (non è necessario)."
+  },
+  {
+   "type": "fill",
+   "q": "My brother ___ get up at five every day for his job.",
+   "q_it": "Mio fratello ___ alzarsi alle cinque ogni giorno per lavoro.",
+   "answers": [
+    "has to"
+   ],
+   "hint": "have to, he",
+   "why": "With he / she / it, have to becomes has to.",
+   "why_it": "Con he / she / it, have to diventa has to."
+  },
+  {
+   "type": "fill",
+   "q": "___ you have to work on Saturdays?",
+   "q_it": "___ lavorare il sabato?",
+   "answers": [
+    "Do"
+   ],
+   "hint": "domanda, presente",
+   "why": "Have to makes questions with do / does, not by inversion.",
+   "why_it": "Have to forma le domande con do / does, non con l'inversione."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ pay to enter the museum. It is free.",
+   "q_it": "___ pagare per entrare al museo. È gratis.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "shouldn't",
+    "can't"
+   ],
+   "answer": 1,
+   "why": "Free means it is not necessary to pay: don't have to. Mustn't and can't would mean paying is forbidden.",
+   "why_it": "Gratis vuol dire che non è necessario pagare: don't have to. Mustn't e can't vorrebbero dire che pagare è vietato."
+  },
+  {
+   "type": "fill",
+   "q": "Shh! The baby is asleep. You ___ make a noise.",
+   "q_it": "Shh! Il bambino dorme. ___ fare rumore.",
+   "answers": [
+    "mustn't",
+    "must not",
+    "can't",
+    "cannot",
+    "shouldn't",
+    "should not"
+   ],
+   "hint": "divieto",
+   "why": "Mustn't means it is forbidden or a very bad idea.",
+   "why_it": "Mustn't significa che è vietato o è proprio una cattiva idea."
+  },
+  {
+   "type": "fill",
+   "q": "Last week I ___ work on Sunday. It was terrible.",
+   "q_it": "La settimana scorsa ___ lavorare di domenica. È stato terribile.",
+   "answers": [
+    "had to"
+   ],
+   "hint": "passato di have to",
+   "why": "Must has no past form, so we use had to for the past.",
+   "why_it": "Must non ha il passato, quindi per il passato si usa had to."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "You should see a doctor.",
+    "You should to see a doctor.",
+    "You should sees a doctor.",
+    "You shoulds see a doctor."
+   ],
+   "answer": 0,
+   "why": "After should we use the base verb: no to, no -s.",
+   "why_it": "Dopo should si usa il verbo base: niente to, niente -s."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: say that it is not necessary to book a table.",
+   "q_it": "Riordina le parole: di' che non è necessario prenotare un tavolo.",
+   "words": [
+    "You",
+    "don't",
+    "have",
+    "to",
+    "book",
+    "a",
+    "table"
+   ],
+   "answers": [
+    "You don't have to book a table",
+    "You do not have to book a table"
+   ],
+   "why": "Subject + don't have to + base verb means it is not necessary.",
+   "why_it": "Soggetto + don't have to + verbo base significa che non è necessario."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence means 'it is not necessary'?",
+   "q_it": "Quale frase significa 'non è necessario'?",
+   "options": [
+    "You mustn't wait.",
+    "You shouldn't wait.",
+    "You don't have to wait.",
+    "You can't wait."
+   ],
+   "answer": 2,
+   "why": "Don't have to = not necessary. Mustn't = forbidden, shouldn't = not a good idea.",
+   "why_it": "Don't have to = non necessario. Mustn't = vietato, shouldn't = non è una buona idea."
+  },
+  {
+   "type": "fill",
+   "q": "She is tired because she ___ (run) all morning.",
+   "q_it": "È stanca perché ha corso tutta la mattina.",
+   "answers": [
+    "has been running"
+   ],
+   "hint": "present perfect continuous",
+   "why": "We see the effect (she is tired) of an activity that has just stopped, and all morning shows duration: present perfect continuous.",
+   "why_it": "Vediamo l'effetto (è stanca) di un'attività appena finita e all morning indica durata: present perfect continuous."
+  },
+  {
+   "type": "fill",
+   "q": "How many emails ___ today? (you / write)",
+   "q_it": "Quante email hai scritto oggi?",
+   "answers": [
+    "have you written"
+   ],
+   "hint": "present perfect simple, domanda",
+   "why": "How many asks about a number of finished things, so we use the present perfect simple.",
+   "why_it": "How many chiede un numero di cose finite, quindi si usa il present perfect simple."
+  },
+  {
+   "type": "mcq",
+   "q": "You want to know the number of walls. Which question is correct?",
+   "q_it": "Vuoi sapere il numero di pareti. Quale domanda è corretta?",
+   "options": [
+    "How many walls have you been painting?",
+    "How many walls have you painted?",
+    "How many walls are you painting since Monday?",
+    "How many walls did you been painting?"
+   ],
+   "answer": 1,
+   "why": "A number of finished things needs the present perfect simple. 'How long have you been painting?' would ask about the time.",
+   "why_it": "Un numero di cose finite vuole il present perfect simple. 'How long have you been painting?' chiederebbe il tempo."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "I have been knowing Carla since 2015.",
+    "I know Carla since 2015.",
+    "I am knowing Carla since 2015.",
+    "I have known Carla since 2015."
+   ],
+   "answer": 3,
+   "why": "Know is a verb of state, so we use the present perfect simple with since.",
+   "why_it": "Know è un verbo di stato, quindi con since si usa il present perfect simple."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: say that your sister started learning English two years ago and still does.",
+   "q_it": "Riordina le parole: di' che tua sorella ha iniziato a studiare inglese due anni fa e lo studia ancora.",
+   "words": [
+    "She",
+    "has",
+    "been",
+    "learning",
+    "English",
+    "for",
+    "two",
+    "years"
+   ],
+   "answers": [
+    "She has been learning English for two years"
+   ],
+   "why": "Has been + -ing + for shows how long an activity has lasted up to now.",
+   "why_it": "Has been + -ing + for mostra da quanto dura un'attività fino a ora."
+  },
+  {
+   "type": "mcq",
+   "q": "Yesterday I ___ my umbrella, so I got wet.",
+   "q_it": "Ieri ho dimenticato l'ombrello, così mi sono bagnato.",
+   "options": [
+    "forgot",
+    "have forgotten",
+    "was forgetting",
+    "forget"
+   ],
+   "answer": 0,
+   "why": "Yesterday is a finished time, so we use the past simple. The present perfect never goes with yesterday.",
+   "why_it": "Yesterday è un tempo finito, quindi past simple. Il present perfect non va mai con yesterday."
+  },
+  {
+   "type": "fill",
+   "q": "While we ___ (wait) for the train, it started to rain.",
+   "q_it": "Mentre aspettavamo il treno, ha cominciato a piovere.",
+   "answers": [
+    "were waiting"
+   ],
+   "hint": "while, azione in corso",
+   "why": "While introduces the longer action in progress in the past: past continuous. The short action (started) is in the past simple.",
+   "why_it": "While introduce l'azione più lunga in corso nel passato: past continuous. L'azione breve (started) è al past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "I have bought the tickets. We ___ to Rome at Christmas.",
+   "q_it": "Ho comprato i biglietti. Voliamo a Roma a Natale.",
+   "options": [
+    "flew",
+    "have flown",
+    "are going to fly",
+    "were flying"
+   ],
+   "answer": 2,
+   "why": "The plan is already decided, so we use going to (or the present continuous). The other forms are past.",
+   "why_it": "Il piano è già deciso, quindi going to (o il present continuous). Le altre forme sono passate."
+  },
+  {
+   "type": "mcq",
+   "q": "Review. Look! The children ___ in the garden.",
+   "q_it": "Ripasso. Guarda! I bambini stanno giocando in giardino.",
+   "options": [
+    "play",
+    "played",
+    "have played",
+    "are playing"
+   ],
+   "answer": 3,
+   "why": "Look! shows something happening now: present continuous.",
+   "why_it": "Look! indica qualcosa che accade ora: present continuous."
+  },
+  {
+   "type": "fill",
+   "q": "Review. My grandmother ___ (not / like) sushi.",
+   "q_it": "Ripasso. A mia nonna non piace il sushi.",
+   "answers": [
+    "doesn't like",
+    "does not like"
+   ],
+   "hint": "present simple negativo",
+   "why": "A permanent fact about a person: present simple, with does not and the base verb.",
+   "why_it": "Un fatto stabile su una persona: present simple, con does not e verbo base."
+  },
+  {
+   "type": "mcq",
+   "q": "Review. She ___ TV when I called her.",
+   "q_it": "Ripasso. Guardava la TV quando l'ho chiamata.",
+   "options": [
+    "watched",
+    "was watching",
+    "has watched",
+    "watches"
+   ],
+   "answer": 1,
+   "why": "The action was in progress when another short action (called) happened: past continuous.",
+   "why_it": "L'azione era in corso quando è successa un'altra azione breve (called): past continuous."
+  },
+  {
+   "type": "fill",
+   "q": "Review. I ___ (live) in Milan since 2019.",
+   "q_it": "Ripasso. Vivo a Milano dal 2019.",
+   "answers": [
+    "have lived",
+    "have been living"
+   ],
+   "hint": "since",
+   "why": "Since + a starting point: present perfect (simple or continuous).",
+   "why_it": "Since + punto di partenza: present perfect (simple o continuous)."
+  },
+  {
+   "type": "order",
+   "q": "Review. Order the words: the best pizza you have ever eaten.",
+   "q_it": "Ripasso. Riordina le parole: la pizza migliore che tu abbia mai mangiato.",
+   "words": [
+    "This",
+    "is",
+    "the",
+    "best",
+    "pizza",
+    "I've",
+    "ever",
+    "eaten"
+   ],
+   "answers": [
+    "This is the best pizza I've ever eaten",
+    "This is the best pizza I have ever eaten"
+   ],
+   "why": "Superlative + I've ever + past participle.",
+   "why_it": "Superlativo + I've ever + participio passato."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "can / can't",
+   "it": "poter, saper fare / non poter",
+   "ex": "I can swim, but I can't dive."
+  },
+  {
+   "id": "c2",
+   "en": "Could you ...?",
+   "it": "Potresti ...? (richiesta gentile)",
+   "ex": "Could you open the window, please?"
+  },
+  {
+   "id": "c3",
+   "en": "could (past ability)",
+   "it": "sapevo, riuscivo (in generale)",
+   "ex": "I could read when I was five."
+  },
+  {
+   "id": "c4",
+   "en": "must",
+   "it": "dovere (forte, personale)",
+   "ex": "I must call my mum tonight."
+  },
+  {
+   "id": "c5",
+   "en": "have to / has to",
+   "it": "dover fare (regola esterna)",
+   "ex": "She has to leave at six."
+  },
+  {
+   "id": "c6",
+   "en": "had to",
+   "it": "dovetti, ho dovuto",
+   "ex": "We had to wait for an hour."
+  },
+  {
+   "id": "c7",
+   "en": "mustn't",
+   "it": "vietato, non si deve",
+   "ex": "You mustn't touch the paintings."
+  },
+  {
+   "id": "c8",
+   "en": "don't have to",
+   "it": "non è necessario",
+   "ex": "You don't have to book a table."
+  },
+  {
+   "id": "c9",
+   "en": "should / shouldn't",
+   "it": "dovresti / non dovresti",
+   "ex": "You should see a doctor."
+  },
+  {
+   "id": "c10",
+   "en": "have been + -ing",
+   "it": "attività in corso o appena finita",
+   "ex": "I've been waiting for an hour."
+  }
+ ]
+}

@@ -1,447 +1,467 @@
 {
-  "groups": [
+ "groups": [
+  {
+   "id": "tenses",
+   "title": "Verb tenses",
+   "title_it": "Tempi verbali",
+   "items": [
     {
-      "id": "tenses",
-      "title": "Verb tenses",
-      "title_it": "Tempi verbali",
-      "items": [
-        {
-          "label": "Present simple",
-          "label_it": "Present simple",
-          "date": "2026-11-02"
-        },
-        {
-          "label": "Present continuous",
-          "label_it": "Present continuous",
-          "date": "2026-11-03"
-        },
-        {
-          "label": "Present simple vs continuous",
-          "label_it": "Present simple o continuous",
-          "date": "2026-11-05"
-        },
-        {
-          "label": "Past simple",
-          "label_it": "Past simple",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Past continuous",
-          "label_it": "Past continuous",
-          "date": "2026-11-10"
-        },
-        {
-          "label": "Present perfect 1",
-          "label_it": "Present perfect 1",
-          "date": "2026-11-12"
-        },
-        {
-          "label": "Present perfect 2 (experiences)",
-          "label_it": "Present perfect 2 (esperienze)",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "Present perfect with for / since",
-          "label_it": "Present perfect con for / since",
-          "date": "2026-11-17"
-        },
-        {
-          "label": "Present perfect continuous",
-          "label_it": "Present perfect continuous",
-          "date": "2026-11-19"
-        },
-        {
-          "label": "Future: will / going to",
-          "label_it": "Futuro: will / going to",
-          "date": "2026-12-21"
-        },
-        {
-          "label": "Present continuous (future)",
-          "label_it": "Present continuous (futuro)",
-          "date": "2026-12-21"
-        }
-      ]
+     "label": "Present simple",
+     "label_it": "Present simple",
+     "date": "2026-11-02"
     },
     {
-      "id": "prepositions",
-      "title": "Prepositions",
-      "title_it": "Preposizioni",
-      "items": [
-        {
-          "label": "in / on / at (time)",
-          "label_it": "in / on / at (tempo)",
-          "date": "2026-11-02"
-        },
-        {
-          "label": "in / on / at (place)",
-          "label_it": "in / on / at (luogo)",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Room prepositions",
-          "label_it": "Preposizioni della stanza",
-          "date": "2026-11-09"
-        }
-      ]
+     "label": "Present continuous",
+     "label_it": "Present continuous",
+     "date": "2026-11-03"
     },
     {
-      "id": "nouns",
-      "title": "Nouns, articles and quantity",
-      "title_it": "Nomi, articoli e quantità",
-      "items": [
-        {
-          "label": "Countable / uncountable",
-          "label_it": "Countable / uncountable",
-          "date": "2026-11-12"
-        },
-        {
-          "label": "a / an, some / any",
-          "label_it": "a / an, some / any",
-          "date": "2026-11-12"
-        },
-        {
-          "label": "Much / many / a lot of",
-          "label_it": "Much / many / a lot of",
-          "date": "2026-11-12"
-        },
-        {
-          "label": "no / a little / a few",
-          "label_it": "no / a little / a few",
-          "date": "2026-11-20"
-        },
-        {
-          "label": "too much / too many",
-          "label_it": "too much / too many",
-          "date": "2026-11-20"
-        },
-        {
-          "label": "Articles: a / an / the",
-          "label_it": "Articoli: a / an / the",
-          "date": "2026-12-21"
-        },
-        {
-          "label": "advice / information / news / luggage",
-          "label_it": "Nomi non numerabili: advice, news, luggage",
-          "date": "2026-12-22"
-        },
-        {
-          "label": "Nouns with two meanings",
-          "label_it": "Nomi con due significati",
-          "date": "2026-12-22"
-        }
-      ]
+     "label": "Present simple vs continuous",
+     "label_it": "Present simple o continuous",
+     "date": "2026-11-05"
     },
     {
-      "id": "questions",
-      "title": "Question words",
-      "title_it": "Parole interrogative",
-      "items": [
-        {
-          "label": "Where / when / who / why",
-          "label_it": "Where / when / who / why",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Which / whose",
-          "label_it": "Which / whose",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "How much / how many",
-          "label_it": "How much / how many",
-          "date": "2026-11-10"
-        },
-        {
-          "label": "How far / long / often",
-          "label_it": "How far / long / often",
-          "date": "2026-11-10"
-        }
-      ]
+     "label": "Past simple",
+     "label_it": "Past simple",
+     "date": "2026-11-09"
     },
     {
-      "id": "other",
-      "title": "Other grammar points",
-      "title_it": "Altri punti di grammatica",
-      "items": [
-        {
-          "label": "Adverbs of frequency",
-          "label_it": "Avverbi di frequenza",
-          "date": "2026-11-05"
-        },
-        {
-          "label": "This / these / that / those",
-          "label_it": "This / these / that / those",
-          "date": "2026-11-10"
-        },
-        {
-          "label": "Which tense? (past tenses)",
-          "label_it": "Quale tempo? (passati)",
-          "date": "2026-11-12"
-        },
-        {
-          "label": "been / gone, just / already / yet",
-          "label_it": "been / gone, just / already / yet",
-          "date": "2026-11-12"
-        },
-        {
-          "label": "ever / never / been to",
-          "label_it": "ever / never / been to",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "still / just / already / yet",
-          "label_it": "still / just / already / yet",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "Subject and object pronouns",
-          "label_it": "Pronomi soggetto e complemento",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "No double negatives",
-          "label_it": "Niente doppia negazione",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "Possessives (my / mine)",
-          "label_it": "Possessivi (my / mine)",
-          "date": "2026-11-17"
-        },
-        {
-          "label": "Saxon genitive ('s)",
-          "label_it": "Genitivo sassone ('s)",
-          "date": "2026-11-17"
-        },
-        {
-          "label": "going to / would like to / will",
-          "label_it": "Intenzione e decisione",
-          "date": "2026-11-19"
-        },
-        {
-          "label": "love / like / hate + -ing",
-          "label_it": "Verbi di gusto + -ing",
-          "date": "2026-11-19"
-        },
-        {
-          "label": "too + adjective",
-          "label_it": "too + aggettivo",
-          "date": "2026-11-20"
-        },
-        {
-          "label": "here / there / over there",
-          "label_it": "here / there / over there",
-          "date": "2026-11-20"
-        },
-        {
-          "label": "Comparatives / superlatives",
-          "label_it": "Comparativi e superlativi",
-          "date": "2026-12-22"
-        },
-        {
-          "label": "as ... as",
-          "label_it": "as ... as",
-          "date": "2026-12-22"
-        }
-      ]
+     "label": "Past continuous",
+     "label_it": "Past continuous",
+     "date": "2026-11-10"
     },
     {
-      "id": "phrasal",
-      "title": "Phrasal verbs",
-      "title_it": "Phrasal verbs",
-      "items": [
-        {
-          "label": "Week of 9 Nov: get up, come back, turn on, turn off, put on, take off, find out, give up, break down, look forward to",
-          "label_it": "Settimana del 9 nov: get up, come back, turn on, turn off, put on, take off, find out, give up, break down, look forward to",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Week of 16 Nov: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down",
-          "label_it": "Settimana del 16 nov: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "Week of 14 Dec: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
-          "label_it": "Settimana del 14 dic: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
-          "date": "2026-12-21"
-        }
-      ]
+     "label": "Present perfect 1",
+     "label_it": "Present perfect 1",
+     "date": "2026-11-12"
     },
     {
-      "id": "skills",
-      "title": "Listening and writing",
-      "title_it": "Listening e writing",
-      "items": [
-        {
-          "label": "Listening: a phone call at the station",
-          "label_it": "Listening: una telefonata alla stazione",
-          "date": "2026-11-04"
-        },
-        {
-          "label": "Writing: a typical day",
-          "label_it": "Writing: una giornata tipica",
-          "date": "2026-11-06"
-        },
-        {
-          "label": "Review: present tenses",
-          "label_it": "Ripasso: tempi presenti",
-          "date": "2026-11-08"
-        },
-        {
-          "label": "Listening: a new flat",
-          "label_it": "Ascolto: un nuovo appartamento",
-          "date": "2026-11-11"
-        },
-        {
-          "label": "Writing: home and weekend",
-          "label_it": "Scrittura: casa e weekend",
-          "date": "2026-11-13"
-        },
-        {
-          "label": "Review: past tenses",
-          "label_it": "Ripasso: tempi passati",
-          "date": "2026-11-15"
-        },
-        {
-          "label": "Listening: planning a trip",
-          "label_it": "Ascolto: organizzare un viaggio",
-          "date": "2026-11-18"
-        },
-        {
-          "label": "Writing: a holiday email",
-          "label_it": "Scrittura: email di una vacanza",
-          "date": "2026-11-20"
-        },
-        {
-          "label": "Weekly check: test 1",
-          "label_it": "Verifica: test 1",
-          "date": "2026-11-21"
-        },
-        {
-          "label": "Weekly check: test 2",
-          "label_it": "Verifica: test 2",
-          "date": "2026-11-22"
-        },
-        {
-          "label": "Listening: Christmas travel plans",
-          "label_it": "Listening: i viaggi di Natale",
-          "date": "2026-12-23"
-        }
-      ]
+     "label": "Present perfect 2 (experiences)",
+     "label_it": "Present perfect 2 (esperienze)",
+     "date": "2026-11-16"
     },
     {
-      "id": "reading",
-      "title": "Readings (real-life situations)",
-      "title_it": "Letture (situazioni reali)",
-      "items": [
-        {
-          "label": "At the airport",
-          "label_it": "All'aeroporto",
-          "date": "2026-11-02"
-        },
-        {
-          "label": "At a restaurant",
-          "label_it": "Al ristorante",
-          "date": "2026-11-02"
-        },
-        {
-          "label": "Asking for directions",
-          "label_it": "Chiedere indicazioni",
-          "date": "2026-11-02"
-        },
-        {
-          "label": "At the hotel",
-          "label_it": "In albergo",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Shopping for clothes",
-          "label_it": "Fare shopping per i vestiti",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "At the doctor's and pharmacy",
-          "label_it": "Dal medico e in farmacia",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Train and bus tickets",
-          "label_it": "Biglietti di treno e autobus",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "Making plans by phone",
-          "label_it": "Fare un piano al telefono",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "Meeting people at a party",
-          "label_it": "Conoscere persone a una festa",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "At the supermarket",
-          "label_it": "Al supermercato",
-          "date": "2026-12-21"
-        },
-        {
-          "label": "Hiring a car",
-          "label_it": "Noleggiare un'auto",
-          "date": "2026-12-21"
-        },
-        {
-          "label": "A short job interview",
-          "label_it": "Un breve colloquio",
-          "date": "2026-12-21"
-        }
-      ]
+     "label": "Present perfect with for / since",
+     "label_it": "Present perfect con for / since",
+     "date": "2026-11-17"
     },
     {
-      "id": "songs",
-      "title": "Songs",
-      "title_it": "Canzoni",
-      "items": [
-        {
-          "label": "Young and Beautiful (Lana Del Rey)",
-          "label_it": "Young and Beautiful (Lana Del Rey)",
-          "date": "2026-11-02"
-        },
-        {
-          "label": "Yellow (Coldplay)",
-          "label_it": "Yellow (Coldplay)",
-          "date": "2026-11-02"
-        },
-        {
-          "label": "This Is the Life (Amy Macdonald)",
-          "label_it": "This Is the Life (Amy Macdonald)",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Starlight (Muse)",
-          "label_it": "Starlight (Muse)",
-          "date": "2026-11-09"
-        },
-        {
-          "label": "Have You Ever Seen the Rain? (Creedence Clearwater Revival)",
-          "label_it": "Have You Ever Seen the Rain? (Creedence Clearwater Revival)",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "Haven't Met You Yet (Michael Buble)",
-          "label_it": "Haven't Met You Yet (Michael Buble)",
-          "date": "2026-11-16"
-        },
-        {
-          "label": "What a Wonderful World (Louis Armstrong)",
-          "label_it": "What a Wonderful World (Louis Armstrong)",
-          "date": "2026-12-21"
-        },
-        {
-          "label": "Count on Me (Bruno Mars)",
-          "label_it": "Count on Me (Bruno Mars)",
-          "date": "2026-12-21"
-        }
-      ]
+     "label": "Present perfect continuous",
+     "label_it": "Present perfect continuous",
+     "date": "2026-11-19"
+    },
+    {
+     "label": "Future: will / going to",
+     "label_it": "Futuro: will / going to",
+     "date": "2026-12-21"
+    },
+    {
+     "label": "Present continuous (future)",
+     "label_it": "Present continuous (futuro)",
+     "date": "2026-12-21"
+    },
+    {
+     "label": "Present perfect: simple vs continuous",
+     "label_it": "Present perfect: simple o continuous",
+     "date": "2026-12-24"
     }
-  ]
+   ]
+  },
+  {
+   "id": "prepositions",
+   "title": "Prepositions",
+   "title_it": "Preposizioni",
+   "items": [
+    {
+     "label": "in / on / at (time)",
+     "label_it": "in / on / at (tempo)",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "in / on / at (place)",
+     "label_it": "in / on / at (luogo)",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Room prepositions",
+     "label_it": "Preposizioni della stanza",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "nouns",
+   "title": "Nouns, articles and quantity",
+   "title_it": "Nomi, articoli e quantità",
+   "items": [
+    {
+     "label": "Countable / uncountable",
+     "label_it": "Countable / uncountable",
+     "date": "2026-11-12"
+    },
+    {
+     "label": "a / an, some / any",
+     "label_it": "a / an, some / any",
+     "date": "2026-11-12"
+    },
+    {
+     "label": "Much / many / a lot of",
+     "label_it": "Much / many / a lot of",
+     "date": "2026-11-12"
+    },
+    {
+     "label": "no / a little / a few",
+     "label_it": "no / a little / a few",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "too much / too many",
+     "label_it": "too much / too many",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "Articles: a / an / the",
+     "label_it": "Articoli: a / an / the",
+     "date": "2026-12-21"
+    },
+    {
+     "label": "advice / information / news / luggage",
+     "label_it": "Nomi non numerabili: advice, news, luggage",
+     "date": "2026-12-22"
+    },
+    {
+     "label": "Nouns with two meanings",
+     "label_it": "Nomi con due significati",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Question words",
+   "title_it": "Parole interrogative",
+   "items": [
+    {
+     "label": "Where / when / who / why",
+     "label_it": "Where / when / who / why",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Which / whose",
+     "label_it": "Which / whose",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "How much / how many",
+     "label_it": "How much / how many",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "How far / long / often",
+     "label_it": "How far / long / often",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": "Other grammar points",
+   "title_it": "Altri punti di grammatica",
+   "items": [
+    {
+     "label": "Adverbs of frequency",
+     "label_it": "Avverbi di frequenza",
+     "date": "2026-11-05"
+    },
+    {
+     "label": "This / these / that / those",
+     "label_it": "This / these / that / those",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "Which tense? (past tenses)",
+     "label_it": "Quale tempo? (passati)",
+     "date": "2026-11-12"
+    },
+    {
+     "label": "been / gone, just / already / yet",
+     "label_it": "been / gone, just / already / yet",
+     "date": "2026-11-12"
+    },
+    {
+     "label": "ever / never / been to",
+     "label_it": "ever / never / been to",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "still / just / already / yet",
+     "label_it": "still / just / already / yet",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Subject and object pronouns",
+     "label_it": "Pronomi soggetto e complemento",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "No double negatives",
+     "label_it": "Niente doppia negazione",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Possessives (my / mine)",
+     "label_it": "Possessivi (my / mine)",
+     "date": "2026-11-17"
+    },
+    {
+     "label": "Saxon genitive ('s)",
+     "label_it": "Genitivo sassone ('s)",
+     "date": "2026-11-17"
+    },
+    {
+     "label": "going to / would like to / will",
+     "label_it": "Intenzione e decisione",
+     "date": "2026-11-19"
+    },
+    {
+     "label": "love / like / hate + -ing",
+     "label_it": "Verbi di gusto + -ing",
+     "date": "2026-11-19"
+    },
+    {
+     "label": "too + adjective",
+     "label_it": "too + aggettivo",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "here / there / over there",
+     "label_it": "here / there / over there",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "Comparatives / superlatives",
+     "label_it": "Comparativi e superlativi",
+     "date": "2026-12-22"
+    },
+    {
+     "label": "as ... as",
+     "label_it": "as ... as",
+     "date": "2026-12-22"
+    },
+    {
+     "label": "can / can't / could",
+     "label_it": "can / can't / could",
+     "date": "2026-12-24"
+    },
+    {
+     "label": "must / have to / should",
+     "label_it": "must / have to / should",
+     "date": "2026-12-24"
+    },
+    {
+     "label": "mustn't vs don't have to",
+     "label_it": "mustn't o don't have to",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "phrasal",
+   "title": "Phrasal verbs",
+   "title_it": "Phrasal verbs",
+   "items": [
+    {
+     "label": "Week of 9 Nov: get up, come back, turn on, turn off, put on, take off, find out, give up, break down, look forward to",
+     "label_it": "Settimana del 9 nov: get up, come back, turn on, turn off, put on, take off, find out, give up, break down, look forward to",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Week of 16 Nov: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down",
+     "label_it": "Settimana del 16 nov: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Week of 14 Dec: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
+     "label_it": "Settimana del 14 dic: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "title": "Listening and writing",
+   "title_it": "Listening e writing",
+   "items": [
+    {
+     "label": "Listening: a phone call at the station",
+     "label_it": "Listening: una telefonata alla stazione",
+     "date": "2026-11-04"
+    },
+    {
+     "label": "Writing: a typical day",
+     "label_it": "Writing: una giornata tipica",
+     "date": "2026-11-06"
+    },
+    {
+     "label": "Review: present tenses",
+     "label_it": "Ripasso: tempi presenti",
+     "date": "2026-11-08"
+    },
+    {
+     "label": "Listening: a new flat",
+     "label_it": "Ascolto: un nuovo appartamento",
+     "date": "2026-11-11"
+    },
+    {
+     "label": "Writing: home and weekend",
+     "label_it": "Scrittura: casa e weekend",
+     "date": "2026-11-13"
+    },
+    {
+     "label": "Review: past tenses",
+     "label_it": "Ripasso: tempi passati",
+     "date": "2026-11-15"
+    },
+    {
+     "label": "Listening: planning a trip",
+     "label_it": "Ascolto: organizzare un viaggio",
+     "date": "2026-11-18"
+    },
+    {
+     "label": "Writing: a holiday email",
+     "label_it": "Scrittura: email di una vacanza",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "Weekly check: test 1",
+     "label_it": "Verifica: test 1",
+     "date": "2026-11-21"
+    },
+    {
+     "label": "Weekly check: test 2",
+     "label_it": "Verifica: test 2",
+     "date": "2026-11-22"
+    },
+    {
+     "label": "Listening: Christmas travel plans",
+     "label_it": "Listening: i viaggi di Natale",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Readings (real-life situations)",
+   "title_it": "Letture (situazioni reali)",
+   "items": [
+    {
+     "label": "At the airport",
+     "label_it": "All'aeroporto",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "At a restaurant",
+     "label_it": "Al ristorante",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "Asking for directions",
+     "label_it": "Chiedere indicazioni",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "At the hotel",
+     "label_it": "In albergo",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Shopping for clothes",
+     "label_it": "Fare shopping per i vestiti",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "At the doctor's and pharmacy",
+     "label_it": "Dal medico e in farmacia",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Train and bus tickets",
+     "label_it": "Biglietti di treno e autobus",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Making plans by phone",
+     "label_it": "Fare un piano al telefono",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Meeting people at a party",
+     "label_it": "Conoscere persone a una festa",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "At the supermarket",
+     "label_it": "Al supermercato",
+     "date": "2026-12-21"
+    },
+    {
+     "label": "Hiring a car",
+     "label_it": "Noleggiare un'auto",
+     "date": "2026-12-21"
+    },
+    {
+     "label": "A short job interview",
+     "label_it": "Un breve colloquio",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "songs",
+   "title": "Songs",
+   "title_it": "Canzoni",
+   "items": [
+    {
+     "label": "Young and Beautiful (Lana Del Rey)",
+     "label_it": "Young and Beautiful (Lana Del Rey)",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "Yellow (Coldplay)",
+     "label_it": "Yellow (Coldplay)",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "This Is the Life (Amy Macdonald)",
+     "label_it": "This Is the Life (Amy Macdonald)",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Starlight (Muse)",
+     "label_it": "Starlight (Muse)",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Have You Ever Seen the Rain? (Creedence Clearwater Revival)",
+     "label_it": "Have You Ever Seen the Rain? (Creedence Clearwater Revival)",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Haven't Met You Yet (Michael Buble)",
+     "label_it": "Haven't Met You Yet (Michael Buble)",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "What a Wonderful World (Louis Armstrong)",
+     "label_it": "What a Wonderful World (Louis Armstrong)",
+     "date": "2026-12-21"
+    },
+    {
+     "label": "Count on Me (Bruno Mars)",
+     "label_it": "Count on Me (Bruno Mars)",
+     "date": "2026-12-21"
+    }
+   ]
+  }
+ ]
 }
