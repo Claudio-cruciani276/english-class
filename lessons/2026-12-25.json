@@ -1,0 +1,782 @@
+{
+ "title": "Writing: An email with advice and plans",
+ "title_it": "Scrittura: un'email con consigli e progetti",
+ "goal": "Write an email to a friend with advice and plans, using modal verbs, will, going to, the past simple and the present perfect.",
+ "goal_it": "Scrivere un'email a un amico con consigli e progetti, usando verbi modali, will, going to, past simple e present perfect.",
+ "minutes": 30,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Today: an email with advice and plans",
+   "title_it": "Oggi: un'email con consigli e progetti",
+   "en": [
+    "Today you write an email to a friend who is coming to visit you. You give advice (what to bring, what to do), you say what you have prepared, and you tell your plans for the visit.",
+    "You use many structures from this week: modal verbs for advice and rules, will for offers and promises, going to and the present continuous for plans, the past simple and the present perfect for news."
+   ],
+   "it": [
+    "Oggi scrivi un'email a un amico che verrà a trovarti. Dai consigli (che cosa portare, che cosa fare), dici che cosa hai preparato e racconti i progetti per la visita.",
+    "Usi molte strutture della settimana: i verbi modali per consigli e regole, will per offerte e promesse, going to e il present continuous per i progetti, past simple e present perfect per le novità."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words for an email with advice",
+   "title_it": "Parole per un'email con consigli",
+   "en": [
+    "Learn these ten words and expressions. They are in your flashcards too."
+   ],
+   "it": [
+    "Impara queste dieci parole ed espressioni. Le trovi anche nelle flashcard."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "Thanks for your email",
+      "Grazie per la tua email"
+     ],
+     [
+      "I hope you are well",
+      "Spero che tu stia bene"
+     ],
+     [
+      "by the way",
+      "a proposito"
+     ],
+     [
+      "Don't forget to...",
+      "Non dimenticare di..."
+     ],
+     [
+      "Why don't you...?",
+      "Perché non...?"
+     ],
+     [
+      "spare room",
+      "camera degli ospiti"
+     ],
+     [
+      "I can't wait to...",
+      "Non vedo l'ora di..."
+     ],
+     [
+      "Let me know",
+      "Fammi sapere"
+     ],
+     [
+      "Take care",
+      "Stammi bene, abbi cura di te"
+     ],
+     [
+      "Merry Christmas",
+      "Buon Natale"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Model email",
+   "title_it": "Email modello",
+   "en": [
+    "Hi Mia,",
+    "Thanks for your email! I'm so happy that you are coming to Manchester. You should bring a warm coat, because it can be cold and wet in January. You don't have to book a hotel: you can stay with us, because we have a spare room.",
+    "When you arrive, you must buy a ticket before you get on the tram, or you will get a fine. I've been working a lot this month, but I'll be free on Saturday. We're going to see a football match in the evening, and I'll meet you at the station. Last time you came, we got lost in the rain!",
+    "Let me know your train time. Take care, Ben"
+   ],
+   "it": [
+    "Ciao Mia,",
+    "Grazie per la tua email! Sono così felice che tu venga a Manchester. Dovresti portare un cappotto caldo, perché a gennaio può fare freddo e piovere. Non devi prenotare un hotel: puoi stare da noi, perché abbiamo una camera degli ospiti.",
+    "Quando arrivi, devi comprare il biglietto prima di salire sul tram, altrimenti prendi una multa. Questo mese ho lavorato molto, ma sabato sarò libero. Sabato sera andremo a vedere una partita di calcio e ti aspetterò alla stazione. L'ultima volta che sei venuta ci siamo persi sotto la pioggia!",
+    "Fammi sapere l'orario del tuo treno. Stammi bene, Ben"
+   ],
+   "examples": [
+    {
+     "en": "You should bring a warm coat. (should: advice)",
+     "it": "Dovresti portare un cappotto caldo. (should: consiglio)"
+    },
+    {
+     "en": "You don't have to book a hotel. (no need)",
+     "it": "Non devi prenotare un hotel. (non c'è bisogno)"
+    },
+    {
+     "en": "You must buy a ticket. (rule)",
+     "it": "Devi comprare il biglietto. (regola)"
+    },
+    {
+     "en": "We're going to see a match, and I'll meet you at the station. (plan, offer)",
+     "it": "Andremo a vedere una partita e ti aspetterò alla stazione. (progetto, offerta)"
+    },
+    {
+     "en": "I've been working a lot this month. (activity up to now)",
+     "it": "Questo mese ho lavorato molto. (attività fino a ora)"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Toolbox: which structure for which job?",
+   "title_it": "Cassetta degli attrezzi: quale struttura per quale scopo?",
+   "en": [
+    "Before you write, decide what each sentence does. Then choose the structure. Remember: after a modal verb (should, must, can, could, will) the verb is always the base form, without to.",
+    "Careful with the two negatives: mustn't means it is forbidden, don't have to means it is not necessary."
+   ],
+   "it": [
+    "Prima di scrivere, decidi che cosa fa ogni frase. Poi scegli la struttura. Ricorda: dopo un verbo modale (should, must, can, could, will) il verbo è sempre alla forma base, senza to.",
+    "Attenzione alle due negative: mustn't significa che è vietato, don't have to significa che non è necessario."
+   ],
+   "table": {
+    "head": [
+     "Job",
+     "Structure",
+     "Example"
+    ],
+    "rows": [
+     [
+      "advice",
+      "should / shouldn't + base verb",
+      "You should take a taxi."
+     ],
+     [
+      "rule or strong need",
+      "must / have to + base verb",
+      "You must show your ticket."
+     ],
+     [
+      "forbidden",
+      "mustn't + base verb",
+      "You mustn't park here."
+     ],
+     [
+      "not necessary",
+      "don't have to + base verb",
+      "You don't have to pay."
+     ],
+     [
+      "polite request",
+      "can / could you + base verb?",
+      "Could you send me the address?"
+     ],
+     [
+      "offer or promise (decided now)",
+      "will / 'll + base verb",
+      "I'll meet you at the station."
+     ],
+     [
+      "plan already decided",
+      "going to / present continuous",
+      "We're going to visit the castle."
+     ],
+     [
+      "finished past, finished time",
+      "past simple",
+      "Last year we went to Wales."
+     ],
+     [
+      "news or activity up to now",
+      "present perfect (simple or continuous)",
+      "I've cleaned the room. I've been cooking all day."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Linking words and email phrases",
+   "title_it": "Parole di collegamento e frasi per le email",
+   "en": [
+    "Use short linking words to join your ideas: because gives a reason, so gives a result, but shows a contrast, and also adds an idea. Start with Hi + name and end with Take care, Best wishes or Love.",
+    "Do not write a long single sentence: use short sentences and join them. Read your email again at the end."
+   ],
+   "it": [
+    "Usa piccole parole di collegamento per unire le idee: because dà la ragione, so dà il risultato, but indica un contrasto e also aggiunge un'idea. Inizia con Hi + nome e finisci con Take care, Best wishes o Love.",
+    "Non scrivere un'unica frase lunga: usa frasi brevi e uniscile. A fine lavoro rileggi l'email."
+   ],
+   "table": {
+    "head": [
+     "Word",
+     "Use",
+     "Example"
+    ],
+    "rows": [
+     [
+      "because",
+      "reason",
+      "Bring a coat because it is cold."
+     ],
+     [
+      "so",
+      "result",
+      "It is cold, so bring a coat."
+     ],
+     [
+      "but",
+      "contrast",
+      "It's cold, but it isn't windy."
+     ],
+     [
+      "also",
+      "extra idea",
+      "We can also visit the museum."
+     ],
+     [
+      "after that",
+      "next step",
+      "We'll eat. After that, we'll walk."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Checklist before you write",
+   "title_it": "Controlla prima di scrivere",
+   "en": [
+    "Use this list to check every sentence, then read your text again."
+   ],
+   "it": [
+    "Usa questa lista per controllare ogni frase, poi rileggi il testo."
+   ],
+   "table": {
+    "head": [
+     "Check",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Modal + base verb, no to, no -s",
+      "She should go (not She shoulds to go)."
+     ],
+     [
+      "mustn't = forbidden; don't have to = not necessary",
+      "You mustn't run. You don't have to run."
+     ],
+     [
+      "will for offers and decisions now",
+      "I'll carry your bag."
+     ],
+     [
+      "going to for plans already decided",
+      "We're going to have dinner at home."
+     ],
+     [
+      "Finished time word (yesterday, last year): past simple",
+      "We got lost last time."
+     ],
+     [
+      "Present perfect: no finished time; for / since for duration",
+      "I haven't seen you since July."
+     ],
+     [
+      "Greeting, thanks, closing",
+      "Hi Mia, Thanks for your email, Take care"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mcq",
+   "q": "Your friend has a bad headache. Which advice is correct?",
+   "q_it": "Il tuo amico ha un forte mal di testa. Quale consiglio è corretto?",
+   "options": [
+    "You should to rest.",
+    "You should rest.",
+    "You should resting.",
+    "You shoulds rest."
+   ],
+   "answer": 1,
+   "why": "After a modal verb we use the base form: should rest. Not 'to rest', not -ing, and no -s with should.",
+   "why_it": "Dopo un verbo modale si usa la forma base: should rest. Non 'to rest', non -ing e nessuna -s con should."
+  },
+  {
+   "type": "fill",
+   "q": "You ___ eat so much chocolate before dinner. It is bad for you. (should, negative)",
+   "q_it": "Non dovresti mangiare così tanta cioccolata prima di cena. (should, negativo)",
+   "answers": [
+    "shouldn't",
+    "should not"
+   ],
+   "hint": "should + not",
+   "why": "Advice not to do something: shouldn't + base verb.",
+   "why_it": "Consiglio di non fare qualcosa: shouldn't + forma base."
+  },
+  {
+   "type": "mcq",
+   "q": "There is a 'No photos' sign on the wall. You ___ take photos in this room.",
+   "q_it": "C'è un cartello 'Vietato fotografare' sul muro. In questa stanza ___ fare foto.",
+   "options": [
+    "don't have to",
+    "can",
+    "mustn't",
+    "should"
+   ],
+   "answer": 2,
+   "why": "The sign makes it forbidden: mustn't. Don't have to would mean it is not necessary, but allowed.",
+   "why_it": "Il cartello lo rende vietato: mustn't. Don't have to significherebbe non necessario ma permesso."
+  },
+  {
+   "type": "fill",
+   "q": "You ___ bring any food, we have got plenty. (have to, negative)",
+   "q_it": "Non devi portare del cibo, ne abbiamo molto. (have to, negativo)",
+   "answers": [
+    "don't have to",
+    "do not have to"
+   ],
+   "hint": "do not + have to",
+   "why": "It is not necessary: don't have to. Mustn't would mean forbidden.",
+   "why_it": "Non è necessario: don't have to. Mustn't significherebbe vietato."
+  },
+  {
+   "type": "mcq",
+   "q": "It's Sunday. We ___ get up early, so let's sleep!",
+   "q_it": "È domenica. ___ alzarci presto, quindi dormiamo!",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "can't",
+    "shouldn't"
+   ],
+   "answer": 1,
+   "why": "We are free to sleep, because it is not necessary to get up early: don't have to.",
+   "why_it": "Siamo liberi di dormire, perché non è necessario alzarsi presto: don't have to."
+  },
+  {
+   "type": "fill",
+   "q": "___ you help me with this suitcase, please? It is very heavy. (can / could)",
+   "q_it": "___ aiutarmi con questa valigia, per favore? È molto pesante. (can / could)",
+   "answers": [
+    "Can",
+    "Could",
+    "can",
+    "could"
+   ],
+   "hint": "polite request",
+   "why": "Can you / Could you + base verb is a request. Could is a little more polite.",
+   "why_it": "Can you / Could you + forma base è una richiesta. Could è un po' più educato."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "You",
+    "should",
+    "bring",
+    "a",
+    "warm",
+    "coat"
+   ],
+   "answers": [
+    "You should bring a warm coat"
+   ],
+   "why": "Advice: subject + should + base verb + object.",
+   "why_it": "Consiglio: soggetto + should + forma base + complemento."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "Why",
+    "don't",
+    "you",
+    "ask",
+    "your",
+    "teacher",
+    "for",
+    "help"
+   ],
+   "answers": [
+    "Why don't you ask your teacher for help"
+   ],
+   "why": "Why don't you + base verb is a friendly way to give advice. Write the question mark at the end in your own text.",
+   "why_it": "Why don't you + forma base è un modo cordiale di dare un consiglio. Nel tuo testo metti il punto interrogativo alla fine."
+  },
+  {
+   "type": "mcq",
+   "q": "I have bought the tickets and booked the hotel. We ___ visit Rome in March.",
+   "q_it": "Ho comprato i biglietti e prenotato l'hotel. ___ Roma a marzo.",
+   "options": [
+    "will",
+    "are going to",
+    "visited",
+    "have visited"
+   ],
+   "answer": 1,
+   "why": "The plan is already decided and prepared: going to. Will is for decisions made at the moment of speaking.",
+   "why_it": "Il progetto è già deciso e preparato: going to. Will è per decisioni prese al momento."
+  },
+  {
+   "type": "mcq",
+   "q": "The phone is ringing. - Wait, I ___ answer it.",
+   "q_it": "Il telefono squilla. - Aspetta, ___ io.",
+   "options": [
+    "am going to",
+    "am answering",
+    "will",
+    "answered"
+   ],
+   "answer": 2,
+   "why": "A spontaneous decision made now: will (I'll answer it).",
+   "why_it": "Una decisione spontanea presa ora: will (I'll answer it)."
+  },
+  {
+   "type": "fill",
+   "q": "Don't worry about the heavy bags. I ___ carry them for you.",
+   "q_it": "Non preoccuparti delle borse pesanti. Le porto io.",
+   "answers": [
+    "'ll",
+    "will",
+    "'ll"
+   ],
+   "hint": "offer: will",
+   "why": "An offer made at the moment of speaking: will or 'll + base verb.",
+   "why_it": "Un'offerta fatta al momento: will o 'll + forma base."
+  },
+  {
+   "type": "fill",
+   "q": "We ___ to the cinema on Saturday evening. I have already bought the tickets. (go)",
+   "q_it": "Sabato sera ___ al cinema. Ho già comprato i biglietti. (go)",
+   "answers": [
+    "are going",
+    "'re going",
+    "are going to go",
+    "'re going to go"
+   ],
+   "hint": "present continuous",
+   "why": "A fixed arrangement: present continuous (we are going) or going to.",
+   "why_it": "Un appuntamento fissato: present continuous (we are going) oppure going to."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ visit my grandparents this weekend. We decided it last week. (going to)",
+   "q_it": "Questo weekend ___ visitare i miei nonni. Lo abbiamo deciso la settimana scorsa. (going to)",
+   "answers": [
+    "am going to",
+    "'m going to"
+   ],
+   "hint": "I + be + going to",
+   "why": "A plan decided before: be going to + base verb.",
+   "why_it": "Un progetto deciso prima: be going to + forma base."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "I'll",
+    "send",
+    "you",
+    "the",
+    "address",
+    "tonight"
+   ],
+   "answers": [
+    "I'll send you the address tonight",
+    "I will send you the address tonight"
+   ],
+   "why": "A promise made now: I'll + base verb.",
+   "why_it": "Una promessa fatta ora: I'll + forma base."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "We",
+    "are",
+    "going",
+    "to",
+    "have",
+    "dinner",
+    "at",
+    "home",
+    "on",
+    "Christmas",
+    "Day"
+   ],
+   "answers": [
+    "We are going to have dinner at home on Christmas Day"
+   ],
+   "why": "A plan: be going to + base verb.",
+   "why_it": "Un progetto: be going to + forma base."
+  },
+  {
+   "type": "mcq",
+   "q": "Last weekend I ___ my cousins in Leeds.",
+   "q_it": "Lo scorso weekend ___ i miei cugini a Leeds.",
+   "options": [
+    "visited",
+    "have visited",
+    "have been visiting",
+    "visit"
+   ],
+   "answer": 0,
+   "why": "Last weekend is a finished time: past simple. The present perfect does not go with a finished time.",
+   "why_it": "Last weekend è un tempo finito: past simple. Il present perfect non va con un tempo finito."
+  },
+  {
+   "type": "fill",
+   "q": "I'm tired because I ___ all day. (work)",
+   "q_it": "Sono stanco perché ___ tutto il giorno. (work)",
+   "answers": [
+    "have been working",
+    "'ve been working",
+    "have worked",
+    "'ve worked"
+   ],
+   "hint": "present perfect",
+   "why": "An activity up to now with a visible result: present perfect continuous (have been working). The simple form is also possible.",
+   "why_it": "Un'attività fino a ora con un risultato visibile: present perfect continuous (have been working). Anche la forma simple è possibile."
+  },
+  {
+   "type": "fill",
+   "q": "Thanks for your email. I ___ you since the summer. (not / see)",
+   "q_it": "Grazie per la tua email. Non ti vedo dall'estate. (not / see)",
+   "answers": [
+    "haven't seen",
+    "have not seen"
+   ],
+   "hint": "present perfect, negative",
+   "why": "Since the summer starts at a past point and continues to now: present perfect. With a negative verb we use the simple form.",
+   "why_it": "Since the summer indica un punto passato che arriva fino a ora: present perfect. Con il verbo negativo si usa la forma simple."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct in an email?",
+   "q_it": "Quale frase è corretta in un'email?",
+   "options": [
+    "I have lost my keys yesterday.",
+    "I have been losing my keys yesterday.",
+    "I lose my keys yesterday.",
+    "I lost my keys yesterday."
+   ],
+   "answer": 3,
+   "why": "Yesterday is a finished time, so we use the past simple: lost.",
+   "why_it": "Yesterday è un tempo finito, quindi si usa il past simple: lost."
+  },
+  {
+   "type": "fill",
+   "q": "Last night we ___ a lovely film at home. (watch)",
+   "q_it": "Ieri sera ___ un bel film a casa. (watch)",
+   "answers": [
+    "watched"
+   ],
+   "hint": "past simple",
+   "why": "Last night is finished: past simple, watched.",
+   "why_it": "Last night è finito: past simple, watched."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ Anna for ten years. She is my best friend.",
+   "q_it": "___ Anna da dieci anni. È la mia migliore amica.",
+   "options": [
+    "know",
+    "am knowing",
+    "have known",
+    "knew"
+   ],
+   "answer": 2,
+   "why": "Know is a state verb, so no continuous form. For duration up to now we use the present perfect simple: have known.",
+   "why_it": "Know è un verbo di stato, quindi niente forma continua. Per la durata fino a ora si usa il present perfect simple: have known."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence has a mistake?",
+   "q_it": "Quale frase contiene un errore?",
+   "options": [
+    "You mustn't park here, it is a bus stop.",
+    "She doesn't have to come, it is optional.",
+    "We are going to meet at six.",
+    "I will to call you tomorrow."
+   ],
+   "answer": 3,
+   "why": "After will we use the base verb without to: I will call you.",
+   "why_it": "Dopo will si usa il verbo base senza to: I will call you."
+  },
+  {
+   "type": "mcq",
+   "q": "It is Friday evening. Your friend says: 'My train is late and I'm cold.' You want to help. Which sentence do you write?",
+   "q_it": "È venerdì sera. Il tuo amico dice: 'Il mio treno è in ritardo e ho freddo.' Vuoi aiutarlo. Quale frase scrivi?",
+   "options": [
+    "I'll bring you a hot drink at the station.",
+    "I'm going to bring you a hot drink, because I decided last week.",
+    "I have brought you a hot drink at the station tomorrow.",
+    "I brought you a hot drink at the station."
+   ],
+   "answer": 0,
+   "why": "A spontaneous offer decided now: will ('ll). Going to needs a plan decided earlier.",
+   "why_it": "Un'offerta spontanea decisa ora: will ('ll). Going to richiede un progetto deciso prima."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "I",
+    "have",
+    "been",
+    "waiting",
+    "for",
+    "your",
+    "email",
+    "since",
+    "Monday"
+   ],
+   "answers": [
+    "I have been waiting for your email since Monday",
+    "I've been waiting for your email since Monday"
+   ],
+   "why": "Since Monday starts in the past and continues now: have been waiting.",
+   "why_it": "Since Monday parte dal passato e arriva a ora: have been waiting."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "Last",
+    "year",
+    "we",
+    "went",
+    "to",
+    "Scotland",
+    "and",
+    "we",
+    "loved",
+    "it"
+   ],
+   "answers": [
+    "Last year we went to Scotland and we loved it"
+   ],
+   "why": "Last year is finished: past simple (went, loved).",
+   "why_it": "Last year è finito: past simple (went, loved)."
+  },
+  {
+   "type": "fill",
+   "q": "It is cold, ___ you should bring a coat. (so / because)",
+   "q_it": "Fa freddo, ___ dovresti portare un cappotto. (so / because)",
+   "answers": [
+    "so"
+   ],
+   "hint": "result",
+   "why": "So introduces the result: it is cold, so bring a coat.",
+   "why_it": "So introduce il risultato: fa freddo, quindi porta un cappotto."
+  },
+  {
+   "type": "fill",
+   "q": "You should bring a coat ___ it can be very cold. (so / because)",
+   "q_it": "Dovresti portare un cappotto ___ può fare molto freddo. (so / because)",
+   "answers": [
+    "because"
+   ],
+   "hint": "reason",
+   "why": "Because gives the reason.",
+   "why_it": "Because dà la ragione."
+  },
+  {
+   "type": "fill",
+   "q": "It is a bad idea to drive at night. - You ___ at night. (drive)",
+   "q_it": "È una cattiva idea guidare di notte. - ___ di notte. (drive)",
+   "answers": [
+    "shouldn't drive",
+    "should not drive"
+   ],
+   "hint": "should + not",
+   "why": "Negative advice: shouldn't + base verb.",
+   "why_it": "Consiglio negativo: shouldn't + forma base."
+  },
+  {
+   "type": "fill",
+   "q": "It is necessary to show your ticket. - You ___ your ticket. (must / have to)",
+   "q_it": "È necessario mostrare il biglietto. - ___ il biglietto. (must / have to)",
+   "answers": [
+    "must show",
+    "have to show"
+   ],
+   "hint": "rule",
+   "why": "A rule or strong need: must or have to + base verb.",
+   "why_it": "Una regola o un bisogno forte: must o have to + forma base."
+  },
+  {
+   "type": "explain",
+   "title": "Your writing task",
+   "title_it": "Il tuo compito di scrittura",
+   "en": [
+    "A friend from another city is coming to visit you for a weekend. Write an email to this friend in eight to ten sentences. Include: a greeting and thanks, two pieces of advice (should, must or don't have to), one offer with will, one plan with going to or the present continuous, one sentence in the past simple about the last visit or last year, one sentence with the present perfect, and one linking word (because, so or but). End with a closing line.",
+    "Write on paper or in your notes app. This app does not correct your text, so read it again with the checklist and check each sentence.",
+    "If you want, share your email with a friend from the class and compare."
+   ],
+   "it": [
+    "Un amico di un'altra città viene a trovarti per un weekend. Scrivigli un'email di otto dieci frasi. Includi: un saluto e un ringraziamento, due consigli (should, must o don't have to), un'offerta con will, un progetto con going to o il present continuous, una frase al past simple sull'ultima visita o sull'anno scorso, una frase con il present perfect e una parola di collegamento (because, so o but). Chiudi con una frase finale.",
+    "Scrivi su carta o nell'app note. L'app non corregge il testo, quindi rileggilo con la checklist e controlla ogni frase.",
+    "Se vuoi, condividi l'email con un compagno del corso e confrontatela."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "Thanks for your email",
+   "it": "Grazie per la tua email",
+   "ex": "Thanks for your email, it was a lovely surprise."
+  },
+  {
+   "id": "c2",
+   "en": "I hope you are well",
+   "it": "Spero che tu stia bene",
+   "ex": "Hi Sam, I hope you are well."
+  },
+  {
+   "id": "c3",
+   "en": "by the way",
+   "it": "a proposito",
+   "ex": "By the way, the museum is free on Sundays."
+  },
+  {
+   "id": "c4",
+   "en": "Don't forget to...",
+   "it": "Non dimenticare di...",
+   "ex": "Don't forget to bring your passport."
+  },
+  {
+   "id": "c5",
+   "en": "Why don't you...?",
+   "it": "Perché non...? (consiglio)",
+   "ex": "Why don't you stay for the whole weekend?"
+  },
+  {
+   "id": "c6",
+   "en": "spare room",
+   "it": "camera degli ospiti",
+   "ex": "You can sleep in the spare room."
+  },
+  {
+   "id": "c7",
+   "en": "I can't wait to...",
+   "it": "Non vedo l'ora di...",
+   "ex": "I can't wait to see you!"
+  },
+  {
+   "id": "c8",
+   "en": "Let me know",
+   "it": "Fammi sapere",
+   "ex": "Let me know when your train arrives."
+  },
+  {
+   "id": "c9",
+   "en": "mustn't / don't have to",
+   "it": "vietato / non necessario",
+   "ex": "You mustn't smoke here. You don't have to pay."
+  },
+  {
+   "id": "c10",
+   "en": "I'll... / I'm going to...",
+   "it": "offerta ora / progetto già deciso",
+   "ex": "I'll carry your bag. We're going to see a film."
+  }
+ ]
+}
