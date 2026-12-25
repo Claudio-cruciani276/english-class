@@ -234,6 +234,15 @@
   "exercises": 29
  },
  {
+  "id": "2026-12-26",
+  "title": "Weekly check: future, present perfect and mixed tenses",
+  "title_it": "Verifica della settimana: futuro, present perfect e scelta dei tempi",
+  "goal": "Check the week: choose between will, going to and present continuous, present perfect simple and continuous, past simple and past continuous, plus comparatives, a / an / the, countable nouns, modals and a short reading.",
+  "goal_it": "Verificare la settimana: scelta tra will, going to e present continuous, present perfect simple e continuous, past simple e past continuous, più comparativi, a / an / the, countable e uncountable, modali e una breve lettura.",
+  "minutes": 60,
+  "exercises": 20
+ },
+ {
   "id": "phrasal-2026-11-09",
   "kind": "phrasal",
   "week": "2026-11-09",

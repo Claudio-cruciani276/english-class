@@ -1,0 +1,367 @@
+{
+ "title": "Weekly check: future, present perfect and mixed tenses",
+ "title_it": "Verifica della settimana: futuro, present perfect e scelta dei tempi",
+ "goal": "Check the week: choose between will, going to and present continuous, present perfect simple and continuous, past simple and past continuous, plus comparatives, a / an / the, countable nouns, modals and a short reading.",
+ "goal_it": "Verificare la settimana: scelta tra will, going to e present continuous, present perfect simple e continuous, past simple e past continuous, più comparativi, a / an / the, countable e uncountable, modali e una breve lettura.",
+ "minutes": 60,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Weekly check",
+   "title_it": "Verifica della settimana",
+   "en": [
+    "Well done for working all week! This check has 20 points: 16 grammar questions and 4 reading questions. Take your time, answer on your own and read each explanation afterwards.",
+    "The most important part is the choice of tense: will, going to or present continuous for the future; present perfect simple or continuous; past simple or past continuous. The other questions are on comparatives and superlatives, a / an / the, countable and uncountable nouns, and modal verbs."
+   ],
+   "it": [
+    "Bravi per il lavoro di tutta la settimana! Questa verifica vale 20 punti: 16 domande di grammatica e 4 di comprensione. Prendetevi il vostro tempo, rispondete da soli e leggete ogni spiegazione dopo.",
+    "La parte più importante è la scelta del tempo: will, going to o present continuous per il futuro; present perfect simple o continuous; past simple o past continuous. Le altre domande riguardano comparativi e superlativi, a / an / the, countable e uncountable e verbi modali."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Look at those black clouds! It ___ rain.",
+   "q_it": "Guarda quelle nuvole nere! Sta per piovere.",
+   "options": [
+    "will",
+    "is going to",
+    "rains",
+    "is raining"
+   ],
+   "answer": 1,
+   "why": "We can see evidence now (black clouds), so we use going to for the prediction. Will is possible for an opinion without evidence, and the present simple and continuous do not describe a prediction.",
+   "why_it": "Vediamo una prova adesso (nuvole nere), quindi per la previsione si usa going to. Will va bene per un'opinione senza prove; present simple e continuous non esprimono una previsione."
+  },
+  {
+   "type": "mcq",
+   "q": "'The phone is ringing.' 'I ___ answer it.'",
+   "q_it": "'Il telefono sta squillando.' 'Rispondo io.'",
+   "options": [
+    "am going to",
+    "answer",
+    "'ll",
+    "am answering"
+   ],
+   "answer": 2,
+   "why": "It is a decision made at the moment of speaking, so we use will ('ll). Going to is for plans made before.",
+   "why_it": "È una decisione presa nel momento in cui si parla: will ('ll). Going to è per i piani presi prima."
+  },
+  {
+   "type": "fill",
+   "q": "We ___ (meet) Sara at the station at six tomorrow. We arranged it yesterday.",
+   "q_it": "Domani alle sei incontriamo Sara in stazione. Ci siamo messi d'accordo ieri.",
+   "answers": [
+    "are meeting",
+    "'re meeting"
+   ],
+   "hint": "meet",
+   "why": "It is a fixed arrangement with a time, so we use the present continuous for the future. Will would sound like a decision made now.",
+   "why_it": "È un appuntamento fissato con un orario: present continuous per il futuro. Will suonerebbe come una decisione presa adesso."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ four emails this morning, and now I need a break.",
+   "q_it": "Questa mattina ho scritto quattro email e adesso ho bisogno di una pausa.",
+   "options": [
+    "was writing",
+    "have been writing",
+    "write",
+    "have written"
+   ],
+   "answer": 3,
+   "why": "We count the result (four emails), so we use the present perfect simple. The continuous focuses on the activity and the time, not on how many.",
+   "why_it": "Si conta il risultato (quattro email): present perfect simple. Il continuous mette l'attenzione sull'attività e sulla durata, non sulla quantità."
+  },
+  {
+   "type": "fill",
+   "q": "Maria is tired because she ___ (run) in the park all morning.",
+   "q_it": "Maria è stanca perché ha corso nel parco tutta la mattina.",
+   "answers": [
+    "has been running",
+    "'s been running"
+   ],
+   "hint": "run",
+   "why": "All morning is a period of activity that has just finished and we can see the result now (she is tired): present perfect continuous. The past simple would not connect to the present.",
+   "why_it": "All morning è un periodo di attività appena finita e se ne vede il risultato adesso (è stanca): present perfect continuous. Il past simple non collegherebbe al presente."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ my keys yesterday, but I found them this morning.",
+   "q_it": "Ieri ho perso le chiavi, ma stamattina le ho trovate.",
+   "options": [
+    "lost",
+    "have lost",
+    "was losing",
+    "lose"
+   ],
+   "answer": 0,
+   "why": "Yesterday is a finished time, so we use the past simple. The present perfect cannot be used with yesterday.",
+   "why_it": "Yesterday è un tempo finito: past simple. Il present perfect non si usa con yesterday."
+  },
+  {
+   "type": "mcq",
+   "q": "While I ___ dinner, the lights went out.",
+   "q_it": "Mentre cucinavo la cena, è saltata la luce.",
+   "options": [
+    "cooked",
+    "have cooked",
+    "was cooking",
+    "am cooking"
+   ],
+   "answer": 2,
+   "why": "The cooking was in progress when a short event happened (the lights went out): past continuous for the long action, past simple for the short one.",
+   "why_it": "La cottura era in corso quando è successo un fatto breve (è saltata la luce): past continuous per l'azione lunga, past simple per quella breve."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "I have seen her yesterday.",
+    "I saw her yesterday.",
+    "I have been seeing her yesterday.",
+    "I was seeing her yesterday."
+   ],
+   "answer": 1,
+   "why": "Yesterday is a finished time: past simple. The present perfect (simple or continuous) cannot go with a finished time word, and the past continuous is for an action in progress, not a single meeting.",
+   "why_it": "Yesterday è un tempo finito: past simple. Il present perfect (simple o continuous) non va con un tempo finito e il past continuous è per un'azione in corso, non per un singolo incontro."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order: a plan you decided last week.",
+   "q_it": "Metti le parole in ordine: un piano deciso la settimana scorsa.",
+   "words": [
+    "We",
+    "are",
+    "going",
+    "to",
+    "visit",
+    "my",
+    "aunt",
+    "next",
+    "weekend."
+   ],
+   "answers": [
+    "We are going to visit my aunt next weekend.",
+    "We are going to visit my aunt next weekend"
+   ],
+   "why": "A plan already decided before speaking: be going to + base verb.",
+   "why_it": "Un piano già deciso prima di parlare: be going to + verbo base."
+  },
+  {
+   "type": "mcq",
+   "q": "This sofa is ___ than the old one.",
+   "q_it": "Questo divano è più comodo di quello vecchio.",
+   "options": [
+    "comfortabler",
+    "most comfortable",
+    "as comfortable",
+    "more comfortable"
+   ],
+   "answer": 3,
+   "why": "Comfortable is a long adjective (three syllables), so we use more + adjective + than. Most is for the superlative and as ... as does not use than.",
+   "why_it": "Comfortable è un aggettivo lungo (tre sillabe): more + aggettivo + than. Most serve per il superlativo e as ... as non usa than."
+  },
+  {
+   "type": "fill",
+   "q": "It is the ___ (good) film I have seen this year.",
+   "q_it": "È il miglior film che ho visto quest'anno.",
+   "answers": [
+    "best"
+   ],
+   "hint": "good",
+   "why": "Good has an irregular superlative: good, better, best. We use the + best.",
+   "why_it": "Good ha un superlativo irregolare: good, better, best. Si usa the + best."
+  },
+  {
+   "type": "fill",
+   "q": "My brother is not as tall ___ me.",
+   "q_it": "Mio fratello non è alto come me.",
+   "answers": [
+    "as"
+   ],
+   "hint": "a_",
+   "why": "The structure is as + adjective + as, and the negative is not as ... as.",
+   "why_it": "La struttura è as + aggettivo + as; la negativa è not as ... as."
+  },
+  {
+   "type": "mcq",
+   "q": "I bought a jacket and a scarf. ___ jacket was expensive, but the scarf was cheap.",
+   "q_it": "Ho comprato una giacca e una sciarpa. La giacca era cara, ma la sciarpa era economica.",
+   "options": [
+    "The",
+    "A",
+    "An",
+    "Some"
+   ],
+   "answer": 0,
+   "why": "We mentioned the jacket before, so now it is a known thing: we use the, not a.",
+   "why_it": "La giacca è già stata nominata, quindi ora è una cosa nota: si usa the, non a."
+  },
+  {
+   "type": "mcq",
+   "q": "Can you give me some ___ about the museum?",
+   "q_it": "Puoi darmi qualche informazione sul museo?",
+   "options": [
+    "informations",
+    "an information",
+    "information",
+    "a information"
+   ],
+   "answer": 2,
+   "why": "Information is uncountable: no plural -s and no a / an. We use some + information.",
+   "why_it": "Information è uncountable: niente plurale in -s e niente a / an. Si usa some + information."
+  },
+  {
+   "type": "fill",
+   "q": "You ___ park here. It is a no-parking zone.",
+   "q_it": "Qui non si deve parcheggiare. È una zona di divieto di sosta.",
+   "answers": [
+    "mustn't",
+    "must not",
+    "can't",
+    "cannot"
+   ],
+   "hint": "m _ _ _ _ 't",
+   "why": "Mustn't means it is forbidden. Don't have to would mean it is not necessary, which is a different idea.",
+   "why_it": "Mustn't significa che è vietato. Don't have to significherebbe che non è necessario, un'idea diversa."
+  },
+  {
+   "type": "fill",
+   "q": "It is Sunday, so we ___ get up early.",
+   "q_it": "È domenica, quindi non dobbiamo alzarci presto.",
+   "answers": [
+    "don't have to",
+    "do not have to"
+   ],
+   "hint": "not necessary",
+   "why": "Don't have to means it is not necessary. Mustn't would mean it is forbidden, which makes no sense here.",
+   "why_it": "Don't have to significa che non è necessario. Mustn't significherebbe che è vietato, il che qui non ha senso."
+  },
+  {
+   "type": "explain",
+   "title": "Read this message",
+   "title_it": "Leggi questo messaggio",
+   "en": [
+    "Hannah writes to her friend Leo on Saturday morning.",
+    "'Hi Leo! Thanks for your advice about the trip to York. I have been looking at trains all week, and I have just booked two tickets. The 9.15 train is cheaper than the 10.30 one, but it is slower because it stops at every station. We are going to leave early anyway, so we can see the Minster before lunch. Last year we went in July and it was much more crowded, so December should be quieter. I haven't found a hotel yet. Do you know a good one? And don't worry about luggage: we only need a small bag each. I'll buy the coffee at the station!'"
+   ],
+   "it": [
+    "Hannah scrive al suo amico Leo sabato mattina.",
+    "'Ciao Leo! Grazie per il consiglio sul viaggio a York. Ho guardato i treni tutta la settimana e ho appena prenotato due biglietti. Il treno delle 9.15 costa meno di quello delle 10.30, ma è più lento perché si ferma a ogni stazione. Partiremo presto comunque, così possiamo vedere la cattedrale prima di pranzo. L'anno scorso siamo andati a luglio ed era molto più affollato, quindi dicembre dovrebbe essere più tranquillo. Non ho ancora trovato un albergo. Ne conosci uno buono? E non preoccuparti per i bagagli: ci serve solo una borsa piccola a testa. Offro io il caffè in stazione!'"
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why did Hannah choose the 9.15 train?",
+   "q_it": "Perché Hannah ha scelto il treno delle 9.15?",
+   "options": [
+    "It is faster than the 10.30 train",
+    "It costs less than the other one",
+    "It stops at fewer stations",
+    "It arrives after lunch"
+   ],
+   "answer": 1,
+   "why": "The text says the 9.15 is cheaper but slower, because it stops at every station. So the reason is the price; speed and stops are the opposite.",
+   "why_it": "Il testo dice che il 9.15 costa meno ma è più lento perché si ferma a ogni stazione. Il motivo è il prezzo; velocità e fermate sono l'opposto."
+  },
+  {
+   "type": "mcq",
+   "q": "What has Hannah NOT done yet?",
+   "q_it": "Che cosa Hannah NON ha ancora fatto?",
+   "options": [
+    "Booked the tickets",
+    "Looked at the trains",
+    "Found a hotel",
+    "Chosen a train"
+   ],
+   "answer": 2,
+   "why": "She says 'I haven't found a hotel yet'. She has booked tickets, looked at trains all week and chosen the 9.15.",
+   "why_it": "Dice 'I haven't found a hotel yet'. Ha prenotato i biglietti, guardato i treni e scelto il 9.15."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Hannah think December will be quieter than July?",
+   "q_it": "Perché Hannah pensa che dicembre sarà più tranquillo di luglio?",
+   "options": [
+    "The Minster closes in winter",
+    "Trains are cheaper in winter",
+    "They are leaving early in the morning",
+    "She remembers a crowded visit last July"
+   ],
+   "answer": 3,
+   "why": "She says last year they went in July and it was much more crowded, so she expects December to be quieter. The other reasons are not in the text.",
+   "why_it": "Dice che l'anno scorso sono andati a luglio ed era molto più affollato, quindi si aspetta che dicembre sia più tranquillo. Le altre ragioni non sono nel testo."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Hannah say 'I'll buy the coffee at the station'?",
+   "q_it": "Perché Hannah dice 'I'll buy the coffee at the station'?",
+   "options": [
+    "She is making an offer as she writes",
+    "She has already arranged it with a café",
+    "She is predicting what will happen",
+    "She is describing a habit"
+   ],
+   "answer": 0,
+   "why": "I'll is will: a spontaneous offer made while speaking or writing. There is no earlier arrangement and no evidence for a prediction.",
+   "why_it": "I'll è will: un'offerta spontanea fatta mentre si parla o si scrive. Non c'è un accordo precedente né una prova per una previsione."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "will / going to / present continuous",
+   "it": "will = decisione ora; going to = piano o prova; present continuous = appuntamento",
+   "ex": "I'll answer it. We are meeting Sara at six."
+  },
+  {
+   "id": "c2",
+   "en": "have written / have been writing",
+   "it": "risultato (quanti) / attività e durata",
+   "ex": "I have written four emails. I have been writing all morning."
+  },
+  {
+   "id": "c3",
+   "en": "past simple / past continuous",
+   "it": "azione finita / azione in corso",
+   "ex": "While I was cooking, the lights went out."
+  },
+  {
+   "id": "c4",
+   "en": "more ... than / the most ...",
+   "it": "comparativo / superlativo di aggettivi lunghi",
+   "ex": "This sofa is more comfortable than that one."
+  },
+  {
+   "id": "c5",
+   "en": "good, better, best",
+   "it": "irregolare",
+   "ex": "It is the best film this year."
+  },
+  {
+   "id": "c6",
+   "en": "as ... as",
+   "it": "uguaglianza; not as ... as",
+   "ex": "He is not as tall as me."
+  },
+  {
+   "id": "c7",
+   "en": "a / an / the",
+   "it": "prima menzione / cosa già nota",
+   "ex": "I bought a jacket. The jacket was expensive."
+  },
+  {
+   "id": "c8",
+   "en": "some information / advice",
+   "it": "uncountable: niente a / an, niente -s",
+   "ex": "Can you give me some advice?"
+  },
+  {
+   "id": "c9",
+   "en": "mustn't / don't have to",
+   "it": "vietato / non necessario",
+   "ex": "You mustn't park here. We don't have to get up early."
+  }
+ ]
+}
