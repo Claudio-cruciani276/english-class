@@ -243,6 +243,15 @@
   "exercises": 20
  },
  {
+  "id": "2026-12-27",
+  "title": "Sunday review: future, present perfect and mixed tenses",
+  "title_it": "Ripasso della domenica: futuro, present perfect e scelta dei tempi",
+  "goal": "Review the week: choose between will, going to, present continuous, the present perfect and the past tenses, avoid the common traps, and listen to something light.",
+  "goal_it": "Ripassare la settimana: scegliere tra will, going to, present continuous, present perfect e tempi passati, evitare le trappole più comuni e ascoltare qualcosa di leggero.",
+  "minutes": 60,
+  "exercises": 28
+ },
+ {
   "id": "phrasal-2026-11-09",
   "kind": "phrasal",
   "week": "2026-11-09",

@@ -1,0 +1,598 @@
+{
+ "title": "Sunday review: future, present perfect and mixed tenses",
+ "title_it": "Ripasso della domenica: futuro, present perfect e scelta dei tempi",
+ "goal": "Review the week: choose between will, going to, present continuous, the present perfect and the past tenses, avoid the common traps, and listen to something light.",
+ "goal_it": "Ripassare la settimana: scegliere tra will, going to, present continuous, present perfect e tempi passati, evitare le trappole più comuni e ascoltare qualcosa di leggero.",
+ "minutes": 60,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Sunday review",
+   "title_it": "Ripasso della domenica",
+   "en": [
+    "Welcome to the Sunday review. You have one hour, and you can split it into two parts. This week we studied will and going to, comparatives and superlatives, a / an / the, countable and uncountable nouns, modal verbs and the present perfect simple and continuous.",
+    "We start with the choice of tense, because it is the most important point. If you made a mistake with a tense in yesterday's check, look at the first exercises with extra care. Then we mix everything, listen to something light, and finish with a short reflection in English."
+   ],
+   "it": [
+    "Benvenuti al ripasso della domenica. Avete un'ora e potete dividerla in due parti. Questa settimana abbiamo studiato will e going to, comparativi e superlativi, a / an / the, countable e uncountable, verbi modali e present perfect simple e continuous.",
+    "Partiamo dalla scelta del tempo, perché è il punto più importante. Se ieri nella verifica hai sbagliato un tempo verbale, fai particolare attenzione ai primi esercizi. Poi mescoliamo tutto, ascoltiamo qualcosa di leggero e chiudiamo con una breve riflessione in inglese."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Which tense? Look at the clue",
+   "title_it": "Quale tempo? Guarda l'indizio",
+   "en": [
+    "Before you answer, look for the clue. The clue tells you which tense to choose. For the future, ask yourself: did I decide this just now, is it already a plan, or is it an arrangement with a time and a person?",
+    "For the present perfect, ask: do I think of the activity and how long (continuous), or of the result and how many (simple)?"
+   ],
+   "it": [
+    "Prima di rispondere cerca l'indizio, che ti dice quale tempo scegliere. Per il futuro chiediti: l'ho deciso adesso, è già un piano, oppure è un appuntamento con un'ora e una persona?",
+    "Per il present perfect chiediti: penso all'attività e a quanto dura (continuous) oppure al risultato e a quanti (simple)?"
+   ],
+   "table": {
+    "head": [
+     "Tense",
+     "When we use it",
+     "Clue and example"
+    ],
+    "rows": [
+     [
+      "will",
+      "sudden decision, offer, promise, opinion about the future",
+      "Now I decide: I'll have the soup."
+     ],
+     [
+      "going to",
+      "plan already made; prediction with evidence now",
+      "Dark clouds: it's going to rain."
+     ],
+     [
+      "present continuous",
+      "arrangement with a time or a person",
+      "We're meeting Sara at six."
+     ],
+     [
+      "present perfect simple",
+      "result now, how many, no finished time",
+      "I've written six emails."
+     ],
+     [
+      "present perfect continuous",
+      "activity up to now, how long, for / since",
+      "I've been writing all morning."
+     ],
+     [
+      "past simple / past continuous",
+      "finished time (yesterday, last week) / action in progress (while, at eight)",
+      "I saw Tom yesterday. I was cooking at eight."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "'I'm cold.' 'I'll close the window.'",
+     "it": "'Ho freddo.' 'Chiudo io la finestra.' (decisione al momento: will)"
+    },
+    {
+     "en": "I've bought the tickets. We're going to visit Edinburgh in March.",
+     "it": "Ho comprato i biglietti. Visiteremo Edimburgo a marzo. (piano già deciso: going to)"
+    },
+    {
+     "en": "She has been running for an hour, so she is tired.",
+     "it": "Corre da un'ora, quindi è stanca. (attività e durata: present perfect continuous)"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Five traps to avoid",
+   "title_it": "Cinque trappole da evitare",
+   "en": [
+    "Trap 1: with a finished time (yesterday, last Friday, in 2019) we do NOT use the present perfect. We say I saw Anna last Friday.",
+    "Trap 2: state verbs (know, like, want, have, be) do not go in the continuous form. We say I've known her for years, not I've been knowing her.",
+    "Trap 3: mustn't means it is forbidden; don't have to means it is not necessary. You mustn't park here / You don't have to park here.",
+    "Trap 4: advice, information, news and luggage are uncountable. We say some advice, not an advice or advices, and the news is good.",
+    "Trap 5: comparative and superlative. Short adjectives take -er / -est (taller, the tallest), long ones take more / the most (more comfortable, the most interesting). The superlative needs the."
+   ],
+   "it": [
+    "Trappola 1: con un tempo finito (yesterday, last Friday, in 2019) NON si usa il present perfect. Si dice I saw Anna last Friday.",
+    "Trappola 2: i verbi di stato (know, like, want, have, be) non vanno alla forma continua. Si dice I've known her for years, non I've been knowing her.",
+    "Trappola 3: mustn't significa che è vietato; don't have to significa che non è necessario. You mustn't park here (vietato) / You don't have to park here (non serve).",
+    "Trappola 4: advice, information, news e luggage sono uncountable. Si dice some advice, non an advice né advices, e the news is good.",
+    "Trappola 5: comparativo e superlativo. Gli aggettivi corti prendono -er / -est (taller, the tallest), quelli lunghi more / the most (more comfortable, the most interesting). Il superlativo vuole the."
+   ],
+   "examples": [
+    {
+     "en": "You don't have to wear a tie, but you mustn't wear jeans.",
+     "it": "Non sei obbligato a mettere la cravatta, ma non puoi mettere i jeans."
+    },
+    {
+     "en": "That was the best advice I have ever had.",
+     "it": "È stato il miglior consiglio che io abbia mai ricevuto."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Look at the sky! It ___ soon.",
+   "q_it": "Guarda il cielo! ___ presto.",
+   "options": [
+    "snowed",
+    "has snowed",
+    "is going to snow",
+    "snows"
+   ],
+   "answer": 2,
+   "why": "We can see evidence now (the sky), so we make a prediction with going to. Snowed and has snowed are past, and snows is a habit.",
+   "why_it": "Vediamo un indizio adesso (il cielo), quindi una previsione con going to. Snowed e has snowed sono passati, snows è un'abitudine."
+  },
+  {
+   "type": "fill",
+   "q": "'We've got no milk.' 'OK, I ___ (buy) some on my way home.'",
+   "q_it": "'Non abbiamo latte.' 'Va bene, ne ___ io mentre torno a casa.'",
+   "answers": [
+    "will buy",
+    "'ll buy"
+   ],
+   "hint": "will",
+   "why": "The decision is made at the moment of speaking, so we use will. Going to would mean the plan already existed.",
+   "why_it": "La decisione è presa mentre si parla, quindi will. Going to indicherebbe un piano già esistente."
+  },
+  {
+   "type": "mcq",
+   "q": "Sam ___ in Leeds for five years, and he still lives there.",
+   "q_it": "Sam ___ a Leeds da cinque anni e ci abita ancora.",
+   "options": [
+    "lived",
+    "is living",
+    "was living",
+    "has lived"
+   ],
+   "answer": 3,
+   "why": "For five years up to now, and he still lives there: present perfect (has lived, or has been living). Lived would mean he does not live there now.",
+   "why_it": "For five years fino a ora e ci vive ancora: present perfect (has lived o has been living). Lived indicherebbe che ora non ci vive più."
+  },
+  {
+   "type": "fill",
+   "q": "I'm tired because I ___ (study) all afternoon.",
+   "q_it": "Sono stanco perché ___ tutto il pomeriggio.",
+   "answers": [
+    "have been studying",
+    "'ve been studying"
+   ],
+   "hint": "present perfect continuous",
+   "why": "All afternoon points to the activity and its length, so we use the present perfect continuous.",
+   "why_it": "All afternoon indica l'attività e la sua durata, quindi present perfect continuous."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ (write) six emails since lunch.",
+   "q_it": "___ sei email dopo pranzo.",
+   "answers": [
+    "have written",
+    "'ve written"
+   ],
+   "hint": "present perfect simple",
+   "why": "Six emails is a number, so we think of the result and the quantity: present perfect simple.",
+   "why_it": "Sei email è un numero: pensiamo al risultato e alla quantità, quindi present perfect simple."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ along the river when I saw a fox.",
+   "q_it": "___ lungo il fiume quando ho visto una volpe.",
+   "options": [
+    "walked",
+    "was walking",
+    "have walked",
+    "walk"
+   ],
+   "answer": 1,
+   "why": "The walking was in progress and the fox interrupted it: past continuous for the long action, past simple (saw) for the short one.",
+   "why_it": "Il camminare era in corso e la volpe l'ha interrotto: past continuous per l'azione lunga, past simple (saw) per quella breve."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "I have seen Anna last Friday.",
+    "I was seeing Anna last Friday.",
+    "I saw Anna last Friday.",
+    "I am seeing Anna last Friday."
+   ],
+   "answer": 2,
+   "why": "Last Friday is a finished time, so we use the past simple. The present perfect is not possible with a finished time.",
+   "why_it": "Last Friday è un tempo finito, quindi past simple. Il present perfect non si usa con un tempo finito."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order: an arrangement with your cousins.",
+   "q_it": "Riordina le parole: un appuntamento con i tuoi cugini.",
+   "words": [
+    "We",
+    "are",
+    "meeting",
+    "my",
+    "cousins",
+    "at",
+    "the",
+    "station",
+    "at",
+    "eight."
+   ],
+   "answers": [
+    "We are meeting my cousins at the station at eight.",
+    "We are meeting my cousins at eight at the station."
+   ],
+   "why": "An arrangement with a time and a person: present continuous (are meeting).",
+   "why_it": "Un appuntamento con un'ora e delle persone: present continuous (are meeting)."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence has a mistake?",
+   "q_it": "Quale frase contiene un errore?",
+   "options": [
+    "I'll help you with your bags, don't worry.",
+    "She's been knowing him for years.",
+    "It's the best pizza I have ever eaten.",
+    "You mustn't use your phone here."
+   ],
+   "answer": 1,
+   "why": "Know is a state verb and has no continuous form: She has known him for years.",
+   "why_it": "Know è un verbo di stato e non ha la forma continua: She has known him for years."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ (not / see) Pablo since Monday.",
+   "q_it": "Non ___ Pablo da lunedì.",
+   "answers": [
+    "haven't seen",
+    "have not seen"
+   ],
+   "hint": "present perfect, negative",
+   "why": "Since Monday = from a point in the past until now. In the negative we prefer the present perfect simple.",
+   "why_it": "Since Monday = da un momento passato fino a ora. Nella negativa si preferisce il present perfect simple."
+  },
+  {
+   "type": "fill",
+   "q": "At nine o'clock last night I ___ (watch) a film.",
+   "q_it": "Alle nove di ieri sera ___ un film.",
+   "answers": [
+    "was watching"
+   ],
+   "hint": "past continuous",
+   "why": "At nine o'clock last night is a precise moment in the past and the film was in progress: past continuous.",
+   "why_it": "At nine o'clock last night è un momento preciso nel passato e il film era in corso: past continuous."
+  },
+  {
+   "type": "mcq",
+   "q": "This phone is ___ than my old one.",
+   "q_it": "Questo telefono è ___ del mio vecchio.",
+   "options": [
+    "expensiver",
+    "most expensive",
+    "more expensive",
+    "more expensiver"
+   ],
+   "answer": 2,
+   "why": "Expensive is a long adjective: more + adjective + than. We never use -er and more together.",
+   "why_it": "Expensive è un aggettivo lungo: more + aggettivo + than. Non si usano mai -er e more insieme."
+  },
+  {
+   "type": "fill",
+   "q": "Everest is the ___ (high) mountain in the world.",
+   "q_it": "L'Everest è la montagna ___ del mondo.",
+   "answers": [
+    "highest"
+   ],
+   "hint": "superlative",
+   "why": "High is short: the + adjective + -est.",
+   "why_it": "High è corto: the + aggettivo + -est."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order: a superlative.",
+   "q_it": "Riordina le parole: un superlativo.",
+   "words": [
+    "This",
+    "is",
+    "the",
+    "most",
+    "interesting",
+    "book",
+    "I",
+    "have",
+    "ever",
+    "read."
+   ],
+   "answers": [
+    "This is the most interesting book I have ever read."
+   ],
+   "why": "The superlative of a long adjective is the most + adjective. Then we use the present perfect with ever.",
+   "why_it": "Il superlativo di un aggettivo lungo è the most + aggettivo. Poi si usa il present perfect con ever."
+  },
+  {
+   "type": "mcq",
+   "q": "I had ___ egg and ___ orange for breakfast.",
+   "q_it": "A colazione ho mangiato ___ uovo e ___ arancia.",
+   "options": [
+    "an / an",
+    "a / an",
+    "an / a",
+    "a / a"
+   ],
+   "answer": 0,
+   "why": "Egg and orange both begin with a vowel sound, so we use an before each one.",
+   "why_it": "Egg e orange iniziano con un suono vocalico, quindi si usa an davanti a entrambi."
+  },
+  {
+   "type": "fill",
+   "q": "I saw a dog and a cat in the garden. ___ dog was barking.",
+   "q_it": "Ho visto un cane e un gatto in giardino. ___ cane abbaiava.",
+   "answers": [
+    "The",
+    "the"
+   ],
+   "hint": "article",
+   "why": "The dog was mentioned before, so now it is clear which dog: the.",
+   "why_it": "Il cane è già stato nominato, quindi ora è chiaro di quale parliamo: the."
+  },
+  {
+   "type": "mcq",
+   "q": "The news about the exam ___ very good.",
+   "q_it": "Le notizie sull'esame ___ molto buone.",
+   "options": [
+    "are",
+    "were",
+    "be",
+    "is"
+   ],
+   "answer": 3,
+   "why": "News is uncountable and takes a singular verb: the news is good.",
+   "why_it": "News è uncountable e vuole il verbo al singolare: the news is good."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "She gave me a good advice.",
+    "She gave me some good advice.",
+    "She gave me good advices.",
+    "She gave me many advice."
+   ],
+   "answer": 1,
+   "why": "Advice is uncountable: no a / an, no plural, and we use some.",
+   "why_it": "Advice è uncountable: niente a / an, niente plurale, e si usa some."
+  },
+  {
+   "type": "fill",
+   "q": "You ___ to wear a uniform on Sunday. The school is closed.",
+   "q_it": "Domenica non ___ mettere la divisa. La scuola è chiusa.",
+   "answers": [
+    "don't have",
+    "do not have"
+   ],
+   "hint": "don't have to",
+   "why": "It is not necessary: don't have to. Mustn't would mean it is forbidden.",
+   "why_it": "Non è necessario: don't have to. Mustn't indicherebbe un divieto."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ drive through a red light. It is against the law.",
+   "q_it": "Non ___ passare con il rosso. È contro la legge.",
+   "options": [
+    "don't have to",
+    "should",
+    "can",
+    "mustn't"
+   ],
+   "answer": 3,
+   "why": "It is forbidden, so mustn't. Don't have to would mean it is not necessary.",
+   "why_it": "È vietato, quindi mustn't. Don't have to significherebbe non necessario."
+  },
+  {
+   "type": "mcq",
+   "q": "Mia usually ___ coffee, but today she ___ tea.",
+   "q_it": "Mia di solito ___ caffè, ma oggi ___ tè.",
+   "options": [
+    "drinks / is drinking",
+    "drank / drinks",
+    "is drinking / has drunk",
+    "drink / is drinking"
+   ],
+   "answer": 0,
+   "why": "Usually shows a habit (present simple) and today shows what is happening now (present continuous). Remember the -s with she.",
+   "why_it": "Usually indica un'abitudine (present simple) e today ciò che succede ora (present continuous). Ricorda la -s con she."
+  },
+  {
+   "type": "fill",
+   "q": "How long have you ___ (live) here?",
+   "q_it": "Da quanto tempo ___ qui?",
+   "answers": [
+    "lived",
+    "been living"
+   ],
+   "hint": "past participle",
+   "why": "How long asks for a duration up to now: present perfect. Live accepts both forms.",
+   "why_it": "How long chiede una durata fino a ora: present perfect. Live accetta entrambe le forme."
+  },
+  {
+   "type": "mcq",
+   "q": "I haven't seen my grandparents ___ Christmas.",
+   "q_it": "Non vedo i miei nonni ___ Natale.",
+   "options": [
+    "for",
+    "since",
+    "from",
+    "during"
+   ],
+   "answer": 1,
+   "why": "Christmas is a point in time, so since. For is used with a length of time (for two weeks).",
+   "why_it": "Christmas è un momento, quindi since. For si usa con una durata (for two weeks)."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order: a question.",
+   "q_it": "Riordina le parole: una domanda.",
+   "words": [
+    "Where",
+    "did",
+    "you",
+    "go",
+    "on",
+    "holiday",
+    "last",
+    "year?"
+   ],
+   "answers": [
+    "Where did you go on holiday last year?"
+   ],
+   "why": "Question word + did + subject + base verb. Last year is finished, so past simple.",
+   "why_it": "Parola interrogativa + did + soggetto + verbo base. Last year è finito, quindi past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "Which question is correct?",
+   "q_it": "Quale domanda è corretta?",
+   "options": [
+    "To who are you talking?",
+    "Who you are talking to?",
+    "Who are you talking to?",
+    "Who do you talking to?"
+   ],
+   "answer": 2,
+   "why": "The preposition goes at the end and we do not put anything before the question word.",
+   "why_it": "La preposizione va in fondo e davanti alla parola interrogativa non si mette nulla."
+  },
+  {
+   "type": "fill",
+   "q": "There isn't ___ sugar in the cupboard.",
+   "q_it": "Non c'è ___ zucchero nella credenza.",
+   "answers": [
+    "any"
+   ],
+   "hint": "some / any / no",
+   "why": "Negative sentence: any. Some is for positive sentences.",
+   "why_it": "Frase negativa: any. Some si usa nelle frasi positive."
+  },
+  {
+   "type": "mcq",
+   "q": "The cat is sleeping ___ the sofa and the wall.",
+   "q_it": "Il gatto dorme ___ il divano e il muro.",
+   "options": [
+    "onto",
+    "opposite",
+    "above",
+    "between"
+   ],
+   "answer": 3,
+   "why": "Between means in the middle of two things.",
+   "why_it": "Between significa in mezzo a due cose."
+  },
+  {
+   "type": "fill",
+   "q": "It is the first time she ___ (fly) in a plane.",
+   "q_it": "È la prima volta che lei ___ in aereo.",
+   "answers": [
+    "has flown",
+    "'s flown"
+   ],
+   "hint": "present perfect",
+   "why": "It is the first time + present perfect.",
+   "why_it": "It is the first time + present perfect."
+  },
+  {
+   "type": "explain",
+   "title": "Light listening for this Sunday",
+   "title_it": "Ascolto leggero della domenica",
+   "en": [
+    "Choose one or two of these, only if you feel like it. Do not worry about understanding every word: listen for the future and for the verbs of the present perfect.",
+    "Podcast: 6 Minute English by BBC Learning English. Short episodes about everyday topics, with a clear presenter and a short quiz. Notice how people talk about plans and about what they have done.",
+    "Audio series: Big City Small World by the British Council (link below). Short episodes about people living in a city, perfect for the B1 level.",
+    "Film: Paddington 2 (2017), in English with English subtitles if you can. Watch 15 minutes and note two plans or promises and one thing someone has done recently.",
+    "Song, guided listening only: Here Comes the Sun by The Beatles. Listen once and decide what mood it has and what kind of day it describes. Do not look for the words on the internet; just listen and enjoy."
+   ],
+   "it": [
+    "Scegliete una o due di queste proposte, solo se ne avete voglia. Non preoccupatevi di capire ogni parola: ascoltate il futuro e i verbi del present perfect.",
+    "Podcast: 6 Minute English di BBC Learning English. Episodi brevi su temi quotidiani, con un conduttore chiaro e un piccolo quiz. Notate come le persone parlano di progetti e di cose fatte.",
+    "Serie audio: Big City Small World del British Council (link sotto). Episodi brevi su persone che vivono in una città, perfetti per il livello B1.",
+    "Film: Paddington 2 (2017), in inglese con sottotitoli in inglese se possibile. Guardate 15 minuti e annotate due progetti o promesse e una cosa che qualcuno ha fatto di recente.",
+    "Canzone, solo ascolto guidato: Here Comes the Sun dei Beatles. Ascoltatela una volta e decidete che atmosfera ha e che tipo di giornata descrive. Non cercate le parole su internet: ascoltate e godetevela."
+   ],
+   "links": [
+    {
+     "label": "British Council LearnEnglish: Big City Small World",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-series/bcsw",
+     "note": "Short audio episodes, B1 level."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Your reflection (write in English)",
+   "title_it": "La tua riflessione (scrivi in inglese)",
+   "en": [
+    "Take five minutes and write four or five sentences in your notes. This is not corrected by the app; read it aloud once to practise.",
+    "1. What was the easiest thing this week? 2. What is still difficult: will or going to, the present perfect continuous, or mustn't and don't have to? 3. Write two sentences about your plans for the new year and one about something you have done this week.",
+    "Example: This week I learned that I must not use the present perfect with last Friday. This year I'm going to read more books, and I will start tomorrow. I have been studying English for an hour today."
+   ],
+   "it": [
+    "Prendetevi cinque minuti e scrivete quattro o cinque frasi nelle note. L'app non le corregge: leggetele ad alta voce una volta per esercitarvi.",
+    "1. Qual è stata la cosa più facile questa settimana? 2. Che cosa è ancora difficile: will o going to, il present perfect continuous, oppure mustn't e don't have to? 3. Scrivete due frasi sui vostri progetti per l'anno nuovo e una su qualcosa che avete fatto questa settimana.",
+    "Esempio: This week I learned that I must not use the present perfect with last Friday. This year I'm going to read more books, and I will start tomorrow. I have been studying English for an hour today."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "will",
+   "it": "decisione, offerta o promessa al momento",
+   "ex": "'I'm cold.' 'I'll close the window.'"
+  },
+  {
+   "id": "c2",
+   "en": "going to",
+   "it": "piano già deciso o previsione con indizio",
+   "ex": "Look at those clouds: it's going to rain."
+  },
+  {
+   "id": "c3",
+   "en": "present continuous (future)",
+   "it": "appuntamento con ora o persona",
+   "ex": "We're meeting Sara at six."
+  },
+  {
+   "id": "c4",
+   "en": "present perfect simple",
+   "it": "risultato e quanti",
+   "ex": "I've written six emails."
+  },
+  {
+   "id": "c5",
+   "en": "present perfect continuous",
+   "it": "attività e quanto tempo",
+   "ex": "I've been writing all morning."
+  },
+  {
+   "id": "c6",
+   "en": "mustn't / don't have to",
+   "it": "vietato / non necessario",
+   "ex": "You mustn't park here. You don't have to pay."
+  },
+  {
+   "id": "c7",
+   "en": "more ... than / the most ...",
+   "it": "aggettivi lunghi: comparativo e superlativo",
+   "ex": "This is the most interesting book I've read."
+  },
+  {
+   "id": "c8",
+   "en": "advice / news",
+   "it": "uncountable: niente a, niente plurale",
+   "ex": "Some advice; the news is good."
+  }
+ ]
+}
