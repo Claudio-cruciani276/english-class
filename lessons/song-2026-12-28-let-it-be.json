@@ -1,0 +1,426 @@
+{
+ "kind": "song",
+ "week": "2026-12-28",
+ "order": 2,
+ "artist": "The Beatles",
+ "title": "Let It Be",
+ "title_it": "Let It Be",
+ "goal": "Learn the words first, notice when + present simple, will and let + object, and think about what advice the song gives for hard times.",
+ "goal_it": "Impara prima le parole, nota when + present simple, will e let + complemento, e pensa a quale consiglio dà la canzone per i momenti difficili.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "About the song",
+   "title_it": "Sulla canzone",
+   "en": [
+    "Title: Let It Be. Artist: The Beatles, the famous British band from Liverpool. The song came out in 1970. It is a calm, slow song about difficult times and hope.",
+    "Search for the title and the artist in your own music app. Listen three times this week, each time with a different job:",
+    "Listening 1: catch the words from the next screen. Listening 2: notice the grammar points. Listening 3: think about what the advice in the song really means: giving up, or something else?"
+   ],
+   "it": [
+    "Titolo: Let It Be. Artista: The Beatles, la famosa band britannica di Liverpool. La canzone è uscita nel 1970. È un brano calmo e lento sui momenti difficili e sulla speranza.",
+    "Cerca titolo e artista nella tua app di musica. Ascoltala tre volte questa settimana, ogni volta con un compito diverso:",
+    "Ascolto 1: individua le parole della prossima schermata. Ascolto 2: nota i punti di grammatica. Ascolto 3: pensa a che cosa significhi davvero il consiglio della canzone: arrendersi o qualcos'altro?"
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words you will hear",
+   "title_it": "Parole che sentirai",
+   "en": [
+    "These words are in the song or very close to its world. Learn them first, then try to catch them while you listen."
+   ],
+   "it": [
+    "Queste parole sono nella canzone o molto vicine al suo mondo. Imparale prima, poi prova a riconoscerle mentre ascolti."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano",
+     "Example"
+    ],
+    "rows": [
+     [
+      "trouble",
+      "guai, difficoltà",
+      "He is in trouble with his boss."
+     ],
+     [
+      "wisdom",
+      "saggezza",
+      "My grandfather is full of wisdom."
+     ],
+     [
+      "to whisper",
+      "sussurrare",
+      "The children whispered in the library."
+     ],
+     [
+      "darkness",
+      "oscurità, buio",
+      "The room was in complete darkness."
+     ],
+     [
+      "hour",
+      "ora; momento",
+      "It was our darkest hour as a team."
+     ],
+     [
+      "broken-hearted",
+      "con il cuore spezzato",
+      "She was broken-hearted when he left."
+     ],
+     [
+      "to shine",
+      "splendere, brillare",
+      "The sun was shining all afternoon."
+     ],
+     [
+      "answer",
+      "risposta; soluzione",
+      "There must be an answer to this problem."
+     ],
+     [
+      "cloudy",
+      "nuvoloso",
+      "It's cloudy today, so take an umbrella."
+     ],
+     [
+      "to wake up",
+      "svegliarsi",
+      "I wake up at seven every day."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mcq",
+   "q": "When everything goes wrong in a person's life, we can say he or she is in ___.",
+   "q_it": "Quando tutto va storto nella vita di una persona, si dice che è nei ___.",
+   "options": [
+    "wisdom",
+    "trouble",
+    "answer",
+    "hour"
+   ],
+   "answer": 1,
+   "why": "To be in trouble = to have problems or difficulties.",
+   "why_it": "To be in trouble = avere problemi o difficoltà."
+  },
+  {
+   "type": "fill",
+   "q": "Please ___ in the library: people are studying.",
+   "q_it": "Per favore parla sottovoce in biblioteca: ci sono persone che studiano.",
+   "answers": [
+    "whisper"
+   ],
+   "hint": "speak very quietly",
+   "why": "To whisper = to speak very quietly.",
+   "why_it": "To whisper = parlare molto piano."
+  },
+  {
+   "type": "mcq",
+   "q": "It's a ___ day, with no sun at all.",
+   "q_it": "È una giornata ___, senza sole.",
+   "options": [
+    "broken-hearted",
+    "cloudy",
+    "shining",
+    "wise"
+   ],
+   "answer": 1,
+   "why": "Cloudy = full of clouds. Shining is the opposite idea.",
+   "why_it": "Cloudy = pieno di nuvole. Shining è l'idea opposta."
+  },
+  {
+   "type": "explain",
+   "title": "Three grammar points to watch for",
+   "title_it": "Tre punti di grammatica da notare",
+   "en": [
+    "1. When + present simple: to talk about situations that happen again and again, or that will happen (When I'm tired, I go to bed early). We do not use will after when.",
+    "2. Will: a prediction or a hope about the future, also with there (There will be better days).",
+    "3. Let + person + base verb: to allow someone to do something, or to leave something alone (Let him sleep. Let them decide).",
+    "Listening 2: notice these three points."
+   ],
+   "it": [
+    "1. When + present simple: per parlare di situazioni che si ripetono, o che accadranno (When I'm tired, I go to bed early). Dopo when non si usa will.",
+    "2. Will: una previsione o una speranza sul futuro, anche con there (There will be better days).",
+    "3. Let + persona + verbo base: per permettere a qualcuno di fare qualcosa, o per lasciar stare qualcosa (Let him sleep. Let them decide).",
+    "Ascolto 2: nota questi tre punti."
+   ],
+   "examples": [
+    {
+     "en": "When I feel nervous, I take a long walk.",
+     "it": "Quando mi sento nervoso, faccio una lunga camminata."
+    },
+    {
+     "en": "There will be a solution, I'm sure.",
+     "it": "Ci sarà una soluzione, ne sono sicuro."
+    },
+    {
+     "en": "Let the baby sleep a little longer.",
+     "it": "Lascia dormire il bambino ancora un po'."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "When I ___ stressed, I go for a long walk.",
+   "q_it": "Quando mi sento stressato, vado a fare una lunga camminata.",
+   "options": [
+    "will feel",
+    "felt",
+    "feel",
+    "am feeling"
+   ],
+   "answer": 2,
+   "why": "After when we use the present simple for a habit, even if it is about the future.",
+   "why_it": "Dopo when si usa il present simple per un'abitudine, anche se riguarda il futuro."
+  },
+  {
+   "type": "fill",
+   "q": "Don't worry: there ___ (be) good news soon.",
+   "q_it": "Non preoccuparti: presto ci saranno buone notizie.",
+   "answers": [
+    "will be",
+    "'ll be"
+   ],
+   "hint": "prediction: will",
+   "why": "A prediction or a hope about the future takes will.",
+   "why_it": "Una previsione o una speranza sul futuro vuole will."
+  },
+  {
+   "type": "fill",
+   "q": "Let her ___ (decide) for herself.",
+   "q_it": "Lascia che decida da sola.",
+   "answers": [
+    "decide"
+   ],
+   "hint": "let + object + base verb",
+   "why": "After let + object we use the base verb, without to.",
+   "why_it": "Dopo let + complemento si usa il verbo base, senza to."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "Let",
+    "him",
+    "sleep",
+    "until",
+    "ten"
+   ],
+   "answers": [
+    "Let him sleep until ten"
+   ],
+   "why": "Let + object + base verb: let him sleep.",
+   "why_it": "Let + complemento + verbo base: let him sleep."
+  },
+  {
+   "type": "explain",
+   "title": "Now listen",
+   "title_it": "Ora ascolta",
+   "en": [
+    "Now listen to the song two times. First, catch the words from the table. Second, notice the three grammar points.",
+    "Then answer the questions about the meaning. Think about the whole song, not about single words."
+   ],
+   "it": [
+    "Ora ascolta la canzone due volte. Prima individua le parole della tabella. Poi nota i tre punti di grammatica.",
+    "Poi rispondi alle domande sul significato. Pensa a tutta la canzone, non alle singole parole."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "What situation is the narrator in at the start of the song?",
+   "q_it": "In quale situazione si trova il narratore all'inizio della canzone?",
+   "options": [
+    "He feels sure of himself and is giving advice",
+    "He is going through a hard time and receives comfort",
+    "He is celebrating a success with friends",
+    "He is deciding to leave his home"
+   ],
+   "answer": 1,
+   "why": "The song begins with a person in trouble who finds calm through a comforting voice. He is not the one giving advice yet.",
+   "why_it": "La canzone comincia con una persona in difficoltà che trova calma grazie a una voce rassicurante. Non è lui a dare consigli."
+  },
+  {
+   "type": "mcq",
+   "q": "What does the advice in the song really suggest?",
+   "q_it": "Che cosa suggerisce davvero il consiglio della canzone?",
+   "options": [
+    "Fight harder until the problem is solved",
+    "Ask other people to solve it",
+    "Accept what you cannot change and stop forcing things",
+    "Forget the problem and think about something else"
+   ],
+   "answer": 2,
+   "why": "The advice is about acceptance and calm, not about giving up or running away. Fighting harder is the opposite of the message.",
+   "why_it": "Il consiglio parla di accettazione e calma, non di arrendersi o scappare. Lottare di più è l'opposto del messaggio."
+  },
+  {
+   "type": "mcq",
+   "q": "What do darkness and light stand for in the song?",
+   "q_it": "Che cosa rappresentano buio e luce nella canzone?",
+   "options": [
+    "Night and day in a real city",
+    "Good people and bad people",
+    "Sadness that never ends",
+    "Difficult times and the hope that they will improve"
+   ],
+   "answer": 3,
+   "why": "They are pictures of a hard time and of hope after it. A literal night and a fight between good and evil are not the point.",
+   "why_it": "Sono immagini di un momento difficile e della speranza che viene dopo. Una notte vera o una lotta tra bene e male non sono il tema."
+  },
+  {
+   "type": "mcq",
+   "q": "What does the song suggest about other people who are hurt?",
+   "q_it": "Che cosa suggerisce la canzone sulle altre persone che soffrono?",
+   "options": [
+    "That the narrator's pain is shared by others and also has hope",
+    "That only young people suffer in this way",
+    "That the narrator is the only one who suffers",
+    "That broken-hearted people should stay away from others"
+   ],
+   "answer": 0,
+   "why": "The song widens from the narrator to other hurt people and gives them the same hope. His pain is not presented as unique.",
+   "why_it": "La canzone passa dal narratore ad altre persone ferite e dà loro la stessa speranza. Il suo dolore non è presentato come unico."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about the song is NOT true?",
+   "q_it": "Quale affermazione sulla canzone NON è vera?",
+   "options": [
+    "The mood is calm rather than angry",
+    "It offers hope for difficult times",
+    "It promises that every problem will disappear overnight",
+    "It repeats a simple message like a gentle reminder"
+   ],
+   "answer": 2,
+   "why": "The song speaks of hope and of an answer, but it never says that problems will vanish at once. The other statements are true.",
+   "why_it": "La canzone parla di speranza e di una risposta, ma non dice mai che i problemi spariranno subito. Le altre affermazioni sono vere."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the song repeat its central message many times?",
+   "q_it": "Perché la canzone ripete molte volte il suo messaggio centrale?",
+   "options": [
+    "Because the writers had few ideas",
+    "Because a calm message works like something you tell yourself again and again",
+    "Because the narrator is angry and shouting",
+    "Because the message is difficult to understand"
+   ],
+   "answer": 1,
+   "why": "Repetition makes the advice feel like a soothing habit. Lack of ideas or anger do not fit the calm tone.",
+   "why_it": "La ripetizione fa sembrare il consiglio un'abitudine rassicurante. Mancanza di idee o rabbia non si adattano al tono calmo."
+  },
+  {
+   "type": "fill",
+   "q": "When I ___ (wake up) early, I always make a cup of tea.",
+   "q_it": "Quando mi sveglio presto, mi preparo sempre una tazza di tè.",
+   "answers": [
+    "wake up",
+    "wake"
+   ],
+   "hint": "present simple after when",
+   "why": "After when we use the present simple, not will.",
+   "why_it": "Dopo when si usa il present simple, non will."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "There",
+    "will",
+    "be",
+    "an",
+    "answer",
+    "soon"
+   ],
+   "answers": [
+    "There will be an answer soon"
+   ],
+   "why": "There will be + noun: a prediction.",
+   "why_it": "There will be + nome: una previsione."
+  },
+  {
+   "type": "explain",
+   "title": "Your task this week",
+   "title_it": "Il tuo compito della settimana",
+   "en": [
+    "Listen a third time. Do not focus on single words: ask yourself whether the advice is about giving up or about finding calm.",
+    "Then write four sentences in your notes, in your own words: (1) your opinion: is it wise to accept things we cannot change? (2) a sentence with when + present simple about what you do in a hard moment; (3) a sentence with there will be; (4) a sentence with let + person + base verb.",
+    "This task is not corrected by the app."
+   ],
+   "it": [
+    "Ascolta una terza volta. Non concentrarti sulle singole parole: chiediti se il consiglio parli di arrendersi o di trovare calma.",
+    "Poi scrivi quattro frasi nelle note, con parole tue: (1) la tua opinione: è saggio accettare le cose che non possiamo cambiare? (2) una frase con when + present simple su che cosa fai in un momento difficile; (3) una frase con there will be; (4) una frase con let + persona + verbo base.",
+    "Questo compito non viene corretto dall'app."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "trouble",
+   "it": "guai, difficoltà",
+   "ex": "He is in trouble with his boss."
+  },
+  {
+   "id": "c2",
+   "en": "wisdom",
+   "it": "saggezza",
+   "ex": "My grandfather is full of wisdom."
+  },
+  {
+   "id": "c3",
+   "en": "to whisper",
+   "it": "sussurrare",
+   "ex": "Whisper, the baby is asleep."
+  },
+  {
+   "id": "c4",
+   "en": "darkness",
+   "it": "oscurità",
+   "ex": "The room was in darkness."
+  },
+  {
+   "id": "c5",
+   "en": "broken-hearted",
+   "it": "con il cuore spezzato",
+   "ex": "She was broken-hearted."
+  },
+  {
+   "id": "c6",
+   "en": "to shine",
+   "it": "brillare",
+   "ex": "The sun was shining."
+  },
+  {
+   "id": "c7",
+   "en": "cloudy",
+   "it": "nuvoloso",
+   "ex": "It's cloudy today."
+  },
+  {
+   "id": "c8",
+   "en": "when + present simple",
+   "it": "when + present simple",
+   "ex": "When I'm tired, I sleep."
+  },
+  {
+   "id": "c9",
+   "en": "there will be",
+   "it": "ci sarà / ci saranno",
+   "ex": "There will be an answer."
+  },
+  {
+   "id": "c10",
+   "en": "let + person + base verb",
+   "it": "let + persona + verbo base",
+   "ex": "Let him sleep."
+  }
+ ]
+}

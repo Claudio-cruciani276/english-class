@@ -1,0 +1,435 @@
+{
+ "kind": "reading",
+ "week": "2026-12-28",
+ "order": 2,
+ "situation": "Returning a faulty product",
+ "situation_it": "Reclamare un prodotto in negozio",
+ "title": "Reading: Returning a faulty product",
+ "title_it": "Lettura: Restituire un prodotto difettoso",
+ "goal": "Understand an email about your rights when something you buy is faulty and ask for a refund or a replacement at the shop.",
+ "goal_it": "Capire un'email sui tuoi diritti quando un prodotto è difettoso e chiedere un rimborso o una sostituzione in negozio.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Key phrases",
+   "title_it": "Frasi chiave",
+   "en": [
+    "Learn these words and phrases first. Some are a little more difficult (B2)."
+   ],
+   "it": [
+    "Impara prima queste parole e frasi. Alcune sono un po' più difficili (B2)."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "faulty",
+      "difettoso"
+     ],
+     [
+      "refund",
+      "rimborso"
+     ],
+     [
+      "replacement",
+      "sostituzione, articolo sostitutivo"
+     ],
+     [
+      "receipt",
+      "scontrino"
+     ],
+     [
+      "proof of purchase (B2)",
+      "prova d'acquisto"
+     ],
+     [
+      "satisfactory quality (B2)",
+      "qualità soddisfacente"
+     ],
+     [
+      "manufacturer (B2)",
+      "produttore"
+     ],
+     [
+      "to change your mind",
+      "cambiare idea"
+     ],
+     [
+      "to make a complaint",
+      "fare un reclamo"
+     ],
+     [
+      "to look into something (B2)",
+      "indagare, occuparsi di una cosa"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "An email from Hannah",
+   "title_it": "Un'email di Hannah",
+   "en": [
+    "Hannah lives in Leeds. Her Italian friend Giulia is studying there, and her new headphones have stopped working. Read Hannah's email.",
+    "Hi Giulia, I'm sorry to hear about your headphones. Please don't throw them away, and don't panic! In Britain you have more rights than most people realise, so here is how I would deal with it.",
+    "First, the law. At the time of writing, the Consumer Rights Act says that goods must be of satisfactory quality, fit for their purpose and as described. If your headphones break after only two weeks, the shop has sold you something faulty, and that is the shop's problem, not yours. The seller is responsible, not the manufacturer, so you don't need to write to the company that made them.",
+    "Second, speed matters. In the first month you can usually reject a faulty item and ask for your money back. After that, the shop normally has one chance to repair or replace it before you can ask for a refund. If you wait for six months, it may be harder to prove that the fault was already there, so don't leave it too long.",
+    "Third, a small surprise. If you simply change your mind, a shop on the high street doesn't have to take the item back. Many do, because it keeps customers happy, but that is their own policy and not the law. Check the receipt or the shop's website to see what they say. Online shopping is different: you normally have a short period to cancel, usually about two weeks.",
+    "Before you go, take your receipt or a bank statement as proof of purchase, and the box if you still have it. Be polite but clear. Say what is wrong, and say what you would like: a refund, a replacement or a repair. If the assistant says no, ask to speak to the manager. If that doesn't work, you can make a formal complaint, and an organisation such as Citizens Advice will help you with the next step. Staying calm will get you much further than shouting.",
+    "I'm going to be in town on Saturday, so if you want, I'll come with you. Just let me know. Hannah"
+   ],
+   "it": [
+    "Hannah vive a Leeds. La sua amica italiana Giulia studia lì e le sue cuffie nuove hanno smesso di funzionare. Leggi l'email di Hannah.",
+    "Ciao Giulia, mi dispiace per le tue cuffie. Per favore non buttarle e niente panico! In Gran Bretagna hai più diritti di quanto pensi la maggior parte della gente, quindi ecco come me la caverei.",
+    "Primo, la legge. Al momento in cui scrivo, il Consumer Rights Act dice che i beni devono essere di qualità soddisfacente, adatti allo scopo e come descritti. Se le cuffie si rompono dopo solo due settimane, il negozio ti ha venduto qualcosa di difettoso, e quello è un problema del negozio, non tuo. Il responsabile è il venditore, non il produttore, quindi non devi scrivere all'azienda che le ha fatte.",
+    "Secondo, la rapidità conta. Nel primo mese di solito puoi rifiutare un articolo difettoso e chiedere indietro i soldi. Dopo, il negozio di norma ha una possibilità di ripararlo o sostituirlo prima che tu possa chiedere il rimborso. Se aspetti sei mesi, può essere più difficile dimostrare che il difetto c'era già, quindi non aspettare troppo.",
+    "Terzo, una piccola sorpresa. Se semplicemente cambi idea, un negozio in strada non è obbligato a riprendersi l'articolo. Molti lo fanno, perché i clienti sono contenti, ma è una loro politica e non la legge. Controlla lo scontrino o il sito del negozio per vedere cosa dicono. Gli acquisti online sono diversi: di solito hai un breve periodo per annullare, di solito circa due settimane.",
+    "Prima di andare, porta lo scontrino o un estratto conto come prova d'acquisto, e la scatola se ce l'hai ancora. Sii educata ma chiara. Di' che cosa non va e di' che cosa vorresti: un rimborso, una sostituzione o una riparazione. Se l'addetto dice di no, chiedi di parlare con il responsabile. Se non funziona, puoi fare un reclamo formale, e un'organizzazione come Citizens Advice ti aiuterà con il passo successivo. Restare calma ti porterà molto più lontano che urlare.",
+    "Sabato sarò in centro, quindi se vuoi vengo con te. Fammi sapere. Hannah"
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "At the customer service desk",
+   "title_it": "Al banco assistenza clienti",
+   "en": [
+    "Read the conversation between Giulia and the shop assistant.",
+    "Giulia is at the customer service desk of an electronics shop in Leeds.",
+    "Assistant: Hello, how can I help?",
+    "Giulia: Hello. I bought these headphones two weeks ago, and now the left side doesn't work.",
+    "Assistant: I'm sorry to hear that. Have you got your receipt?",
+    "Giulia: Yes, here it is. I paid by card, and I've still got the box.",
+    "Assistant: Thank you. Let me have a look. Did you drop them or get them wet?",
+    "Giulia: No, never. They stopped working while I was listening to a podcast on the bus.",
+    "Assistant: I see. They are clearly faulty. Would you like a replacement or a refund?",
+    "Giulia: I'd like a refund, please. I'm going to buy a different brand.",
+    "Assistant: That's no problem. If you want a refund, I'll send it back to the card you used.",
+    "Giulia: How long will it take?",
+    "Assistant: A few working days, but it depends on your bank.",
+    "Giulia: And if it hasn't arrived by next week, who should I contact?",
+    "Assistant: Ring this number and I'll look into it myself. I'll write it on the receipt.",
+    "Giulia: Thank you very much. You've been really helpful.",
+    "Assistant: Not at all. Sorry again for the trouble. Have a nice day."
+   ],
+   "it": [
+    "Leggi la conversazione tra Giulia e l'addetto del negozio.",
+    "Giulia è al banco assistenza clienti di un negozio di elettronica a Leeds.",
+    "Assistant: Buongiorno, come posso aiutarla?",
+    "Giulia: Buongiorno. Ho comprato queste cuffie due settimane fa e ora la parte sinistra non funziona.",
+    "Assistant: Mi dispiace. Ha lo scontrino?",
+    "Giulia: Sì, eccolo. Ho pagato con la carta e ho ancora la scatola.",
+    "Assistant: Grazie. Vediamo. Le sono cadute o si sono bagnate?",
+    "Giulia: No, mai. Hanno smesso di funzionare mentre ascoltavo un podcast sull'autobus.",
+    "Assistant: Capisco. Sono chiaramente difettose. Vuole una sostituzione o un rimborso?",
+    "Giulia: Vorrei un rimborso, per favore. Comprerò un'altra marca.",
+    "Assistant: Nessun problema. Se vuole un rimborso, lo rimanderò sulla carta che ha usato.",
+    "Giulia: Quanto tempo ci vorrà?",
+    "Assistant: Qualche giorno lavorativo, ma dipende dalla sua banca.",
+    "Giulia: E se non è arrivato entro la prossima settimana, chi devo contattare?",
+    "Assistant: Chiami questo numero e me ne occuperò io. Lo scrivo sullo scontrino.",
+    "Giulia: Grazie mille. È stata davvero gentile.",
+    "Assistant: Si figuri. Mi scusi ancora per il disagio. Buona giornata."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Hannah say Giulia doesn't need to write to the company that made the headphones?",
+   "q_it": "Perché Hannah dice che Giulia non deve scrivere all'azienda che ha fatto le cuffie?",
+   "options": [
+    "The company only deals with customers who have a receipt",
+    "Faulty goods are always repaired by the factory",
+    "The seller is the one responsible under the law",
+    "The company has already been told by the shop"
+   ],
+   "answer": 2,
+   "why": "'The seller is responsible, not the manufacturer.' The receipt and the factory are not mentioned as the reason.",
+   "why_it": "'The seller is responsible, not the manufacturer.' Scontrino e fabbrica non sono la ragione."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Hannah say Giulia should not wait six months?",
+   "q_it": "Perché Hannah dice che Giulia non dovrebbe aspettare sei mesi?",
+   "options": [
+    "It may be harder to show that the fault was already there",
+    "The shop will refuse to repair anything after the first month",
+    "The receipt will no longer be valid",
+    "The headphones will become more expensive"
+   ],
+   "answer": 0,
+   "why": "She says it 'may be harder to prove that the fault was already there'. After a month the shop usually has one chance to repair or replace, but it does not refuse everything.",
+   "why_it": "Dice che 'may be harder to prove that the fault was already there'. Dopo un mese il negozio ha di norma una possibilità di riparare o sostituire, ma non rifiuta tutto."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true according to the email?",
+   "q_it": "Quale affermazione NON è vera secondo l'email?",
+   "options": [
+    "A faulty item is the seller's responsibility",
+    "A high street shop must always take an item back if you change your mind",
+    "In the first month you can usually reject a faulty item",
+    "Online purchases normally give you a short time to cancel"
+   ],
+   "answer": 1,
+   "why": "Hannah says shops don't have to take items back if you change your mind. Many do, but it is their own policy.",
+   "why_it": "Hannah dice che i negozi non sono obbligati a riprendere l'articolo se cambi idea. Molti lo fanno, ma è una loro politica."
+  },
+  {
+   "type": "mcq",
+   "q": "'Many do, because it keeps customers happy.' What does 'do' refer to?",
+   "q_it": "'Many do, because it keeps customers happy.' A che cosa si riferisce 'do'?",
+   "options": [
+    "Many customers change their mind",
+    "Many shops sell faulty goods",
+    "Many people check the website",
+    "Many shops take the item back"
+   ],
+   "answer": 3,
+   "why": "'Do' replaces 'take the item back'. The sentence before says shops don't have to, and many do it anyway.",
+   "why_it": "'Do' sostituisce 'take the item back'. La frase prima dice che non sono obbligati, ma molti lo fanno."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the assistant ask, 'Did you drop them or get them wet?'",
+   "q_it": "Perché l'addetto chiede 'Did you drop them or get them wet?'",
+   "options": [
+    "He wants to know if she has a receipt",
+    "He is going to give her a free replacement",
+    "He wants to check that the damage was not her own fault",
+    "He is trying to sell her a new pair"
+   ],
+   "answer": 2,
+   "why": "He checks that the problem is a real fault and not damage caused by the customer. Only after that does he say they are clearly faulty.",
+   "why_it": "Controlla che sia un vero difetto e non un danno causato dalla cliente. Solo dopo dice che sono chiaramente difettose."
+  },
+  {
+   "type": "mcq",
+   "q": "True, False or Not stated? Giulia has already tried to contact the manufacturer.",
+   "q_it": "Vero, Falso o Non detto? Giulia ha già provato a contattare il produttore.",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 2,
+   "why": "Hannah tells her she doesn't need to write to the manufacturer, but nobody says Giulia has already done it.",
+   "why_it": "Hannah dice che non serve scrivere al produttore, ma nessuno dice che Giulia l'abbia già fatto."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Giulia choose a refund and not a replacement?",
+   "q_it": "Perché Giulia sceglie il rimborso e non la sostituzione?",
+   "options": [
+    "The shop has no more headphones of that kind",
+    "She does not want the same brand again",
+    "A refund is faster than a replacement",
+    "She has lost the box"
+   ],
+   "answer": 1,
+   "why": "She says 'I'm going to buy a different brand', so she does not want another pair of the same make. Speed and stock are not mentioned, and she still has the box.",
+   "why_it": "Dice 'I'm going to buy a different brand', quindi non vuole un altro paio della stessa marca. Velocità e disponibilità non sono citate e la scatola ce l'ha ancora."
+  },
+  {
+   "type": "mcq",
+   "q": "'Faulty' means...",
+   "q_it": "'Faulty' significa...",
+   "options": [
+    "too expensive",
+    "not working as it should",
+    "very old",
+    "bought online"
+   ],
+   "answer": 1,
+   "why": "A faulty item has a problem and doesn't work properly.",
+   "why_it": "Un articolo faulty ha un problema e non funziona bene."
+  },
+  {
+   "type": "mcq",
+   "q": "'I'll look into it myself.' The assistant is going to...",
+   "q_it": "'I'll look into it myself.' L'addetto...",
+   "options": [
+    "look at the receipt again",
+    "wait for the manager",
+    "ask the bank to hurry",
+    "check what has happened and deal with it"
+   ],
+   "answer": 3,
+   "why": "'Look into something' = investigate and deal with it. Here the assistant promises to take care of the problem.",
+   "why_it": "'Look into something' = indagare e occuparsene. Qui l'addetto promette di occuparsi del problema."
+  },
+  {
+   "type": "mcq",
+   "q": "In the email, 'satisfactory quality' means that goods...",
+   "q_it": "Nell'email, 'satisfactory quality' significa che i beni...",
+   "options": [
+    "are cheap but acceptable",
+    "are made in Britain",
+    "are good enough for what a normal buyer expects",
+    "are sold with a free repair"
+   ],
+   "answer": 2,
+   "why": "Goods of satisfactory quality are as good as a normal buyer would expect.",
+   "why_it": "I beni di qualità soddisfacente sono buoni come un acquirente normale si aspetta."
+  },
+  {
+   "type": "fill",
+   "q": "I bought these headphones two weeks ago and the left side ___ work.",
+   "q_it": "Ho comprato queste cuffie due settimane fa e la parte sinistra non funziona.",
+   "answers": [
+    "doesn't",
+    "does not"
+   ],
+   "hint": "negativa, present simple",
+   "why": "Present simple negative: the problem exists now, so does not / doesn't + base verb.",
+   "why_it": "Present simple negativo: il problema c'è adesso, quindi does not / doesn't + verbo base."
+  },
+  {
+   "type": "fill",
+   "q": "If you want a refund, I ___ it back to the card you used.",
+   "q_it": "Se vuole un rimborso, lo rimanderò sulla carta che ha usato.",
+   "answers": [
+    "will send",
+    "'ll send",
+    "will put",
+    "'ll put",
+    "will pay",
+    "'ll pay"
+   ],
+   "hint": "first conditional",
+   "why": "First conditional: if + present simple (want), will + base verb for a promise.",
+   "why_it": "First conditional: if + present simple (want), will + verbo base per una promessa."
+  },
+  {
+   "type": "fill",
+   "q": "I would like a refund. I'm ___ to buy a different brand.",
+   "q_it": "Vorrei un rimborso. Comprerò un'altra marca.",
+   "answers": [
+    "going"
+   ],
+   "hint": "piano già deciso",
+   "why": "Be going to expresses a plan already decided.",
+   "why_it": "Be going to esprime un piano già deciso."
+  },
+  {
+   "type": "order",
+   "q": "Make a polite request.",
+   "q_it": "Forma una richiesta gentile.",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "a",
+    "refund",
+    "or",
+    "a",
+    "replacement"
+   ],
+   "answers": [
+    "Would you like a refund or a replacement"
+   ],
+   "why": "Would you like...? is a polite offer or question.",
+   "why_it": "Would you like...? è un'offerta o domanda gentile."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "I",
+    "would",
+    "like",
+    "to",
+    "make",
+    "a",
+    "complaint"
+   ],
+   "answers": [
+    "I would like to make a complaint"
+   ],
+   "why": "I would like to + base verb is a polite way to say what you want.",
+   "why_it": "I would like to + verbo base è un modo gentile per dire che cosa vuoi."
+  },
+  {
+   "type": "explain",
+   "title": "Where this comes from",
+   "title_it": "Da dove viene questo testo",
+   "en": [
+    "The email is based on the general rules of the Consumer Rights Act 2015 as I know them, which apply to goods bought in Great Britain: satisfactory quality, fit for purpose, as described, and a short time to reject faulty goods. Rules and time limits can change and depend on what you bought and where, so check an official source such as GOV.UK or Citizens Advice before you act. Hannah, Giulia and the shop are invented."
+   ],
+   "it": [
+    "L'email si basa sulle regole generali del Consumer Rights Act 2015 come le conosco, che valgono per i beni acquistati in Gran Bretagna: qualità soddisfacente, adatti allo scopo, come descritti e un breve periodo per rifiutare i beni difettosi. Regole e tempi possono cambiare e dipendono da che cosa hai comprato e dove, quindi controlla una fonte ufficiale come GOV.UK o Citizens Advice prima di agire. Hannah, Giulia e il negozio sono inventati."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "faulty",
+   "it": "difettoso",
+   "ex": "The headphones are faulty."
+  },
+  {
+   "id": "c2",
+   "en": "refund",
+   "it": "rimborso",
+   "ex": "I'd like a refund, please."
+  },
+  {
+   "id": "c3",
+   "en": "replacement",
+   "it": "sostituzione",
+   "ex": "Would you like a replacement?"
+  },
+  {
+   "id": "c4",
+   "en": "receipt",
+   "it": "scontrino",
+   "ex": "Have you got your receipt?"
+  },
+  {
+   "id": "c5",
+   "en": "proof of purchase",
+   "it": "prova d'acquisto",
+   "ex": "A bank statement is proof of purchase."
+  },
+  {
+   "id": "c6",
+   "en": "satisfactory quality",
+   "it": "qualità soddisfacente",
+   "ex": "Goods must be of satisfactory quality."
+  },
+  {
+   "id": "c7",
+   "en": "manufacturer",
+   "it": "produttore",
+   "ex": "The seller is responsible, not the manufacturer."
+  },
+  {
+   "id": "c8",
+   "en": "to change your mind",
+   "it": "cambiare idea",
+   "ex": "If you change your mind, ask about the shop's policy."
+  },
+  {
+   "id": "c9",
+   "en": "to make a complaint",
+   "it": "fare un reclamo",
+   "ex": "I would like to make a complaint."
+  },
+  {
+   "id": "c10",
+   "en": "to look into something",
+   "it": "occuparsi di una cosa",
+   "ex": "I'll look into it myself."
+  },
+  {
+   "id": "c11",
+   "en": "It doesn't work.",
+   "it": "Non funziona.",
+   "ex": "The left side doesn't work."
+  }
+ ]
+}

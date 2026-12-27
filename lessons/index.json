@@ -252,6 +252,15 @@
   "exercises": 28
  },
  {
+  "id": "2026-12-28",
+  "title": "First conditional + time words for the future",
+  "title_it": "First conditional + parole di tempo per il futuro",
+  "goal": "Talk about real possibilities with if + present, will, use when / as soon as / before / after with the present simple, and refresh all the tenses.",
+  "goal_it": "Parlare di possibilità reali con if + present, will, usare when / as soon as / before / after con il present simple e rinfrescare tutti i tempi.",
+  "minutes": 30,
+  "exercises": 24
+ },
+ {
   "id": "phrasal-2026-11-09",
   "kind": "phrasal",
   "week": "2026-11-09",
@@ -284,6 +293,18 @@
   "title_it": "Phrasal verbs della settimana",
   "goal": "Learn ten new phrasal verbs for shopping, travel and phone calls.",
   "goal_it": "Imparare dieci nuovi phrasal verbs per spesa, viaggi e telefonate.",
+  "minutes": 20,
+  "exercises": 20
+ },
+ {
+  "id": "phrasal-2026-12-28",
+  "kind": "phrasal",
+  "week": "2026-12-28",
+  "order": 1,
+  "title": "Phrasal verbs of the week",
+  "title_it": "Phrasal verbs della settimana",
+  "goal": "Learn ten new phrasal verbs for family, friends and everyday life.",
+  "goal_it": "Imparare dieci nuovi phrasal verbs per famiglia, amici e vita di ogni giorno.",
   "minutes": 20,
   "exercises": 20
  },
@@ -432,6 +453,42 @@
   "exercises": 15
  },
  {
+  "id": "reading-2026-12-28-booking",
+  "kind": "reading",
+  "week": "2026-12-28",
+  "order": 3,
+  "title": "Reading: Booking a table by phone",
+  "title_it": "Lettura: Prenotare un tavolo al telefono",
+  "goal": "Understand a blog post about a first phone booking and book a table politely, using would like to, going to and the first conditional.",
+  "goal_it": "Capire un post su una prima prenotazione telefonica e prenotare un tavolo in modo cortese, con would like to, going to e il primo periodo ipotetico.",
+  "minutes": 25,
+  "exercises": 15
+ },
+ {
+  "id": "reading-2026-12-28-complaint",
+  "kind": "reading",
+  "week": "2026-12-28",
+  "order": 2,
+  "title": "Reading: Returning a faulty product",
+  "title_it": "Lettura: Restituire un prodotto difettoso",
+  "goal": "Understand an email about your rights when something you buy is faulty and ask for a refund or a replacement at the shop.",
+  "goal_it": "Capire un'email sui tuoi diritti quando un prodotto è difettoso e chiedere un rimborso o una sostituzione in negozio.",
+  "minutes": 25,
+  "exercises": 15
+ },
+ {
+  "id": "reading-2026-12-28-reception",
+  "kind": "reading",
+  "week": "2026-12-28",
+  "order": 1,
+  "title": "Reading: At an office reception",
+  "title_it": "Lettura: Alla reception di un ufficio",
+  "goal": "Understand a guide to visiting a British office and sign in politely for a meeting.",
+  "goal_it": "Capire una guida alle visite negli uffici britannici e registrarsi con gentilezza per una riunione.",
+  "minutes": 25,
+  "exercises": 15
+ },
+ {
   "id": "song-2026-11-02-yellow",
   "kind": "song",
   "week": "2026-11-02",
@@ -532,6 +589,32 @@
   "title_it": "What a Wonderful World",
   "goal": "Learn the words first, notice What a ..., see + verb and will, and think about why small, ordinary things can matter so much.",
   "goal_it": "Impara prima le parole, nota What a ..., see + verbo e will, e pensa a perché le piccole cose quotidiane possano contare così tanto.",
+  "minutes": 25,
+  "exercises": 15
+ },
+ {
+  "id": "song-2026-12-28-let-it-be",
+  "kind": "song",
+  "week": "2026-12-28",
+  "order": 2,
+  "artist": "The Beatles",
+  "title": "Let It Be",
+  "title_it": "Let It Be",
+  "goal": "Learn the words first, notice when + present simple, will and let + object, and think about what advice the song gives for hard times.",
+  "goal_it": "Impara prima le parole, nota when + present simple, will e let + complemento, e pensa a quale consiglio dà la canzone per i momenti difficili.",
+  "minutes": 25,
+  "exercises": 15
+ },
+ {
+  "id": "song-2026-12-28-perfect",
+  "kind": "song",
+  "week": "2026-12-28",
+  "order": 1,
+  "artist": "Ed Sheeran",
+  "title": "Perfect",
+  "title_it": "Perfect",
+  "goal": "Learn the words first, notice the past simple, will and the -ing form, and think about what kind of love the song describes.",
+  "goal_it": "Impara prima le parole, nota past simple, will e la forma in -ing, e pensa a che tipo di amore descrive la canzone.",
   "minutes": 25,
   "exercises": 15
  }

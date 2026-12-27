@@ -1,0 +1,429 @@
+{
+ "kind": "reading",
+ "week": "2026-12-28",
+ "order": 1,
+ "situation": "At an office reception",
+ "situation_it": "Alla reception di un ufficio",
+ "title": "Reading: At an office reception",
+ "title_it": "Lettura: Alla reception di un ufficio",
+ "goal": "Understand a guide to visiting a British office and sign in politely for a meeting.",
+ "goal_it": "Capire una guida alle visite negli uffici britannici e registrarsi con gentilezza per una riunione.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Key phrases",
+   "title_it": "Frasi chiave",
+   "en": [
+    "Learn these words and phrases first. Some are a little more difficult (B2)."
+   ],
+   "it": [
+    "Impara prima queste parole e frasi. Alcune sono un po' più difficili (B2)."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "reception",
+      "reception, ingresso con la segretaria"
+     ],
+     [
+      "to sign in",
+      "registrarsi all'arrivo"
+     ],
+     [
+      "visitor badge",
+      "pass visitatore"
+     ],
+     [
+      "host",
+      "la persona che ti invita e ti riceve"
+     ],
+     [
+      "to collect someone",
+      "venire a prendere qualcuno"
+     ],
+     [
+      "I have a meeting with ...",
+      "Ho un appuntamento con ..."
+     ],
+     [
+      "You're on the list.",
+      "È nell'elenco."
+     ],
+     [
+      "in advance (B2)",
+      "in anticipo, prima"
+     ],
+     [
+      "to keep something handy (B2)",
+      "tenere qualcosa a portata di mano"
+     ],
+     [
+      "I'm afraid she's still busy.",
+      "Purtroppo è ancora occupata."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Visiting an office in Britain: a short guide",
+   "title_it": "Visitare un ufficio in Gran Bretagna: una breve guida",
+   "en": [
+    "Read the guide once for the general idea, then again for the details.",
+    "Walking into an office for a meeting can feel more formal than walking into a shop. You are in somebody else's building, and there is usually a desk with a person behind it. This guide explains what normally happens in Britain, so that nothing surprises you.",
+    "Before you arrive, check the invitation. Many companies now register visitors in advance, so you may receive an email with your host's name, the address and sometimes a code to show at the desk. If you cannot find the building, phone the number in the email rather than wandering around. It is sensible to arrive a few minutes early, but not too early. An hour before the meeting is awkward, because your host will probably still be busy.",
+    "At reception, say who you are, which company you come from and who you are meeting. The receptionist will ask you to sign in, either on a screen or in a paper book. This is not just politeness. If there is a fire alarm, the building must know exactly who is inside, and the list of visitors is part of that. For the same reason, you will often be given a visitor badge. Wear it where people can see it, and give it back when you leave. Some offices also ask to see photo identification, so keep a passport or driving licence handy, although many do not.",
+    "Next, you wait. The receptionist will tell your host that you have arrived, and the host will either come down to collect you or send you directions. Visitors are normally not allowed to walk around alone, so don't go upstairs on your own, even if you think you know the way. While you wait, you may be offered tea, coffee or water. It is perfectly polite to accept, or to say, 'No, thank you, I'm fine.' You may also be given the Wi-Fi details for guests, which are usually different from the staff network.",
+    "Finally, think about what happens if something goes wrong. If your host is late, the receptionist will usually try to phone them. And if you are going to be late yourself, a short phone call is much better than silence. If you let the office know in good time, they will almost always be understanding."
+   ],
+   "it": [
+    "Leggi la guida una volta per l'idea generale, poi di nuovo per i dettagli.",
+    "Entrare in un ufficio per una riunione può sembrare più formale che entrare in un negozio. Sei nell'edificio di qualcun altro e di solito c'è una scrivania con una persona dietro. Questa guida spiega che cosa succede normalmente in Gran Bretagna, così niente ti sorprende.",
+    "Prima di arrivare, controlla l'invito. Molte aziende ora registrano i visitatori in anticipo, quindi puoi ricevere una email con il nome di chi ti ospita, l'indirizzo e a volte un codice da mostrare alla reception. Se non trovi l'edificio, telefona al numero nella email invece di girare a caso. È sensato arrivare qualche minuto prima, ma non troppo presto. Un'ora prima della riunione è imbarazzante, perché chi ti ospita sarà probabilmente ancora occupato.",
+    "Alla reception, di' chi sei, da quale azienda vieni e chi devi incontrare. L'addetto ti chiederà di registrarti, su uno schermo o su un registro di carta. Non è solo cortesia. Se suona l'allarme antincendio, l'edificio deve sapere esattamente chi c'è dentro, e l'elenco dei visitatori ne fa parte. Per lo stesso motivo spesso ti danno un pass visitatore. Portalo dove la gente lo vede e restituiscilo quando esci. Alcuni uffici chiedono anche un documento con foto, quindi tieni a portata di mano passaporto o patente, anche se molti non lo chiedono.",
+    "Poi aspetti. L'addetto avvisa chi ti ospita che sei arrivato, e questa persona o scende a prenderti o ti manda le indicazioni. Di solito i visitatori non possono girare da soli, quindi non salire al piano di sopra da solo, anche se pensi di conoscere la strada. Mentre aspetti, ti possono offrire tè, caffè o acqua. È del tutto educato accettare, oppure dire: 'No, grazie, sto bene così.' Ti possono anche dare i dati del Wi-Fi per gli ospiti, di solito diversi da quelli della rete del personale.",
+    "Infine, pensa a cosa succede se qualcosa va storto. Se chi ti ospita è in ritardo, l'addetto di solito prova a telefonargli. E se sei tu ad arrivare in ritardo, una breve telefonata è molto meglio del silenzio. Se avvisi l'ufficio in tempo, quasi sempre capiranno."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "At reception",
+   "title_it": "Alla reception",
+   "en": [
+    "Read the conversation between Marco and the receptionist.",
+    "Marco is visiting a design company for a meeting. He goes to the reception desk.",
+    "Receptionist: Good morning. How can I help you?",
+    "Marco: Good morning. I'm Marco Rossi. I have a meeting with Priya Shah at ten o'clock.",
+    "Receptionist: Let me check. Yes, you're on the list. Would you like to sign in on the screen?",
+    "Marco: Of course. Do I need to put in a car registration?",
+    "Receptionist: Only if you've parked in our car park.",
+    "Marco: No, I came by train.",
+    "Receptionist: Lovely. Here's your visitor badge. Please wear it while you're in the building.",
+    "Marco: Thank you. I'm going to give it back when I leave, aren't I?",
+    "Receptionist: That's right. I'll let Priya know you're here. I'm afraid she's still in another meeting, so it may be a few minutes.",
+    "Marco: That's fine. I'm a bit early. Would it be all right to charge my phone while I wait?",
+    "Receptionist: Of course. There's a socket next to the sofa. Would you like a tea or a coffee?",
+    "Marco: A coffee would be lovely, thank you. White, no sugar.",
+    "Receptionist: Coming up. If Priya finishes early, she'll come down and collect you.",
+    "Marco: Great. And where can I find the toilets, if I need them?",
+    "Receptionist: Just past the lifts, on the left. Oh, here she is now.",
+    "Marco: Perfect. Thank you for your help."
+   ],
+   "it": [
+    "Leggi la conversazione tra Marco e l'addetta alla reception.",
+    "Marco va in un'azienda di design per una riunione. Va alla reception.",
+    "Addetta: Buongiorno. Come posso aiutarla?",
+    "Marco: Buongiorno. Sono Marco Rossi. Ho un appuntamento con Priya Shah alle dieci.",
+    "Addetta: Controllo. Sì, è nell'elenco. Vuole registrarsi sullo schermo?",
+    "Marco: Certo. Devo inserire una targa?",
+    "Addetta: Solo se ha parcheggiato nel nostro parcheggio.",
+    "Marco: No, sono venuto in treno.",
+    "Addetta: Perfetto. Ecco il suo pass. Lo porti finché è nell'edificio.",
+    "Marco: Grazie. Lo restituirò quando esco, vero?",
+    "Addetta: Esatto. Avviso Priya che è arrivato. Purtroppo è ancora in un'altra riunione, quindi potrebbe volerci qualche minuto.",
+    "Marco: Va bene. Sono un po' in anticipo. Posso mettere in carica il telefono mentre aspetto?",
+    "Addetta: Certo. C'è una presa accanto al divano. Gradisce un tè o un caffè?",
+    "Marco: Un caffè sarebbe ottimo, grazie. Con latte, senza zucchero.",
+    "Addetta: Arriva subito. Se Priya finisce presto, scenderà a prenderla.",
+    "Marco: Ottimo. E dove sono i bagni, se mi servono?",
+    "Addetta: Subito dopo gli ascensori, a sinistra. Oh, ecco che arriva.",
+    "Marco: Perfetto. Grazie dell'aiuto."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "According to the guide, why do offices ask visitors to sign in?",
+   "q_it": "Secondo la guida, perché gli uffici chiedono ai visitatori di registrarsi?",
+   "options": [
+    "To check that the visitor has been invited by email",
+    "To keep a record of how long meetings last",
+    "To know exactly who is in the building in an emergency",
+    "To decide who is allowed to use the guest Wi-Fi"
+   ],
+   "answer": 2,
+   "why": "Paragraph 3: 'If there is a fire alarm, the building must know exactly who is inside.' The other options sound reasonable but are not mentioned.",
+   "why_it": "Terzo paragrafo: in caso di allarme l'edificio deve sapere chi c'è dentro. Le altre opzioni sono plausibili ma non sono nel testo."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the writer say that arriving an hour early is 'awkward'?",
+   "q_it": "Perché l'autore dice che arrivare un'ora prima è 'awkward'?",
+   "options": [
+    "The host will probably not be free yet",
+    "The receptionist cannot give out badges so early",
+    "Visitors are not allowed in before the meeting time",
+    "The company will think you are not serious"
+   ],
+   "answer": 0,
+   "why": "'Your host will probably still be busy.' The text says nothing about rules or badges (trap).",
+   "why_it": "'Your host will probably still be busy.' Il testo non parla di regole o pass (trappola)."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the guide say you should not go upstairs on your own?",
+   "q_it": "Perché la guida dice di non salire da soli ai piani superiori?",
+   "options": [
+    "The lifts are usually reserved for staff",
+    "Visitors are normally expected to be with a member of staff",
+    "The meeting room is often on the ground floor",
+    "Your host may be worried if you do not wait"
+   ],
+   "answer": 1,
+   "why": "'Visitors are normally not allowed to walk around alone.' That is a rule, not a matter of worry or lifts.",
+   "why_it": "'Visitors are normally not allowed to walk around alone.' È una regola, non una questione di preoccupazione o ascensori."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true according to the guide?",
+   "q_it": "Quale affermazione NON è vera secondo la guida?",
+   "options": [
+    "Some offices ask to see photo identification",
+    "Visitors may be sent an email code before they arrive",
+    "A host can come down to meet the visitor",
+    "Guest Wi-Fi is usually the same as the staff network"
+   ],
+   "answer": 3,
+   "why": "The guide says the guest details are 'usually different from the staff network'. The other three are stated.",
+   "why_it": "La guida dice che i dati per gli ospiti sono 'usually different from the staff network'. Le altre tre ci sono."
+  },
+  {
+   "type": "mcq",
+   "q": "In the dialogue, what can we infer from the car registration question?",
+   "q_it": "Nel dialogo, che cosa possiamo dedurre dalla domanda sulla targa?",
+   "options": [
+    "Marco parked in the street",
+    "Marco will leave by taxi",
+    "Marco did not travel by car",
+    "Marco forgot his registration number"
+   ],
+   "answer": 2,
+   "why": "The receptionist asks only if he has parked in the car park, and Marco answers that he came by train.",
+   "why_it": "L'addetta chiede solo se ha parcheggiato nel loro parcheggio e Marco risponde che è venuto in treno."
+  },
+  {
+   "type": "mcq",
+   "q": "Why will Marco have to wait?",
+   "q_it": "Perché Marco dovrà aspettare?",
+   "options": [
+    "He arrived at the wrong entrance",
+    "Priya is still busy in another meeting",
+    "The sign-in screen is not working",
+    "His name is missing from the list"
+   ],
+   "answer": 1,
+   "why": "The receptionist says 'I'm afraid she's still in another meeting.' His name is on the list (trap).",
+   "why_it": "L'addetta dice che Priya è ancora in un'altra riunione. Il suo nome è nell'elenco (trappola)."
+  },
+  {
+   "type": "mcq",
+   "q": "Marco has met Priya Shah before. (True, False or Not stated?)",
+   "q_it": "Marco ha già incontrato Priya Shah. (True, False o Not stated?)",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 2,
+   "why": "We know they have a meeting at ten, but nothing says whether they have met before.",
+   "why_it": "Sappiamo che hanno un appuntamento alle dieci, ma non si dice se si siano già incontrati."
+  },
+  {
+   "type": "mcq",
+   "q": "In the guide, the 'host' is...",
+   "q_it": "Nella guida, l'host è...",
+   "options": [
+    "the person at the reception desk",
+    "the person you are going to meet",
+    "the owner of the building",
+    "a guest from another company"
+   ],
+   "answer": 1,
+   "why": "The host is the person who invites you and comes to collect you, not the receptionist.",
+   "why_it": "L'host è la persona che ti invita e viene a prenderti, non l'addetta alla reception."
+  },
+  {
+   "type": "mcq",
+   "q": "'Keep a passport handy' means keep it...",
+   "q_it": "'Keep a passport handy' significa tenerlo...",
+   "options": [
+    "in a safe place at home",
+    "with a copy next to it",
+    "valid for a long time",
+    "where you can reach it easily"
+   ],
+   "answer": 3,
+   "why": "Handy here means easy to reach quickly, so you can show it at the desk.",
+   "why_it": "Handy qui significa facile da raggiungere in fretta, per mostrarlo alla reception."
+  },
+  {
+   "type": "mcq",
+   "q": "'Wandering around' means...",
+   "q_it": "'Wandering around' significa...",
+   "options": [
+    "walking without knowing where to go",
+    "waiting outside the building",
+    "asking people for help",
+    "running to be on time"
+   ],
+   "answer": 0,
+   "why": "The guide says to phone instead of wandering around: walking with no clear direction.",
+   "why_it": "La guida dice di telefonare invece di wandering around: camminare senza una direzione chiara."
+  },
+  {
+   "type": "fill",
+   "q": "I have a meeting ___ Priya Shah at ten o'clock.",
+   "q_it": "Ho un appuntamento con Priya Shah alle dieci.",
+   "answers": [
+    "with"
+   ],
+   "hint": "preposizione",
+   "why": "have a meeting with + person.",
+   "why_it": "have a meeting with + persona."
+  },
+  {
+   "type": "fill",
+   "q": "If Priya ___ early, she will come down and collect you.",
+   "q_it": "Se Priya finisce presto, scenderà a prenderla.",
+   "answers": [
+    "finishes"
+   ],
+   "hint": "verbo finish, present simple",
+   "why": "First conditional: if + present simple, will + base verb. No will after if.",
+   "why_it": "First conditional: if + present simple, will + verbo base. Niente will dopo if."
+  },
+  {
+   "type": "fill",
+   "q": "I'll ___ Priya know that you are here.",
+   "q_it": "Avviso Priya che è arrivato.",
+   "answers": [
+    "let"
+   ],
+   "hint": "let someone know",
+   "why": "let someone know = tell someone, give information.",
+   "why_it": "let someone know = informare qualcuno."
+  },
+  {
+   "type": "order",
+   "q": "Make a polite request.",
+   "q_it": "Forma una richiesta gentile.",
+   "words": [
+    "Would",
+    "it",
+    "be",
+    "all",
+    "right",
+    "to",
+    "charge",
+    "my",
+    "phone"
+   ],
+   "answers": [
+    "Would it be all right to charge my phone"
+   ],
+   "why": "Would it be all right to + base verb is a polite way to ask permission.",
+   "why_it": "Would it be all right to + verbo base è un modo gentile di chiedere il permesso."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "I'm",
+    "here",
+    "to",
+    "see",
+    "Priya",
+    "Shah"
+   ],
+   "answers": [
+    "I'm here to see Priya Shah"
+   ],
+   "why": "I'm here to + base verb says why you have come.",
+   "why_it": "I'm here to + verbo base dice perché sei venuto."
+  },
+  {
+   "type": "explain",
+   "title": "Where this comes from",
+   "title_it": "Da dove viene questo testo",
+   "en": [
+    "This guide is written in my own words from general knowledge of how British offices usually welcome visitors. I did not use web pages for exact figures or rules. Every company is different, so always follow your invitation and the instructions at the desk. No links are given because I have not checked any page for this reading."
+   ],
+   "it": [
+    "Questa guida è scritta con parole mie, in base a ciò che di solito succede quando gli uffici britannici accolgono i visitatori. Non ho usato pagine web per cifre o regole precise. Ogni azienda è diversa, quindi segui sempre l'invito e le istruzioni alla reception. Non ci sono link perché non ho verificato nessuna pagina per questa lettura."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "reception",
+   "it": "reception",
+   "ex": "I'm waiting at reception."
+  },
+  {
+   "id": "c2",
+   "en": "to sign in",
+   "it": "registrarsi all'arrivo",
+   "ex": "Please sign in on the screen."
+  },
+  {
+   "id": "c3",
+   "en": "visitor badge",
+   "it": "pass visitatore",
+   "ex": "Wear your visitor badge."
+  },
+  {
+   "id": "c4",
+   "en": "host",
+   "it": "chi ti ospita",
+   "ex": "My host is on the third floor."
+  },
+  {
+   "id": "c5",
+   "en": "to collect someone",
+   "it": "venire a prendere qualcuno",
+   "ex": "She'll come down and collect you."
+  },
+  {
+   "id": "c6",
+   "en": "I have a meeting with ...",
+   "it": "Ho un appuntamento con ...",
+   "ex": "I have a meeting with Mr Brown."
+  },
+  {
+   "id": "c7",
+   "en": "You're on the list.",
+   "it": "È nell'elenco.",
+   "ex": "Yes, you're on the list."
+  },
+  {
+   "id": "c8",
+   "en": "in advance",
+   "it": "in anticipo",
+   "ex": "They registered me in advance."
+  },
+  {
+   "id": "c9",
+   "en": "to keep something handy",
+   "it": "tenere a portata di mano",
+   "ex": "Keep your passport handy."
+  },
+  {
+   "id": "c10",
+   "en": "I'm afraid she's still busy.",
+   "it": "Purtroppo è ancora occupata.",
+   "ex": "I'm afraid he's still in a meeting."
+  },
+  {
+   "id": "c11",
+   "en": "to let someone know",
+   "it": "far sapere a qualcuno",
+   "ex": "I'll let him know you're here."
+  }
+ ]
+}

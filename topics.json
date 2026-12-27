@@ -64,6 +64,11 @@
      "label": "Present perfect: simple vs continuous",
      "label_it": "Present perfect: simple o continuous",
      "date": "2026-12-24"
+    },
+    {
+     "label": "First conditional",
+     "label_it": "First conditional",
+     "date": "2026-12-28"
     }
    ]
   },
@@ -262,6 +267,16 @@
      "label": "mustn't vs don't have to",
      "label_it": "mustn't o don't have to",
      "date": "2026-12-24"
+    },
+    {
+     "label": "when / as soon as / until (future)",
+     "label_it": "when / as soon as / until (futuro)",
+     "date": "2026-12-28"
+    },
+    {
+     "label": "unless",
+     "label_it": "unless",
+     "date": "2026-12-28"
     }
    ]
   },
@@ -284,6 +299,11 @@
      "label": "Week of 14 Dec: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
      "label_it": "Settimana del 14 dic: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down",
      "date": "2026-12-21"
+    },
+    {
+     "label": "Week of 28 Dec: take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on",
+     "label_it": "Settimana del 28 dic: take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on",
+     "date": "2026-12-28"
     }
    ]
   },
@@ -418,6 +438,21 @@
      "label": "A short job interview",
      "label_it": "Un breve colloquio",
      "date": "2026-12-21"
+    },
+    {
+     "label": "Office reception",
+     "label_it": "Alla reception di un ufficio",
+     "date": "2026-12-28"
+    },
+    {
+     "label": "Returning a faulty product",
+     "label_it": "Restituire un prodotto difettoso",
+     "date": "2026-12-28"
+    },
+    {
+     "label": "Booking by phone",
+     "label_it": "Prenotare al telefono",
+     "date": "2026-12-28"
     }
    ]
   },
@@ -465,6 +500,16 @@
      "label": "Count on Me (Bruno Mars)",
      "label_it": "Count on Me (Bruno Mars)",
      "date": "2026-12-21"
+    },
+    {
+     "label": "Perfect (Ed Sheeran)",
+     "label_it": "Perfect (Ed Sheeran)",
+     "date": "2026-12-28"
+    },
+    {
+     "label": "Let It Be (The Beatles)",
+     "label_it": "Let It Be (The Beatles)",
+     "date": "2026-12-28"
     }
    ]
   }

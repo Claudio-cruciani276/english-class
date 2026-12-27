@@ -1,0 +1,423 @@
+{
+ "kind": "reading",
+ "week": "2026-12-28",
+ "order": 3,
+ "situation": "Booking a table by phone",
+ "situation_it": "Prenotare un tavolo al telefono",
+ "title": "Reading: Booking a table by phone",
+ "title_it": "Lettura: Prenotare un tavolo al telefono",
+ "goal": "Understand a blog post about a first phone booking and book a table politely, using would like to, going to and the first conditional.",
+ "goal_it": "Capire un post su una prima prenotazione telefonica e prenotare un tavolo in modo cortese, con would like to, going to e il primo periodo ipotetico.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Key phrases",
+   "title_it": "Frasi chiave",
+   "en": [
+    "Learn these words and phrases first. Some are a little more difficult (B2)."
+   ],
+   "it": [
+    "Impara prima queste parole e frasi. Alcune sono un po' più difficili (B2)."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "to book a table",
+      "prenotare un tavolo"
+     ],
+     [
+      "booking / reservation",
+      "prenotazione"
+     ],
+     [
+      "I'm afraid we're full",
+      "mi dispiace, siamo al completo"
+     ],
+     [
+      "under the name Rossi",
+      "a nome Rossi"
+     ],
+     [
+      "to cancel",
+      "disdire / annullare"
+     ],
+     [
+      "to hold a table",
+      "tenere un tavolo (libero)"
+     ],
+     [
+      "Could you say that again, please?",
+      "Può ripetere, per favore?"
+     ],
+     [
+      "to confirm",
+      "confermare"
+     ],
+     [
+      "in advance (B2)",
+      "in anticipo"
+     ],
+     [
+      "to be fully booked (B2)",
+      "essere al completo"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Blog: my first phone booking",
+   "title_it": "Blog: la mia prima prenotazione al telefono",
+   "en": [
+    "Read the post once for the story, then again for the advice.",
+    "Last Friday I finally did something I had avoided for months: I rang a restaurant to book a table. I usually book online, but my friend Priya's birthday was coming up and the restaurant only took bookings by phone. I told myself, 'If I practise first, it will go well,' so I wrote a few sentences on a card.",
+    "At first it did not go well. The man who answered spoke quickly and the line was noisy. I asked for a table for six at seven o'clock on Saturday. 'I'm afraid we're full at seven,' he said. 'We could do half past eight.' I panicked and said yes, without remembering that Priya's sister has to catch a late train. I also forgot to give my name, so he had to ask me twice.",
+    "Here is what I learnt. First, have your details ready before you ring: the day, the time, the number of people, your name and your phone number. Second, it is perfectly fine to say, 'Sorry, could you say that again, please?' Staff hear it all day and will not mind. Third, mention special needs at the start, such as a vegetarian guest or a high chair, because it is much easier to arrange them in advance. Finally, repeat the booking at the end of the call: 'So that's a table for six at half past eight on Saturday, under the name Rossi.' If you do that, both of you will know exactly what was agreed.",
+    "I rang back ten minutes later, calmer, and asked whether an earlier table was possible if somebody cancelled. The man said, 'If someone cancels, we'll call you.' Nobody did, so we ate at half past eight, and Priya's sister still had to leave before dessert. Next time I'm going to book earlier in the week, and if I need to change the booking, I will ring at least a day before. I'd like to say the evening was perfect, but the soup was cold. Still, it was a birthday we will remember, and I am glad I picked up the phone."
+   ],
+   "it": [
+    "Leggi il post una volta per la storia, poi di nuovo per i consigli.",
+    "Venerdì scorso ho finalmente fatto una cosa che evitavo da mesi: ho telefonato a un ristorante per prenotare un tavolo. Di solito prenoto online, ma il compleanno della mia amica Priya si avvicinava e il ristorante accettava prenotazioni solo per telefono. Mi sono detta: 'Se mi esercito prima, andrà bene', così ho scritto qualche frase su un biglietto.",
+    "All'inizio non è andata bene. L'uomo che ha risposto parlava in fretta e la linea era disturbata. Ho chiesto un tavolo per sei alle sette di sabato. 'Mi dispiace, alle sette siamo pieni', ha detto. 'Potremmo fare le otto e mezza.' Sono andata nel panico e ho detto sì, senza ricordare che la sorella di Priya deve prendere un treno tardi. Ho anche dimenticato di dire il mio nome, così me l'ha dovuto chiedere due volte.",
+    "Ecco che cosa ho imparato. Primo, abbi i dati pronti prima di chiamare: il giorno, l'ora, il numero di persone, il tuo nome e il tuo telefono. Secondo, va benissimo dire: 'Scusi, potrebbe ripetere, per favore?' Il personale lo sente tutto il giorno e non si offende. Terzo, dì le esigenze particolari all'inizio, per esempio un ospite vegetariano o un seggiolone, perché è molto più facile organizzarle in anticipo. Infine, ripeti la prenotazione alla fine della chiamata: 'Quindi un tavolo per sei alle otto e mezza di sabato, a nome Rossi.' Così entrambi sapete esattamente che cosa è stato deciso.",
+    "Ho richiamato dieci minuti dopo, più calma, e ho chiesto se fosse possibile un tavolo prima nel caso qualcuno disdicesse. L'uomo ha detto: 'Se qualcuno disdice, vi chiamiamo.' Non ha chiamato nessuno, quindi abbiamo mangiato alle otto e mezza, e la sorella di Priya ha dovuto comunque andare via prima del dolce. La prossima volta prenoterò prima durante la settimana e, se devo cambiare la prenotazione, telefonerò almeno un giorno prima. Vorrei dire che la serata è stata perfetta, ma la zuppa era fredda. Comunque è stato un compleanno da ricordare e sono contenta di aver preso il telefono."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Booking a table by phone",
+   "title_it": "Prenotare un tavolo al telefono",
+   "en": [
+    "Marco is ringing a restaurant to book a table for Saturday. Read the phone call.",
+    "Host: Good evening, The Old Mill. How can I help you?",
+    "Marco: Hello. I'd like to book a table for four on Saturday, please.",
+    "Host: What time would you like?",
+    "Marco: Around seven, if possible.",
+    "Host: I'm afraid we're full at seven. We could do half past eight.",
+    "Marco: Half past eight is fine. Could you put us near the window?",
+    "Host: I can't promise, but I'll make a note. Can I take your name?",
+    "Marco: Marco Bianchi. That's B-I-A-N-C-H-I.",
+    "Host: Thank you. Is there anything else I should know?",
+    "Marco: One of us doesn't eat meat. And we're going to bring a birthday cake. Is that all right?",
+    "Host: That's fine. Just tell the waiter when you arrive.",
+    "Marco: Great. If we're late, will you keep the table?",
+    "Host: We'll hold it for a little while, but please ring if you're running late.",
+    "Marco: Of course. Could you repeat the booking, please?",
+    "Host: Yes. That's a table for four on Saturday at half past eight, under Bianchi.",
+    "Marco: Perfect. Thank you very much."
+   ],
+   "it": [
+    "Marco telefona a un ristorante per prenotare un tavolo per sabato. Leggi la telefonata.",
+    "Host: Buonasera, The Old Mill. Come posso aiutarla?",
+    "Marco: Salve. Vorrei prenotare un tavolo per quattro per sabato, per favore.",
+    "Host: A che ora?",
+    "Marco: Verso le sette, se possibile.",
+    "Host: Mi dispiace, alle sette siamo pieni. Potremmo fare le otto e mezza.",
+    "Marco: Le otto e mezza vanno bene. Potete metterci vicino alla finestra?",
+    "Host: Non posso promettere, ma lo annoto. Mi dice il suo nome?",
+    "Marco: Marco Bianchi. Si scrive B-I-A-N-C-H-I.",
+    "Host: Grazie. C'è altro che dovrei sapere?",
+    "Marco: Una di noi non mangia carne. E porteremo una torta di compleanno. Va bene?",
+    "Host: Va benissimo. Basta dirlo al cameriere quando arrivate.",
+    "Marco: Ottimo. Se siamo in ritardo, mantenete il tavolo?",
+    "Host: Lo teniamo per un po', ma per favore telefonate se fate tardi.",
+    "Marco: Certo. Può ripetere la prenotazione, per favore?",
+    "Host: Sì. Un tavolo per quattro sabato alle otto e mezza, a nome Bianchi.",
+    "Marco: Perfetto. Grazie mille."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why did the writer ring the restaurant instead of booking online?",
+   "q_it": "Perché l'autrice ha telefonato invece di prenotare online?",
+   "options": [
+    "The restaurant only accepted phone bookings",
+    "She wanted to practise her English",
+    "The website was not working that day",
+    "Priya had asked her to ring"
+   ],
+   "answer": 0,
+   "why": "'The restaurant only took bookings by phone'. She did write sentences to practise, but that was her preparation, not the reason for ringing.",
+   "why_it": "'The restaurant only took bookings by phone'. Ha scritto frasi per esercitarsi, ma era la preparazione, non il motivo della telefonata."
+  },
+  {
+   "type": "mcq",
+   "q": "What does the writer's quick 'yes' to half past eight show?",
+   "q_it": "Che cosa mostra il 'sì' rapido dell'autrice alle otto e mezza?",
+   "options": [
+    "She had checked everyone's plans",
+    "She preferred to eat late",
+    "She wanted a quieter table",
+    "She answered under pressure without thinking"
+   ],
+   "answer": 3,
+   "why": "She says 'I panicked' and only later remembers the late train.",
+   "why_it": "Dice 'I panicked' e solo dopo si ricorda del treno tardi."
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these did NOT happen in the writer's story?",
+   "q_it": "Quale di queste cose NON è successa nella storia?",
+   "options": [
+    "She forgot to give her name at first",
+    "The line was noisy",
+    "The restaurant lost her booking",
+    "She rang the restaurant a second time"
+   ],
+   "answer": 2,
+   "why": "The booking was not lost: they ate at half past eight. The other three things are all in the text.",
+   "why_it": "La prenotazione non è stata persa: hanno mangiato alle otto e mezza. Le altre tre cose sono nel testo."
+  },
+  {
+   "type": "mcq",
+   "q": "According to the writer, why should you mention special needs at the start?",
+   "q_it": "Secondo l'autrice, perché dire le esigenze particolari all'inizio?",
+   "options": [
+    "The restaurant will charge extra later",
+    "It is easier to arrange them in advance",
+    "Staff forget things during a call",
+    "Otherwise the table will be given away"
+   ],
+   "answer": 1,
+   "why": "'It is much easier to arrange them in advance'. Nothing is said about extra charges or giving the table away for this reason.",
+   "why_it": "'It is much easier to arrange them in advance'. Non si parla di costi extra né di tavolo dato via per questo motivo."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the writer suggest repeating the booking at the end?",
+   "q_it": "Perché l'autrice consiglia di ripetere la prenotazione alla fine?",
+   "options": [
+    "To practise her pronunciation",
+    "To show she is a regular customer",
+    "To check that both sides understood the same thing",
+    "To ask for a better table"
+   ],
+   "answer": 2,
+   "why": "'Both of you will know exactly what was agreed'.",
+   "why_it": "'Both of you will know exactly what was agreed'."
+  },
+  {
+   "type": "mcq",
+   "q": "In the dialogue, what does 'I can't promise, but I'll make a note' mean?",
+   "q_it": "Nel dialogo, che cosa significa 'I can't promise, but I'll make a note'?",
+   "options": [
+    "He has already given them a window table",
+    "The window tables are all broken",
+    "He does not want to write anything down",
+    "He will pass on the request, but it is not certain"
+   ],
+   "answer": 3,
+   "why": "A note records the request, but 'I can't promise' means a window table is not guaranteed.",
+   "why_it": "Una nota registra la richiesta, ma 'I can't promise' significa che il tavolo alla finestra non è garantito."
+  },
+  {
+   "type": "mcq",
+   "q": "The restaurant phoned the writer when a better table became free. (True, False or Not stated?)",
+   "q_it": "Il ristorante ha telefonato all'autrice quando si è liberato un tavolo migliore.",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 1,
+   "why": "The man promised to call if someone cancelled, but 'Nobody did'.",
+   "why_it": "L'uomo ha promesso di chiamare se qualcuno disdiceva, ma 'Nobody did'."
+  },
+  {
+   "type": "mcq",
+   "q": "The writer paid for the whole meal. (True, False or Not stated?)",
+   "q_it": "L'autrice ha pagato tutto il pasto.",
+   "options": [
+    "True",
+    "False",
+    "Not stated"
+   ],
+   "answer": 2,
+   "why": "The text never says who paid.",
+   "why_it": "Il testo non dice mai chi ha pagato."
+  },
+  {
+   "type": "mcq",
+   "q": "In the dialogue, 'hold the table' means...",
+   "q_it": "Nel dialogo, 'hold the table' significa...",
+   "options": [
+    "carry it to another room",
+    "pay for it in advance",
+    "keep it free for you",
+    "move it near the window"
+   ],
+   "answer": 2,
+   "why": "To hold a table is to keep it free for the customers for a short time.",
+   "why_it": "Hold a table = tenerlo libero per i clienti per poco tempo."
+  },
+  {
+   "type": "mcq",
+   "q": "'I'm afraid we're full' means that the host is...",
+   "q_it": "'I'm afraid we're full' significa che l'host è...",
+   "options": [
+    "frightened of the customers",
+    "sorry to give bad news",
+    "not sure about the answer",
+    "worried about Marco"
+   ],
+   "answer": 1,
+   "why": "In polite English, 'I'm afraid' introduces bad news. It does not mean he is scared.",
+   "why_it": "In inglese cortese 'I'm afraid' introduce una cattiva notizia. Non vuol dire che ha paura."
+  },
+  {
+   "type": "fill",
+   "q": "I'd ___ to book a table for four.",
+   "q_it": "Vorrei prenotare un tavolo per quattro.",
+   "answers": [
+    "like"
+   ],
+   "hint": "would ___ to",
+   "why": "I'd like to = I would like to, a polite way to ask.",
+   "why_it": "I'd like to = I would like to, modo cortese di chiedere."
+  },
+  {
+   "type": "fill",
+   "q": "If it ___ (rain) on Saturday, we will eat inside.",
+   "q_it": "Se sabato piove, mangeremo dentro.",
+   "answers": [
+    "rains"
+   ],
+   "hint": "present simple",
+   "why": "First conditional: if + present simple, will + verb. No will after if.",
+   "why_it": "Primo periodo ipotetico: if + present simple, will + verbo. Niente will dopo if."
+  },
+  {
+   "type": "fill",
+   "q": "That's a table ___ four, under the name Bianchi.",
+   "q_it": "Un tavolo per quattro, a nome Bianchi.",
+   "answers": [
+    "for"
+   ],
+   "hint": "preposizione",
+   "why": "a table for + number of people.",
+   "why_it": "a table for + numero di persone."
+  },
+  {
+   "type": "order",
+   "q": "Make a polite request.",
+   "q_it": "Forma una richiesta gentile.",
+   "words": [
+    "Could",
+    "you",
+    "put",
+    "us",
+    "near",
+    "the",
+    "window"
+   ],
+   "answers": [
+    "Could you put us near the window"
+   ],
+   "why": "Could you + object + base verb is a polite request.",
+   "why_it": "Could you + complemento + verbo base è una richiesta gentile."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "If",
+    "someone",
+    "cancels",
+    "we",
+    "will",
+    "call",
+    "you"
+   ],
+   "answers": [
+    "If someone cancels we will call you"
+   ],
+   "why": "If + present simple (cancels), then will + base verb.",
+   "why_it": "If + present simple (cancels), poi will + verbo base."
+  },
+  {
+   "type": "explain",
+   "title": "Where this comes from",
+   "title_it": "Da dove viene questo testo",
+   "en": [
+    "The blog writer, Marco, the host and the restaurant are invented. The advice on booking by phone is common sense for everyday English and is not copied from any one source."
+   ],
+   "it": [
+    "L'autrice del blog, Marco, l'host e il ristorante sono inventati. I consigli sulla prenotazione al telefono sono buon senso per l'inglese quotidiano e non sono copiati da una fonte."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "to book a table",
+   "it": "prenotare un tavolo",
+   "ex": "I'd like to book a table for four."
+  },
+  {
+   "id": "c2",
+   "en": "booking",
+   "it": "prenotazione",
+   "ex": "I've made a booking for Saturday."
+  },
+  {
+   "id": "c3",
+   "en": "I'm afraid we're full",
+   "it": "mi dispiace, siamo al completo",
+   "ex": "I'm afraid we're full at seven."
+  },
+  {
+   "id": "c4",
+   "en": "under the name...",
+   "it": "a nome...",
+   "ex": "A table under the name Rossi."
+  },
+  {
+   "id": "c5",
+   "en": "to cancel",
+   "it": "disdire",
+   "ex": "If you cancel, please ring us."
+  },
+  {
+   "id": "c6",
+   "en": "to hold a table",
+   "it": "tenere un tavolo",
+   "ex": "We'll hold it for a little while."
+  },
+  {
+   "id": "c7",
+   "en": "Could you say that again?",
+   "it": "Può ripetere?",
+   "ex": "Sorry, could you say that again, please?"
+  },
+  {
+   "id": "c8",
+   "en": "to confirm",
+   "it": "confermare",
+   "ex": "Please confirm by text."
+  },
+  {
+   "id": "c9",
+   "en": "in advance",
+   "it": "in anticipo",
+   "ex": "Tell them about allergies in advance."
+  },
+  {
+   "id": "c10",
+   "en": "fully booked",
+   "it": "al completo",
+   "ex": "The restaurant is fully booked tonight."
+  },
+  {
+   "id": "c11",
+   "en": "a table for four",
+   "it": "un tavolo per quattro",
+   "ex": "That's a table for four at half past eight."
+  }
+ ]
+}

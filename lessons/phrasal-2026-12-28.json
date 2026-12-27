@@ -1,0 +1,636 @@
+{
+ "kind": "phrasal",
+ "week": "2026-12-28",
+ "order": 1,
+ "title": "Phrasal verbs of the week",
+ "title_it": "Phrasal verbs della settimana",
+ "goal": "Learn ten new phrasal verbs for family, friends and everyday life.",
+ "goal_it": "Imparare dieci nuovi phrasal verbs per famiglia, amici e vita di ogni giorno.",
+ "minutes": 20,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: take care of, get along with",
+   "title_it": "Phrasal verbs: take care of, get along with",
+   "en": [
+    "This week there are ten new verbs, for family, friends and everyday life. Remember: with a separable verb a pronoun goes in the middle."
+   ],
+   "it": [
+    "Questa settimana dieci verbi nuovi, per famiglia, amici e vita di ogni giorno. Ricorda: con un verbo separabile il pronome va in mezzo."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "take care of",
+      "to look after someone or something; to deal with a task. Similar: look after. Not separable.",
+      "occuparsi di, prendersi cura di"
+     ],
+     [
+      "get along with",
+      "to have a friendly relationship with someone. Also: get on with (British). Opposite: fall out with. Not separable.",
+      "andare d'accordo con"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Who is taking care of the dog this weekend?",
+     "it": "Chi si occupa del cane questo weekend?"
+    },
+    {
+     "en": "Don't worry about the tickets. I'll take care of them.",
+     "it": "Non preoccuparti dei biglietti. Me ne occupo io."
+    },
+    {
+     "en": "Take care of yourself and get some rest.",
+     "it": "Abbi cura di te e riposati un po'."
+    },
+    {
+     "en": "I get along with my sister's boyfriend very well.",
+     "it": "Vado molto d'accordo con il fidanzato di mia sorella."
+    },
+    {
+     "en": "They didn't get along with their neighbours at first.",
+     "it": "All'inizio non andavano d'accordo con i vicini."
+    },
+    {
+     "en": "Do you get along with your new boss?",
+     "it": "Vai d'accordo con il tuo nuovo capo?"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: ask for, look like",
+   "title_it": "Phrasal verbs: ask for, look like",
+   "en": [
+    "Ask for is used to request something. Look like talks about appearance and is also a way to say what something seems to be."
+   ],
+   "it": [
+    "Ask for serve per chiedere qualcosa. Look like parla dell'aspetto e anche di come qualcosa sembra."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "ask for",
+      "to request something (ask for + thing); ask someone for something. Not separable.",
+      "chiedere (qualcosa)"
+     ],
+     [
+      "look like",
+      "to have a similar appearance to; to seem likely (It looks like rain). Not separable.",
+      "assomigliare a; sembrare"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'd like to ask for the bill, please.",
+     "it": "Vorrei chiedere il conto, per favore."
+    },
+    {
+     "en": "She asked the waiter for a glass of water.",
+     "it": "Ha chiesto un bicchiere d'acqua al cameriere."
+    },
+    {
+     "en": "If you need help, just ask for it.",
+     "it": "Se hai bisogno di aiuto, chiedilo e basta."
+    },
+    {
+     "en": "You look like your mother in this photo.",
+     "it": "In questa foto assomigli a tua madre."
+    },
+    {
+     "en": "What does your new flat look like?",
+     "it": "Com'è il tuo nuovo appartamento?"
+    },
+    {
+     "en": "It looks like it's going to rain.",
+     "it": "Sembra che stia per piovere."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: get back, get into",
+   "title_it": "Phrasal verbs: get back, get into",
+   "en": [
+    "Both verbs come from get, which has many uses. Read each meaning with care."
+   ],
+   "it": [
+    "Entrambi i verbi vengono da get, che ha molti usi. Leggi con attenzione ogni significato."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "get back",
+      "to return to a place (go back); to receive something again (separable). Opposite: leave.",
+      "tornare; riavere"
+     ],
+     [
+      "get into",
+      "to enter a place or a car; to become interested in something; to be accepted at a school. Opposite: get out of. Not separable.",
+      "entrare in; appassionarsi a; essere ammesso a"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "What time did you get back last night?",
+     "it": "A che ora sei tornato ieri sera?"
+    },
+    {
+     "en": "I lent him my book and I still haven't got it back.",
+     "it": "Gli ho prestato il libro e non l'ho ancora riavuto."
+    },
+    {
+     "en": "We'll get back to you tomorrow with an answer.",
+     "it": "Ti ricontatteremo domani con una risposta."
+    },
+    {
+     "en": "She got into the taxi and closed the door.",
+     "it": "È salita sul taxi e ha chiuso la porta."
+    },
+    {
+     "en": "I've really got into running this year.",
+     "it": "Quest'anno mi sono appassionato alla corsa."
+    },
+    {
+     "en": "My cousin got into a good university.",
+     "it": "Mio cugino è stato ammesso a una buona università."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: put away, cheer up",
+   "title_it": "Phrasal verbs: put away, cheer up",
+   "en": [
+    "Put away is about tidying up. Cheer up is about feelings: you can say it to a friend or about yourself."
+   ],
+   "it": [
+    "Put away serve per mettere in ordine. Cheer up riguarda gli stati d'animo: lo puoi dire a un amico o riferirlo a te stesso."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "put away",
+      "to put something back in its place; to tidy. Opposite: take out. Separable.",
+      "mettere via, riporre"
+     ],
+     [
+      "cheer up",
+      "to become happier, or to make someone happier. Separable (cheer someone up).",
+      "tirarsi su, rallegrarsi; tirare su qualcuno"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Please put away your toys before dinner.",
+     "it": "Per favore, metti via i giochi prima di cena."
+    },
+    {
+     "en": "She put the shopping away in the kitchen.",
+     "it": "Ha riposto la spesa in cucina."
+    },
+    {
+     "en": "Put it away, it's late.",
+     "it": "Mettilo via, è tardi."
+    },
+    {
+     "en": "Cheer up! The weekend is nearly here.",
+     "it": "Su con la vita! Il weekend è quasi arrivato."
+    },
+    {
+     "en": "A walk by the sea always cheers me up.",
+     "it": "Una passeggiata al mare mi tira sempre su."
+    },
+    {
+     "en": "He bought flowers to cheer her up.",
+     "it": "Ha comprato dei fiori per tirarla su."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Phrasal verbs: stand up, move on",
+   "title_it": "Phrasal verbs: stand up, move on",
+   "en": [
+    "Stand up is a physical action. Move on has a physical meaning and a more general one: leave a problem behind."
+   ],
+   "it": [
+    "Stand up è un'azione fisica. Move on ha un significato fisico e uno più generale: lasciarsi un problema alle spalle."
+   ],
+   "table": {
+    "head": [
+     "Phrasal verb",
+     "Meaning",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "stand up",
+      "to rise from a sitting position; to be on your feet. Opposite: sit down. Not separable.",
+      "alzarsi in piedi"
+     ],
+     [
+      "move on",
+      "to leave a place and go to the next; to stop thinking about the past; to change to a new topic. Not separable.",
+      "andare avanti, passare oltre"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Everyone stood up when the teacher came in.",
+     "it": "Tutti si sono alzati quando è entrato l'insegnante."
+    },
+    {
+     "en": "I have to stand up every hour at my desk.",
+     "it": "Devo alzarmi ogni ora dalla scrivania."
+    },
+    {
+     "en": "Can you stand up for a moment, please?",
+     "it": "Puoi alzarti un attimo, per favore?"
+    },
+    {
+     "en": "The police asked the crowd to move on.",
+     "it": "La polizia ha chiesto alla folla di circolare."
+    },
+    {
+     "en": "It's time to move on and forget the argument.",
+     "it": "È ora di andare avanti e dimenticare la discussione."
+    },
+    {
+     "en": "Let's move on to the next question.",
+     "it": "Passiamo alla domanda successiva."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "My brother is on holiday, so I'm ___ his cat.",
+   "q_it": "Mio fratello è in vacanza, quindi mi occupo del suo gatto.",
+   "options": [
+    "asking for",
+    "taking care of",
+    "getting into",
+    "moving on"
+   ],
+   "answer": 1,
+   "why": "Take care of = look after someone or something.",
+   "why_it": "Take care of = occuparsi di qualcuno o qualcosa."
+  },
+  {
+   "type": "fill",
+   "q": "Can you ___ the children tonight?",
+   "q_it": "Puoi occuparti dei bambini stasera?",
+   "answers": [
+    "take care of",
+    "look after"
+   ],
+   "hint": "occuparsi di",
+   "why": "Take care of = look after. Not separable.",
+   "why_it": "Take care of = occuparsi di. Non separabile."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "Please",
+    "stand",
+    "up",
+    "when",
+    "your",
+    "name",
+    "is",
+    "called"
+   ],
+   "answers": [
+    "Please stand up when your name is called"
+   ],
+   "why": "Stand up = rise from a sitting position.",
+   "why_it": "Stand up = alzarsi in piedi."
+  },
+  {
+   "type": "mcq",
+   "q": "She has the same smile and the same eyes. She ___ her grandmother.",
+   "q_it": "Ha lo stesso sorriso e gli stessi occhi. Assomiglia a sua nonna.",
+   "options": [
+    "gets back",
+    "stands up",
+    "looks like",
+    "cheers up"
+   ],
+   "answer": 2,
+   "why": "Look like = to have a similar appearance to someone.",
+   "why_it": "Look like = assomigliare a qualcuno."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ very well with my neighbours.",
+   "q_it": "Vado molto d'accordo con i miei vicini.",
+   "answers": [
+    "get along",
+    "get on"
+   ],
+   "hint": "andare d'accordo con",
+   "why": "Get along with (or get on with in British English) = have a good relationship. Here the verb has no -s because the subject is I.",
+   "why_it": "Get along with (o get on with in inglese britannico) = andare d'accordo."
+  },
+  {
+   "type": "mcq",
+   "q": "I don't ___ my cousin. We always argue.",
+   "q_it": "Non vado d'accordo con mio cugino. Litighiamo sempre.",
+   "options": [
+    "get along with",
+    "put away",
+    "ask for",
+    "get into"
+   ],
+   "answer": 0,
+   "why": "Get along with = have a friendly relationship. The second sentence shows the opposite, so we use the negative.",
+   "why_it": "Get along with = andare d'accordo. La seconda frase mostra il contrario, quindi usiamo la negativa."
+  },
+  {
+   "type": "fill",
+   "q": "Don't be shy. If you need anything, just ___ it.",
+   "q_it": "Non essere timido. Se ti serve qualcosa, chiedilo.",
+   "answers": [
+    "ask for"
+   ],
+   "hint": "chiedere",
+   "why": "Ask for = request something.",
+   "why_it": "Ask for = chiedere qualcosa."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "He",
+    "always",
+    "cheers",
+    "me",
+    "up",
+    "after",
+    "a",
+    "bad",
+    "day"
+   ],
+   "answers": [
+    "He always cheers me up after a bad day"
+   ],
+   "why": "Cheer up is separable, so the pronoun me goes in the middle.",
+   "why_it": "Cheer up è separabile, quindi il pronome me va in mezzo."
+  },
+  {
+   "type": "mcq",
+   "q": "When you finish cooking, please ___ the pans in the cupboard.",
+   "q_it": "Quando finisci di cucinare, per favore riponi le pentole nell'armadietto.",
+   "options": [
+    "stand up",
+    "move on",
+    "cheer up",
+    "put away"
+   ],
+   "answer": 3,
+   "why": "Put away = put something back in its place.",
+   "why_it": "Put away = riporre una cosa al suo posto."
+  },
+  {
+   "type": "fill",
+   "q": "Your brother ___ you. Are you twins?",
+   "q_it": "Tuo fratello ti assomiglia. Siete gemelli?",
+   "answers": [
+    "looks like"
+   ],
+   "hint": "assomigliare",
+   "why": "Look like with he / she / it takes -s: looks like.",
+   "why_it": "Look like con he / she / it prende la -s: looks like."
+  },
+  {
+   "type": "mcq",
+   "q": "The hotel was noisy, so I decided to ___ a different room.",
+   "q_it": "L'hotel era rumoroso, così ho deciso di chiedere un'altra camera.",
+   "options": [
+    "look like",
+    "take care of",
+    "ask for",
+    "get into"
+   ],
+   "answer": 2,
+   "why": "Ask for = request something.",
+   "why_it": "Ask for = chiedere qualcosa."
+  },
+  {
+   "type": "fill",
+   "q": "What time did you ___ from the party?",
+   "q_it": "A che ora sei tornato dalla festa?",
+   "answers": [
+    "get back"
+   ],
+   "hint": "tornare",
+   "why": "Get back = return to a place.",
+   "why_it": "Get back = tornare in un posto."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "What",
+    "does",
+    "your",
+    "new",
+    "flat",
+    "look",
+    "like"
+   ],
+   "answers": [
+    "What does your new flat look like"
+   ],
+   "why": "What ... look like asks about appearance. The auxiliary does comes after what.",
+   "why_it": "What ... look like chiede l'aspetto. L'ausiliare does va dopo what."
+  },
+  {
+   "type": "mcq",
+   "q": "You look sad. What can I do to ___ you ___?",
+   "q_it": "Sembri triste. Cosa posso fare per tirarti su?",
+   "options": [
+    "cheer / up",
+    "put / away",
+    "move / on",
+    "get / into"
+   ],
+   "answer": 0,
+   "why": "Cheer someone up = make them happier. It is separable, so the pronoun goes in the middle.",
+   "why_it": "Cheer someone up = rallegrarlo. È separabile, quindi il pronome va in mezzo."
+  },
+  {
+   "type": "fill",
+   "q": "She is ___ photography. She takes photos every day now.",
+   "q_it": "Si sta appassionando alla fotografia. Ora fa foto ogni giorno.",
+   "answers": [
+    "getting into"
+   ],
+   "hint": "appassionarsi a",
+   "why": "Get into = become interested in something. Here the present continuous shows a change that is happening now.",
+   "why_it": "Get into = appassionarsi a qualcosa. Il present continuous mostra un cambiamento in corso."
+  },
+  {
+   "type": "mcq",
+   "q": "That question is finished. Let's ___ to the next one.",
+   "q_it": "Quella domanda è finita. Passiamo alla prossima.",
+   "options": [
+    "get back",
+    "stand up",
+    "take care",
+    "move on"
+   ],
+   "answer": 3,
+   "why": "Move on to = go to the next topic.",
+   "why_it": "Move on to = passare al prossimo argomento."
+  },
+  {
+   "type": "fill",
+   "q": "Could you ___ it away, please? The floor is a mess.",
+   "q_it": "Puoi metterlo via, per favore? Il pavimento è un disastro.",
+   "answers": [
+    "put"
+   ],
+   "hint": "mettere via",
+   "why": "Put away is separable, so the pronoun goes in the middle: put it away.",
+   "why_it": "Put away è separabile, quindi il pronome va in mezzo: put it away."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "We",
+    "will",
+    "get",
+    "back",
+    "to",
+    "you",
+    "on",
+    "Monday"
+   ],
+   "answers": [
+    "We will get back to you on Monday"
+   ],
+   "why": "Get back to someone = contact them again later.",
+   "why_it": "Get back to someone = ricontattarlo più tardi."
+  },
+  {
+   "type": "mcq",
+   "q": "I lent Anna my umbrella and I haven't ___ it yet.",
+   "q_it": "Ho prestato l'ombrello ad Anna e non l'ho ancora riavuto.",
+   "options": [
+    "got into",
+    "got back",
+    "stood up",
+    "asked for"
+   ],
+   "answer": 1,
+   "why": "Get something back = receive it again. 'Got back it' is not possible when there is a pronoun.",
+   "why_it": "Get something back = riaverlo. Con il pronome va in mezzo."
+  },
+  {
+   "type": "fill",
+   "q": "It's time to ___ and think about the future.",
+   "q_it": "È ora di andare avanti e pensare al futuro.",
+   "answers": [
+    "move on"
+   ],
+   "hint": "andare avanti",
+   "why": "Move on = stop thinking about the past.",
+   "why_it": "Move on = smettere di pensare al passato."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "take care of",
+   "it": "occuparsi di",
+   "ex": "I take care of my little brother."
+  },
+  {
+   "id": "c2",
+   "en": "get along with",
+   "it": "andare d'accordo con",
+   "ex": "I get along with everyone at work."
+  },
+  {
+   "id": "c3",
+   "en": "ask for",
+   "it": "chiedere",
+   "ex": "Ask for help if you need it."
+  },
+  {
+   "id": "c4",
+   "en": "look like",
+   "it": "assomigliare a; sembrare",
+   "ex": "You look like your dad."
+  },
+  {
+   "id": "c5",
+   "en": "get back",
+   "it": "tornare; riavere",
+   "ex": "I'll get back at six."
+  },
+  {
+   "id": "c6",
+   "en": "get into",
+   "it": "entrare in; appassionarsi a",
+   "ex": "She got into the car."
+  },
+  {
+   "id": "c7",
+   "en": "put away",
+   "it": "mettere via",
+   "ex": "Put your phone away."
+  },
+  {
+   "id": "c8",
+   "en": "cheer up",
+   "it": "tirarsi su",
+   "ex": "Cheer up, it's Friday!"
+  },
+  {
+   "id": "c9",
+   "en": "stand up",
+   "it": "alzarsi in piedi",
+   "ex": "Stand up, please."
+  },
+  {
+   "id": "c10",
+   "en": "move on",
+   "it": "andare avanti",
+   "ex": "Let's move on."
+  }
+ ]
+}

@@ -99,6 +99,16 @@ REGOLA DELLA SETTIMANA (admin, 15 novembre): in ogni lezione di grammatica il bl
 - Sab 2 gen: verifica da 20 punti con la scelta del tempo al centro (regola della sezione 2: passati, present perfect, futuri). Dom 3 gen: ripasso.
 - Phrasal verbs: lista proposta nella sezione 7 (28 dicembre). Canzoni: coppia in coda (songs-queue.json). Reading: alla reception di un ufficio, reclamare un prodotto in negozio, prenotare un tavolo al telefono.
 
+### Settimana 4-10 gennaio (bozza di Claude, scritta la notte del 27 dicembre; da rivedere nel weekend)
+
+- Lun 4 gen, grammatica: SECOND CONDITIONAL (if + past simple, would + verbo base; If I won the lottery, I would travel; were per tutte le persone: If I were you) con confronto con il first conditional (possibilita' reale contro situazione immaginaria) + some / any / no / every composti (something, anyone, nowhere, everybody). Ripasso a rotazione di tutti i tempi e del first conditional.
+- Mar 5 gen, grammatica: PASSIVO al present simple e al past simple (be + past participle; by + agente solo se serve; The room is cleaned every day, The bridge was built in 1890) + too e enough (too expensive, not big enough, enough money). Ripasso a rotazione dei tempi e del second conditional.
+- Mer 6 gen, listening: situazione nuova (per esempio una persona che racconta un oggetto perso e ritrovato, o due colleghi che parlano di un lavoro ideale); second conditional, passivo, tempi passati.
+- Gio 7 gen, grammatica: PRONOMI RELATIVI (who, which, that, where, whose; frasi relative che definiscono: The man who lives next door, the book that I read) + richiamo del present perfect e del past simple (scelta del tempo). Ripasso a rotazione di tutti i tempi, dei condizionali e del passivo. Schermata di confronto tra i tempi come nelle altre settimane.
+- Ven 8 gen, writing: un testo breve su "Se avessi un anno libero" (second conditional, would, relative clauses) con un modello, checklist e riordino.
+- Sab 9 gen: verifica da 20 punti con la scelta del tempo al centro (regola della sezione 2: passati, present perfect, futuri, condizionali); mini argomenti: passivo, relative, too / enough. Dom 10 gen: ripasso.
+- Phrasal verbs: lista proposta nella sezione 7 (4 gennaio). Canzoni: coppia in coda (songs-queue.json). Reading: da inventare (per esempio all'ufficio postale, in banca, alla stazione di servizio o dal parrucchiere).
+
 ## 4. Linee guida di contenuto per argomento
 
 ### Past simple
@@ -274,6 +284,10 @@ Esempi originali con una scena di stanza (la lampada e' sopra il tavolo, il gatt
 | 2026-12-25 ven | writing | Email con consigli e progetti (modali, will, going to, past simple, present perfect) | Toolbox delle strutture, linking words (because, so, but, also), modello di email, checklist, 29 esercizi, compito libero (non corretto dall'app). Creata la notte del 24 dicembre |
 | 2026-12-26 sab | verifica | Scelta del tempo: will / going to / present continuous, present perfect simple e continuous, past simple e past continuous (9 esercizi su 16) | Mini argomenti: comparativi e superlativi, a / an / the, countable e uncountable, modali (7 esercizi); breve messaggio con 4 domande di comprensione. 20 esercizi, 60 minuti, niente audio. Creata la notte del 25 dicembre; nessuna voce nuova in topics.json |
 | 2026-12-27 dom | ripasso | Scelta del tempo: will / going to / present continuous, present perfect simple e continuous, past simple e continuous | Trappole (finished time, verbi di stato, mustn't / don't have to, uncountable, superlativo con the); comparativi e superlativi, a / an / the, advice / news, modali; ripasso a rotazione di present simple/continuous, for/since, parole interrogative, in/on/at, some/any. Ascolto leggero (6 Minute English, Big City Small World, Paddington 2, Here Comes the Sun solo ascolto guidato), riflessione scritta. 28 esercizi, 60 minuti. Preparato senza i risultati della verifica (errori da raccogliere in 04_Progressi); nessuna voce nuova in topics.json. Creata la notte del 26 dicembre |
+| 2026-12-28 lun | grammatica | First conditional (if + present, will; unless) | when / as soon as / before / after / until con il present simple; schermata "quale futuro?" (going to, present continuous, will, if); ripasso a rotazione di tutti i tempi e dei modali (7 esercizi). 24 esercizi, 4 schermate. Creata la notte del 27 dicembre. Nota: when / if spiegato con un esempio, il "will dopo if" (eccezione con il significato di essere disposti) solo accennato |
+| 2026-12-28 lun | reading | alla reception di un ufficio (guida), reclamare un prodotto in negozio (email), prenotare un tavolo al telefono (blog) | settimana 28 dicembre - 3 gennaio; standard sezione 8; ricerca web non effettuata: testi con fatti generali senza cifre precise e senza link |
+| 2026-12-28 lun | canzoni | Perfect (Ed Sheeran), Let It Be (The Beatles) | coppia in coda (status proposed) |
+| 2026-12-28 lun | phrasal verbs | take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on | dieci verbi nuovi |
 
 Reading già fatti: aeroporto, ristorante, indicazioni, hotel, shopping per vestiti, dal medico e in farmacia, biglietti di treno e autobus, piano al telefono, festa e small talk. Canzoni già fatte: Young and Beautiful, Yellow (settimana 2-8 novembre), This Is the Life, Starlight (settimana 9-15 novembre), Have You Ever Seen the Rain?, Haven't Met You Yet (settimana 16-22 novembre).
 
@@ -315,12 +329,14 @@ Verbi gia' fatti:
 - Settimana 9 novembre: get up, come back, turn on, turn off, put on, take off, find out, give up, break down, look forward to.
 - Settimana 16 novembre: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down.
 - Settimana 21 dicembre: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down.
+- Settimana 28 dicembre: take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on.
 
 Proposta per le prossime settimane (da rivedere nel weekend, modificabile):
 - 16 novembre: get on, get off, pick up, drop off, set off, look up, look after, wake up, go out, sit down.
 - 23 e 30 novembre, 7 e 14 dicembre: PAUSA, nessun phrasal verb.
 - 21 dicembre: carry on, run out of, throw away, work out, check in, check out, call back, fill in, hurry up, slow down.
 - 28 dicembre: take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on.
+- 4 gennaio: take part in, give back, bring up, turn down, cut down on, come across, fall asleep, show up, grow up, try on.
 
 ## 8. Standard di qualita' di reading e domande di comprensione (richiesta dell'admin, 15 novembre)
 

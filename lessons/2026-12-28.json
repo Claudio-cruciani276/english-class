@@ -1,0 +1,551 @@
+{
+ "title": "First conditional + time words for the future",
+ "title_it": "First conditional + parole di tempo per il futuro",
+ "goal": "Talk about real possibilities with if + present, will, use when / as soon as / before / after with the present simple, and refresh all the tenses.",
+ "goal_it": "Parlare di possibilità reali con if + present, will, usare when / as soon as / before / after con il present simple e rinfrescare tutti i tempi.",
+ "minutes": 30,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "First conditional: if + present, will",
+   "title_it": "First conditional: if + presente, will",
+   "en": [
+    "We use the first conditional for a real possibility in the future: something that can really happen, and its result. The pattern is: if + present simple, will + base verb. If it rains tomorrow, we will stay at home.",
+    "The if-part uses the PRESENT simple, even if we are talking about the future. In Italian we say 'se pioverà', but in English we never say if it will rain. The result part uses will (or 'll).",
+    "The two parts can come in either order. With a comma when if comes first: If you hurry, you will catch the bus. Without a comma when if comes second: You will catch the bus if you hurry."
+   ],
+   "it": [
+    "Usiamo il first conditional per una possibilità reale nel futuro: qualcosa che può davvero succedere e il suo risultato. Lo schema è: if + present simple, will + verbo base. If it rains tomorrow, we will stay at home.",
+    "La parte con if usa il PRESENT simple, anche se parliamo del futuro. In italiano diciamo 'se pioverà', ma in inglese non si dice mai if it will rain. La parte del risultato usa will (o 'll).",
+    "Le due parti possono stare in qualsiasi ordine. Con la virgola quando if è all'inizio: If you hurry, you will catch the bus. Senza virgola quando if è dopo: You will catch the bus if you hurry."
+   ],
+   "examples": [
+    {
+     "en": "If I finish early, I'll call you.",
+     "it": "Se finisco presto, ti chiamo."
+    },
+    {
+     "en": "She will be angry if you forget her birthday.",
+     "it": "Sarà arrabbiata se ti dimentichi del suo compleanno."
+    },
+    {
+     "en": "If we take a taxi, we'll arrive on time.",
+     "it": "Se prendiamo un taxi, arriveremo in orario."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Negative, questions and unless",
+   "title_it": "Negativa, domande e unless",
+   "en": [
+    "Negative: use don't / doesn't in the if-part or won't in the result. If you don't study, you won't pass. Question: put will at the start of the result part. What will you do if you miss the last bus? Will she be upset if we don't come?",
+    "Unless means 'if ... not'. You will be late unless you leave now = You will be late if you don't leave now. After unless the verb is positive, because unless already carries the negative idea.",
+    "Careful: never use will after if in this pattern. Say If you come, I will cook. Not If you will come. (There is one exception, if will means 'are willing to', but you do not need it yet.)"
+   ],
+   "it": [
+    "Negativa: usa don't / doesn't nella parte con if oppure won't nel risultato. If you don't study, you won't pass. Domanda: will va all'inizio della parte del risultato. What will you do if you miss the last bus? Will she be upset if we don't come?",
+    "Unless significa 'if ... not' (a meno che non). You will be late unless you leave now = You will be late if you don't leave now. Dopo unless il verbo è positivo, perché unless contiene già l'idea della negazione.",
+    "Attenzione: non usare mai will dopo if in questo schema. Si dice If you come, I will cook. Non If you will come. (Esiste un'eccezione, quando will significa 'essere disposti a', ma per ora non serve.)"
+   ],
+   "table": {
+    "head": [
+     "Part",
+     "Tense",
+     "Example"
+    ],
+    "rows": [
+     [
+      "if-part",
+      "present simple",
+      "If you come early,"
+     ],
+     [
+      "result",
+      "will + base verb",
+      "we will have time for a coffee."
+     ],
+     [
+      "negative if-part",
+      "don't / doesn't + verb",
+      "If it doesn't rain,"
+     ],
+     [
+      "unless",
+      "unless + positive verb",
+      "unless it rains."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If he doesn't call, I won't wait.",
+     "it": "Se non chiama, non aspetto."
+    },
+    {
+     "en": "What will we do if the shop is closed?",
+     "it": "Che cosa faremo se il negozio è chiuso?"
+    },
+    {
+     "en": "We'll miss the film unless we hurry.",
+     "it": "Perderemo il film a meno che non ci sbrighiamo."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "When, as soon as, before, after, until",
+   "title_it": "When, as soon as, before, after, until",
+   "en": [
+    "The same rule works with time words: when, as soon as, before, after, until, once. After these words we use the PRESENT simple for the future, never will. I will call you when I arrive. (not when I will arrive)",
+    "As soon as means 'immediately after': I'll text you as soon as I get home. Until means 'up to that moment': Wait here until the doctor comes. Before and after tell us the order of two actions: Before we leave, we'll turn off the lights. After you finish, you can go out.",
+    "If or when? Use when if you are sure it will happen. Use if if it is only possible. I'll phone you when I arrive (I am definitely going to arrive). I'll phone you if I have time (maybe I will have no time)."
+   ],
+   "it": [
+    "La stessa regola vale con le parole di tempo: when, as soon as, before, after, until, once. Dopo queste parole si usa il PRESENT simple per il futuro, mai will. I will call you when I arrive. (non when I will arrive)",
+    "As soon as significa 'subito dopo che': I'll text you as soon as I get home. Until significa 'fino a quel momento': Wait here until the doctor comes. Before e after indicano l'ordine di due azioni: Before we leave, we'll turn off the lights. After you finish, you can go out.",
+    "If o when? Usa when se sei sicuro che succederà. Usa if se è solo possibile. I'll phone you when I arrive (arriverò di sicuro). I'll phone you if I have time (forse non avrò tempo)."
+   ],
+   "examples": [
+    {
+     "en": "I'll make dinner as soon as I get home.",
+     "it": "Preparo la cena appena torno a casa."
+    },
+    {
+     "en": "We won't start until everyone is here.",
+     "it": "Non cominceremo finché non sono arrivati tutti."
+    },
+    {
+     "en": "After she finishes work, she'll go to the gym.",
+     "it": "Dopo che finisce di lavorare, andrà in palestra."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Which future? A quick map",
+   "title_it": "Quale futuro? Una mappa veloce",
+   "en": [
+    "You already know three ways to talk about the future. Now the first conditional makes four situations. Use going to for a plan you have already decided; will for a quick decision, a promise or a prediction; the present continuous for an arrangement with a time and a person; if + present, will for a result that depends on a condition.",
+    "Compare: I'm going to visit my aunt on Sunday (plan). I'm meeting her at ten (arrangement). I'll bring her some flowers (decision now). If it rains, I'll take the bus (condition)."
+   ],
+   "it": [
+    "Conosci già tre modi di parlare del futuro. Ora con il first conditional diventano quattro situazioni. Going to per un piano già deciso; will per una decisione al momento, una promessa o una previsione; il present continuous per un appuntamento con un'ora e una persona; if + present, will per un risultato che dipende da una condizione.",
+    "Confronta: I'm going to visit my aunt on Sunday (piano). I'm meeting her at ten (appuntamento). I'll bring her some flowers (decisione ora). If it rains, I'll take the bus (condizione)."
+   ],
+   "table": {
+    "head": [
+     "Situation",
+     "Structure",
+     "Example"
+    ],
+    "rows": [
+     [
+      "plan already decided",
+      "be going to",
+      "I'm going to learn the guitar."
+     ],
+     [
+      "arrangement",
+      "present continuous",
+      "We're having lunch at one."
+     ],
+     [
+      "quick decision, promise",
+      "will",
+      "I'll carry that for you."
+     ],
+     [
+      "depends on a condition",
+      "if + present, will",
+      "If I pass, I'll celebrate."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mcq",
+   "q": "If it rains tomorrow, we ___ at home.",
+   "q_it": "Se domani piove, resteremo a casa.",
+   "options": [
+    "will stay",
+    "stay",
+    "would stay",
+    "stayed"
+   ],
+   "answer": 0,
+   "why": "First conditional: if + present simple, will + base verb. The result needs will.",
+   "why_it": "First conditional: if + present simple, will + verbo base. Il risultato vuole will."
+  },
+  {
+   "type": "fill",
+   "q": "If you ___ (not hurry), you will miss the train.",
+   "q_it": "Se non ti sbrighi, perderai il treno.",
+   "answers": [
+    "don't hurry",
+    "do not hurry"
+   ],
+   "hint": "negativa, present simple",
+   "why": "The if-part uses the present simple, so we need don't hurry, not won't hurry.",
+   "why_it": "La parte con if usa il present simple, quindi don't hurry e non won't hurry."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "If I will see her, I will tell her.",
+    "If I saw her, I will tell her.",
+    "If I see her, I will tell her.",
+    "If I seeing her, I will tell her."
+   ],
+   "answer": 2,
+   "why": "After if we use the present simple, never will, even for the future.",
+   "why_it": "Dopo if si usa il present simple, mai will, anche per il futuro."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: if you study hard, you will pass the exam.",
+   "q_it": "Riordina le parole: se studi molto, passerai l'esame.",
+   "words": [
+    "If",
+    "you",
+    "study",
+    "hard",
+    "you",
+    "will",
+    "pass",
+    "the",
+    "exam"
+   ],
+   "answers": [
+    "If you study hard you will pass the exam",
+    "If you study hard, you will pass the exam"
+   ],
+   "why": "If-part in the present simple first, then the result with will.",
+   "why_it": "Prima la parte con if al present simple, poi il risultato con will."
+  },
+  {
+   "type": "fill",
+   "q": "If it is sunny on Saturday, we ___ (go) to the beach.",
+   "q_it": "Se sabato c'è il sole, andremo al mare.",
+   "answers": [
+    "will go",
+    "'ll go",
+    "will be going"
+   ],
+   "hint": "will + verbo",
+   "why": "The result of a real condition takes will + base verb.",
+   "why_it": "Il risultato di una condizione reale vuole will + verbo base."
+  },
+  {
+   "type": "fill",
+   "q": "What ___ you do if you miss the last bus?",
+   "q_it": "Che cosa farai se perdi l'ultimo autobus?",
+   "answers": [
+    "will",
+    "'ll"
+   ],
+   "hint": "auxiliary of the future",
+   "why": "In the question the result part starts with will: What will you do ...?",
+   "why_it": "Nella domanda la parte del risultato comincia con will: What will you do ...?"
+  },
+  {
+   "type": "mcq",
+   "q": "We'll have a picnic unless it rains. This means:",
+   "q_it": "Faremo un picnic a meno che non piova. Significa:",
+   "options": [
+    "We'll have a picnic if it rains.",
+    "We won't have a picnic if it doesn't rain.",
+    "We'll have a picnic because it rains.",
+    "We'll have a picnic if it doesn't rain."
+   ],
+   "answer": 3,
+   "why": "Unless means if ... not. We will picnic only if it does not rain.",
+   "why_it": "Unless significa if ... not. Faremo il picnic solo se non piove."
+  },
+  {
+   "type": "fill",
+   "q": "You will be late ___ you leave now.",
+   "q_it": "Farai tardi a meno che tu non parta adesso.",
+   "answers": [
+    "unless"
+   ],
+   "hint": "if ... not",
+   "why": "Unless = if not, and the verb after it is positive: unless you leave.",
+   "why_it": "Unless = if not e il verbo dopo è positivo: unless you leave."
+  },
+  {
+   "type": "mcq",
+   "q": "I'll call you as soon as I ___ home.",
+   "q_it": "Ti chiamo appena arrivo a casa.",
+   "options": [
+    "will get",
+    "get",
+    "got",
+    "am getting"
+   ],
+   "answer": 1,
+   "why": "After as soon as we use the present simple for the future: as soon as I get home.",
+   "why_it": "Dopo as soon as si usa il present simple per il futuro: as soon as I get home."
+  },
+  {
+   "type": "fill",
+   "q": "Wait here until the doctor ___ (come).",
+   "q_it": "Aspetta qui finché non arriva il dottore.",
+   "answers": [
+    "comes"
+   ],
+   "hint": "present simple, he / she",
+   "why": "After until we use the present simple. The doctor is third person, so comes.",
+   "why_it": "Dopo until si usa il present simple. Il dottore è terza persona, quindi comes."
+  },
+  {
+   "type": "fill",
+   "q": "Before we ___ (leave) the flat, we'll turn off the lights.",
+   "q_it": "Prima di lasciare l'appartamento, spegneremo le luci.",
+   "answers": [
+    "leave"
+   ],
+   "hint": "present simple",
+   "why": "After before the verb is in the present simple, not will leave.",
+   "why_it": "Dopo before il verbo è al present simple, non will leave."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm sure the shops will be busy. ___ we get there, we'll look for a parking space.",
+   "q_it": "Sono sicuro che i negozi saranno affollati. Quando arriviamo, cercheremo parcheggio.",
+   "options": [
+    "When",
+    "If",
+    "Unless",
+    "Although"
+   ],
+   "answer": 0,
+   "why": "We are sure we will arrive, so we use when. If is for something that is only possible.",
+   "why_it": "Siamo sicuri di arrivare, quindi when. If è per qualcosa di solo possibile."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: as soon as the shop opens, I will buy a new phone.",
+   "q_it": "Riordina le parole: appena il negozio apre, comprerò un telefono nuovo.",
+   "words": [
+    "As",
+    "soon",
+    "as",
+    "the",
+    "shop",
+    "opens",
+    "I",
+    "will",
+    "buy",
+    "a",
+    "new",
+    "phone"
+   ],
+   "answers": [
+    "As soon as the shop opens I will buy a new phone",
+    "As soon as the shop opens, I will buy a new phone"
+   ],
+   "why": "As soon as + present simple, then will + base verb.",
+   "why_it": "As soon as + present simple, poi will + verbo base."
+  },
+  {
+   "type": "fill",
+   "q": "What will you do ___ you finish university?",
+   "q_it": "Che cosa farai dopo che finisci l'università?",
+   "answers": [
+    "after",
+    "when",
+    "as soon as",
+    "once"
+   ],
+   "hint": "time word",
+   "why": "After a time word the present simple (finish) is used. Several time words fit here.",
+   "why_it": "Dopo una parola di tempo si usa il present simple (finish). Qui vanno bene più parole di tempo."
+  },
+  {
+   "type": "mcq",
+   "q": "Look at those black clouds! It ___ rain.",
+   "q_it": "Guarda quelle nuvole nere! Pioverà.",
+   "options": [
+    "will",
+    "rains",
+    "is raining",
+    "is going to"
+   ],
+   "answer": 3,
+   "why": "We see evidence now, so we use going to. Will would be a simple prediction without evidence.",
+   "why_it": "Vediamo un indizio adesso, quindi going to. Will sarebbe una previsione senza indizi."
+  },
+  {
+   "type": "mcq",
+   "q": "A: There's no milk. B: Oh, I ___ buy some on my way home.",
+   "q_it": "A: Non c'è latte. B: Allora ne compro io tornando a casa.",
+   "options": [
+    "am buying",
+    "will",
+    "am going to",
+    "buy"
+   ],
+   "answer": 1,
+   "why": "B decides at the moment of speaking, so we use will ('ll).",
+   "why_it": "B decide nel momento in cui parla, quindi will ('ll)."
+  },
+  {
+   "type": "fill",
+   "q": "We ___ (meet) Anna at seven tonight. We've booked a table.",
+   "q_it": "Stasera alle sette ci vediamo con Anna. Abbiamo prenotato un tavolo.",
+   "answers": [
+    "are meeting",
+    "'re meeting"
+   ],
+   "hint": "present continuous",
+   "why": "A fixed arrangement with a time uses the present continuous.",
+   "why_it": "Un appuntamento fissato con un'ora usa il present continuous."
+  },
+  {
+   "type": "fill",
+   "q": "Yesterday, while I ___ (wait) for the bus, I met an old friend.",
+   "q_it": "Ieri, mentre aspettavo l'autobus, ho incontrato un vecchio amico.",
+   "answers": [
+    "was waiting"
+   ],
+   "hint": "past continuous",
+   "why": "While + an action in progress in the past: past continuous.",
+   "why_it": "While + un'azione in corso nel passato: past continuous."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ here since 2019.",
+   "q_it": "Vivo qui dal 2019.",
+   "options": [
+    "live",
+    "am living",
+    "have lived",
+    "lived"
+   ],
+   "answer": 2,
+   "why": "Since + a starting point, and we still live here: present perfect.",
+   "why_it": "Since + un momento iniziale, e ci vivo ancora: present perfect."
+  },
+  {
+   "type": "fill",
+   "q": "She ___ (not call) me yesterday.",
+   "q_it": "Ieri non mi ha chiamato.",
+   "answers": [
+    "didn't call",
+    "did not call"
+   ],
+   "hint": "past simple negative",
+   "why": "Yesterday is a finished time, so past simple: didn't call.",
+   "why_it": "Yesterday è un tempo finito, quindi past simple: didn't call."
+  },
+  {
+   "type": "mcq",
+   "q": "Be quiet! The baby ___.",
+   "q_it": "Stai zitto! Il bambino sta dormendo.",
+   "options": [
+    "is sleeping",
+    "sleeps",
+    "has slept",
+    "slept"
+   ],
+   "answer": 0,
+   "why": "The action is happening now, so present continuous.",
+   "why_it": "L'azione sta succedendo ora, quindi present continuous."
+  },
+  {
+   "type": "fill",
+   "q": "How long ___ you been waiting?",
+   "q_it": "Da quanto tempo aspetti?",
+   "answers": [
+    "have"
+   ],
+   "hint": "auxiliary",
+   "why": "How long + the activity that started in the past and goes on: present perfect continuous (have you been waiting).",
+   "why_it": "How long + attività iniziata nel passato che continua: present perfect continuous (have you been waiting)."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ drive without a licence. It's against the law.",
+   "q_it": "Non devi guidare senza patente. È contro la legge.",
+   "options": [
+    "don't have to",
+    "needn't to",
+    "shouldn't to",
+    "mustn't"
+   ],
+   "answer": 3,
+   "why": "Mustn't means forbidden. Don't have to means not necessary.",
+   "why_it": "Mustn't significa vietato. Don't have to significa non necessario."
+  },
+  {
+   "type": "fill",
+   "q": "I usually ___ (walk) to work, but today I'm taking the bus.",
+   "q_it": "Di solito vado al lavoro a piedi, ma oggi prendo l'autobus.",
+   "answers": [
+    "walk"
+   ],
+   "hint": "present simple",
+   "why": "Usually points to a habit: present simple.",
+   "why_it": "Usually indica un'abitudine: present simple."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "if + present, will",
+   "it": "se + presente, will (possibilità reale)",
+   "ex": "If it rains, I'll stay in."
+  },
+  {
+   "id": "c2",
+   "en": "unless",
+   "it": "a meno che non (if ... not)",
+   "ex": "I'll go unless it snows."
+  },
+  {
+   "id": "c3",
+   "en": "as soon as",
+   "it": "appena, non appena",
+   "ex": "Call me as soon as you arrive."
+  },
+  {
+   "id": "c4",
+   "en": "until",
+   "it": "fino a quando, finché",
+   "ex": "Wait until I come back."
+  },
+  {
+   "id": "c5",
+   "en": "before / after + present",
+   "it": "prima di / dopo che (futuro con il presente)",
+   "ex": "Before I go, I'll lock the door."
+  },
+  {
+   "id": "c6",
+   "en": "when or if?",
+   "it": "when = sicuro, if = possibile",
+   "ex": "I'll ring you when I get there."
+  },
+  {
+   "id": "c7",
+   "en": "what will you do if ...?",
+   "it": "che cosa farai se ...?",
+   "ex": "What will you do if it rains?"
+  },
+  {
+   "id": "c8",
+   "en": "I'll carry that for you",
+   "it": "te lo porto io (offerta con will)",
+   "ex": "I'll carry that for you."
+  },
+  {
+   "id": "c9",
+   "en": "it won't happen unless ...",
+   "it": "non succederà a meno che ...",
+   "ex": "It won't work unless you plug it in."
+  }
+ ]
+}

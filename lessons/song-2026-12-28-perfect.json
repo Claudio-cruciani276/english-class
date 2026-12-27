@@ -1,0 +1,431 @@
+{
+ "kind": "song",
+ "week": "2026-12-28",
+ "order": 1,
+ "artist": "Ed Sheeran",
+ "title": "Perfect",
+ "title_it": "Perfect",
+ "goal": "Learn the words first, notice the past simple, will and the -ing form, and think about what kind of love the song describes.",
+ "goal_it": "Impara prima le parole, nota past simple, will e la forma in -ing, e pensa a che tipo di amore descrive la canzone.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "About the song",
+   "title_it": "Sulla canzone",
+   "en": [
+    "Title: Perfect. Artist: Ed Sheeran, an English singer and songwriter. The song is from his 2017 album Divide. It is a slow, quiet love song.",
+    "Search for the title and the artist in your own music app. Listen three times this week, each time with a different job:",
+    "Listening 1: catch the words from the next screen. Listening 2: notice the grammar points. Listening 3: think about when the narrator is speaking: in the past, in the present or in the future, or in all three?"
+   ],
+   "it": [
+    "Titolo: Perfect. Artista: Ed Sheeran, cantante e autore inglese. La canzone è dal suo album del 2017 Divide. È una canzone d'amore lenta e tranquilla.",
+    "Cerca titolo e artista nella tua app di musica. Ascoltala tre volte questa settimana, ogni volta con un compito diverso:",
+    "Ascolto 1: individua le parole della prossima schermata. Ascolto 2: nota i punti di grammatica. Ascolto 3: pensa a quando parla il narratore: nel passato, nel presente o nel futuro, o in tutti e tre?"
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words you will hear",
+   "title_it": "Parole che sentirai",
+   "en": [
+    "These words are in the song or very close to its world. Learn them first, then try to catch them while you listen."
+   ],
+   "it": [
+    "Queste parole sono nella canzone o molto vicine al suo mondo. Imparale prima, poi prova a riconoscerle mentre ascolti."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano",
+     "Example"
+    ],
+    "rows": [
+     [
+      "to dance",
+      "ballare",
+      "They danced in the kitchen after dinner."
+     ],
+     [
+      "the dark",
+      "il buio",
+      "Don't walk home in the dark."
+     ],
+     [
+      "barefoot",
+      "a piedi nudi",
+      "The children ran barefoot on the beach."
+     ],
+     [
+      "grass",
+      "erba",
+      "We sat on the grass and had lunch."
+     ],
+     [
+      "heart",
+      "cuore",
+      "My heart was beating fast before the exam."
+     ],
+     [
+      "angel",
+      "angelo",
+      "My neighbour is an angel: she looked after our cat."
+     ],
+     [
+      "to hold",
+      "tenere, stringere",
+      "Hold my bag for a minute, please."
+     ],
+     [
+      "to fall in love",
+      "innamorarsi",
+      "They fell in love on a long train journey."
+     ],
+     [
+      "kid",
+      "ragazzo, bambino (informale)",
+      "When we were kids, we lived next door to each other."
+     ],
+     [
+      "hand",
+      "mano",
+      "He took her hand and crossed the road."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "mcq",
+   "q": "We were ___ on the beach, so the sand felt warm under our feet.",
+   "q_it": "Eravamo a piedi nudi sulla spiaggia, così la sabbia era calda sotto i piedi.",
+   "options": [
+    "barefoot",
+    "careful",
+    "homesick",
+    "silent"
+   ],
+   "answer": 0,
+   "why": "Barefoot = without shoes or socks.",
+   "why_it": "Barefoot = senza scarpe né calze."
+  },
+  {
+   "type": "fill",
+   "q": "They ___ in love at university and got married five years later.",
+   "q_it": "Si innamorarono all'università e si sposarono cinque anni dopo.",
+   "answers": [
+    "fell"
+   ],
+   "hint": "fall in love, past simple",
+   "why": "Fall is irregular: fell in the past simple.",
+   "why_it": "Fall è irregolare: fell al past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "She took my ___ and led me across the busy road.",
+   "q_it": "Mi prese per mano e mi guidò attraverso la strada trafficata.",
+   "options": [
+    "grass",
+    "heart",
+    "angel",
+    "hand"
+   ],
+   "answer": 3,
+   "why": "Take someone's hand = hold it. Heart and angel do not fit the action.",
+   "why_it": "Take someone's hand = prenderlo per mano. Heart e angel non vanno con l'azione."
+  },
+  {
+   "type": "explain",
+   "title": "Three grammar points to watch for",
+   "title_it": "Tre punti di grammatica da notare",
+   "en": [
+    "1. Past simple: to tell a memory that is finished (We met at a wedding in 2019). Irregular verbs like fall-fell and find-found are very common in stories.",
+    "2. Will: a promise or a decision about the future (I'll always look after you). The short form 'll is typical of songs and speech.",
+    "3. The -ing form: an action in progress at a moment (They are dancing in the kitchen. We were walking home).",
+    "Listening 2: notice these three points."
+   ],
+   "it": [
+    "1. Past simple: per raccontare un ricordo finito (We met at a wedding in 2019). I verbi irregolari come fall-fell e find-found sono molto comuni nei racconti.",
+    "2. Will: una promessa o una decisione sul futuro (I'll always look after you). La forma breve 'll è tipica di canzoni e parlato.",
+    "3. La forma in -ing: un'azione in corso in un momento (They are dancing in the kitchen. We were walking home).",
+    "Ascolto 2: nota questi tre punti."
+   ],
+   "examples": [
+    {
+     "en": "We met at a wedding and talked all night.",
+     "it": "Ci siamo conosciuti a un matrimonio e abbiamo parlato tutta la notte."
+    },
+    {
+     "en": "I'll always carry your bag, I promise.",
+     "it": "Ti porterò sempre la borsa, lo prometto."
+    },
+    {
+     "en": "Look! The kids are dancing in the garden.",
+     "it": "Guarda! I bambini stanno ballando in giardino."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ him at a friend's wedding last summer.",
+   "q_it": "Lo conobbe al matrimonio di un'amica l'estate scorsa.",
+   "options": [
+    "has met",
+    "met",
+    "meets",
+    "is meeting"
+   ],
+   "answer": 1,
+   "why": "Last summer is a finished time, so we use the past simple.",
+   "why_it": "Last summer è un tempo finito, quindi si usa il past simple."
+  },
+  {
+   "type": "fill",
+   "q": "I promise I ___ (be) there on time.",
+   "q_it": "Prometto che sarò lì in orario.",
+   "answers": [
+    "will be",
+    "'ll be",
+    "will be there"
+   ],
+   "hint": "promise: will",
+   "why": "A promise about the future takes will.",
+   "why_it": "Una promessa sul futuro vuole will."
+  },
+  {
+   "type": "fill",
+   "q": "Look! The children ___ (dance) in the garden.",
+   "q_it": "Guarda! I bambini stanno ballando in giardino.",
+   "answers": [
+    "are dancing",
+    "'re dancing"
+   ],
+   "hint": "Look! = now",
+   "why": "Look! points to an action in progress now: present continuous.",
+   "why_it": "Look! indica un'azione in corso ora: present continuous."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "We",
+    "fell",
+    "in",
+    "love",
+    "when",
+    "we",
+    "were",
+    "young"
+   ],
+   "answers": [
+    "We fell in love when we were young"
+   ],
+   "why": "Past simple in both parts: fell and were.",
+   "why_it": "Past simple in entrambe le parti: fell e were."
+  },
+  {
+   "type": "explain",
+   "title": "Now listen",
+   "title_it": "Ora ascolta",
+   "en": [
+    "Now listen to the song two times. First, catch the words from the table. Second, notice the three grammar points.",
+    "Then answer the questions about the meaning. Think about the whole song, not about single words."
+   ],
+   "it": [
+    "Ora ascolta la canzone due volte. Prima individua le parole della tabella. Poi nota i tre punti di grammatica.",
+    "Poi rispondi alle domande sul significato. Pensa a tutta la canzone, non alle singole parole."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "From which point of view does the narrator speak?",
+   "q_it": "Da quale punto di vista parla il narratore?",
+   "options": [
+    "He is meeting the person for the first time",
+    "He is looking back on the past while feeling sure about the future",
+    "He is remembering a relationship that has ended",
+    "He is arguing with the person about the future"
+   ],
+   "answer": 1,
+   "why": "The song mixes memories of young days with the present and with promises, so he looks back from a place of certainty. It is not a first meeting and not a break-up.",
+   "why_it": "La canzone mescola ricordi di gioventù, presente e promesse: guarda indietro con certezza. Non è un primo incontro né una rottura."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the song place the dance in the dark and without shoes?",
+   "q_it": "Perché la canzone mette il ballo al buio e senza scarpe?",
+   "options": [
+    "Because the couple is hiding from other people",
+    "Because the couple has no money for a party",
+    "Because it suggests a simple, private moment that needs no show",
+    "Because the narrator is afraid of being seen"
+   ],
+   "answer": 2,
+   "why": "The images are plain and quiet: happiness that needs no audience. Hiding or poverty is not what the song suggests.",
+   "why_it": "Le immagini sono semplici e tranquille: una felicità che non ha bisogno di pubblico. La canzone non parla di nascondersi o di povertà."
+  },
+  {
+   "type": "mcq",
+   "q": "How does the narrator feel about having found this person?",
+   "q_it": "Come si sente il narratore per aver trovato questa persona?",
+   "options": [
+    "Grateful, and a little surprised that it happened to him",
+    "Proud that he deserves the best",
+    "Worried that she may leave him",
+    "Calm, but not really excited"
+   ],
+   "answer": 0,
+   "why": "His tone is humble and thankful. Pride and worry are tempting, but the song does not show them.",
+   "why_it": "Il tono è umile e riconoscente. Orgoglio e preoccupazione sono tentanti, ma nella canzone non ci sono."
+  },
+  {
+   "type": "mcq",
+   "q": "What kind of promise does the narrator make for the future?",
+   "q_it": "Che tipo di promessa fa il narratore per il futuro?",
+   "options": [
+    "To make her famous",
+    "To stay together over many years, not just for one night",
+    "To move to a new country with her",
+    "To give her more freedom"
+   ],
+   "answer": 1,
+   "why": "The promises look far ahead: a long life together. Fame, moving abroad and freedom are not the point.",
+   "why_it": "Le promesse guardano lontano: una lunga vita insieme. Fama, trasferimento e libertà non sono il tema."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about the song is NOT true?",
+   "q_it": "Quale affermazione sulla canzone NON è vera?",
+   "options": [
+    "It mixes memories and promises",
+    "It describes the future as well as the past",
+    "It tells the story of a big quarrel and a reconciliation",
+    "It uses the dance as an important image"
+   ],
+   "answer": 2,
+   "why": "There is no quarrel in the song: the mood is calm and tender from beginning to end. The other three statements are true.",
+   "why_it": "Nella canzone non c'è nessuna lite: il tono è calmo e tenero dall'inizio alla fine. Le altre tre affermazioni sono vere."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the writer use everyday images instead of big dramatic events?",
+   "q_it": "Perché l'autore usa immagini quotidiane invece di grandi eventi drammatici?",
+   "options": [
+    "Because the couple is still very young",
+    "Because he could not find more exciting ideas",
+    "Because he wants the song to sound like a film",
+    "Because the song says that quiet closeness matters more than big gestures"
+   ],
+   "answer": 3,
+   "why": "Everyday images (a dance, grass, a hand) put the value in small shared moments. Age and lack of ideas are weak guesses.",
+   "why_it": "Le immagini quotidiane (un ballo, l'erba, una mano) danno valore ai piccoli momenti condivisi. Età e mancanza di idee sono ipotesi deboli."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ (not / forget) tonight, I promise.",
+   "q_it": "Non dimenticherò questa sera, lo prometto.",
+   "answers": [
+    "won't forget",
+    "will not forget"
+   ],
+   "hint": "will + not",
+   "why": "Promise about the future: will not (won't) + base verb.",
+   "why_it": "Promessa sul futuro: will not (won't) + verbo base."
+  },
+  {
+   "type": "order",
+   "q": "Order the words.",
+   "q_it": "Riordina le parole.",
+   "words": [
+    "I",
+    "will",
+    "always",
+    "hold",
+    "your",
+    "hand"
+   ],
+   "answers": [
+    "I will always hold your hand"
+   ],
+   "why": "Will + always + base verb: always goes after will.",
+   "why_it": "Will + always + verbo base: always va dopo will."
+  },
+  {
+   "type": "explain",
+   "title": "Your task this week",
+   "title_it": "Il tuo compito della settimana",
+   "en": [
+    "Listen a third time. This time do not focus on single words: ask yourself what kind of love the song describes.",
+    "Then write four sentences in your notes, in your own words: (1) your opinion: is a simple moment better than a big gesture? (2) a memory with the past simple; (3) a promise with will; (4) something people are doing now, with the -ing form.",
+    "This task is not corrected by the app."
+   ],
+   "it": [
+    "Ascolta una terza volta. Questa volta non concentrarti sulle singole parole: chiediti che tipo di amore descrive la canzone.",
+    "Poi scrivi quattro frasi nelle note, con parole tue: (1) la tua opinione: un momento semplice vale più di un grande gesto? (2) un ricordo con il past simple; (3) una promessa con will; (4) qualcosa che delle persone stanno facendo ora, con la forma in -ing.",
+    "Questo compito non viene corretto dall'app."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "to dance",
+   "it": "ballare",
+   "ex": "They danced in the kitchen."
+  },
+  {
+   "id": "c2",
+   "en": "the dark",
+   "it": "il buio",
+   "ex": "Don't walk home in the dark."
+  },
+  {
+   "id": "c3",
+   "en": "barefoot",
+   "it": "a piedi nudi",
+   "ex": "The children ran barefoot."
+  },
+  {
+   "id": "c4",
+   "en": "grass",
+   "it": "erba",
+   "ex": "We sat on the grass."
+  },
+  {
+   "id": "c5",
+   "en": "angel",
+   "it": "angelo",
+   "ex": "My neighbour is an angel."
+  },
+  {
+   "id": "c6",
+   "en": "to fall in love",
+   "it": "innamorarsi",
+   "ex": "They fell in love on a train."
+  },
+  {
+   "id": "c7",
+   "en": "kid",
+   "it": "ragazzo, bambino",
+   "ex": "When we were kids..."
+  },
+  {
+   "id": "c8",
+   "en": "past simple for memories",
+   "it": "past simple per i ricordi",
+   "ex": "We met at a wedding."
+  },
+  {
+   "id": "c9",
+   "en": "will for promises",
+   "it": "will per le promesse",
+   "ex": "I'll always look after you."
+  },
+  {
+   "id": "c10",
+   "en": "-ing for actions in progress",
+   "it": "-ing per azioni in corso",
+   "ex": "They are dancing now."
+  }
+ ]
+}
