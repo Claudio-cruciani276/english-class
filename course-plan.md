@@ -288,6 +288,7 @@ Esempi originali con una scena di stanza (la lampada e' sopra il tavolo, il gatt
 | 2026-12-28 lun | reading | alla reception di un ufficio (guida), reclamare un prodotto in negozio (email), prenotare un tavolo al telefono (blog) | settimana 28 dicembre - 3 gennaio; standard sezione 8; ricerca web non effettuata: testi con fatti generali senza cifre precise e senza link |
 | 2026-12-28 lun | canzoni | Perfect (Ed Sheeran), Let It Be (The Beatles) | coppia in coda (status proposed) |
 | 2026-12-28 lun | phrasal verbs | take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on | dieci verbi nuovi |
+| 2026-12-29 mar | grammatica | Present simple per orari futuri e confronto con present continuous, going to, will (quale futuro?) | Articoli con i luoghi (go to school / the school, in hospital, go to work / bed, at home, go home, the cinema); ripasso di comparativi e superlativi e rotazione dei tempi (6 esercizi). 25 esercizi, 4 schermate. Creata la notte del 28 dicembre |
 
 Reading già fatti: aeroporto, ristorante, indicazioni, hotel, shopping per vestiti, dal medico e in farmacia, biglietti di treno e autobus, piano al telefono, festa e small talk. Canzoni già fatte: Young and Beautiful, Yellow (settimana 2-8 novembre), This Is the Life, Starlight (settimana 9-15 novembre), Have You Ever Seen the Rain?, Haven't Met You Yet (settimana 16-22 novembre).
 

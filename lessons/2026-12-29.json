@@ -1,0 +1,536 @@
+{
+  "title": "Timetables and the future + articles with places",
+  "title_it": "Gli orari e il futuro + articoli con i luoghi",
+  "goal": "Use the present simple for timetables, choose the right future form, use articles with places (go to school, the cinema, at home) and refresh comparatives and tenses.",
+  "goal_it": "Usare il present simple per gli orari, scegliere la forma di futuro giusta, usare gli articoli con i luoghi (go to school, the cinema, at home) e ripassare i comparativi e i tempi.",
+  "minutes": 30,
+  "steps": [
+    {
+      "type": "explain",
+      "title": "Present simple for timetables",
+      "title_it": "Present simple per gli orari",
+      "en": [
+        "We use the present simple for the future when we talk about a fixed timetable or schedule: trains, buses, flights, films, lessons, shop hours. The event is not a personal plan, it is organised by a company or an institution and it does not usually change. The train leaves at 9.15 tomorrow. The film starts at 8.30.",
+        "Form: normal present simple (add -s for he / she / it). Negative with doesn't / don't, questions with does / do. The museum doesn't open on Mondays. What time does the film start?",
+        "Usually there is a future time word (tomorrow, next Friday, on 5 January) or the context makes it clear. Do not use will for a timetable: not The bus will leave at 7.40, but The bus leaves at 7.40."
+      ],
+      "it": [
+        "Usiamo il present simple per il futuro quando parliamo di un orario fisso: treni, autobus, voli, film, lezioni, orari dei negozi. L'evento non è un piano personale, è organizzato da una società o da un ente e di solito non cambia. The train leaves at 9.15 tomorrow.",
+        "Forma: present simple normale (-s alla terza persona singolare). Negativa con doesn't / don't, domande con does / do. The museum doesn't open on Mondays. What time does the film start?",
+        "Di solito c'è una parola di tempo futuro (tomorrow, next Friday, on 5 January) oppure il contesto è chiaro. Per un orario non si usa will: non The bus will leave at 7.40, ma The bus leaves at 7.40."
+      ],
+      "examples": [
+        {
+          "en": "Our flight takes off at 6.20 tomorrow morning.",
+          "it": "Il nostro volo decolla alle 6.20 domani mattina."
+        },
+        {
+          "en": "The shop doesn't open until ten on Sundays.",
+          "it": "Il negozio la domenica non apre fino alle dieci."
+        },
+        {
+          "en": "What time does the last bus leave tonight?",
+          "it": "A che ora parte l'ultimo autobus stasera?"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Which future? Four ways, one map",
+      "title_it": "Quale futuro? Quattro modi, una mappa",
+      "en": [
+        "You now know four ways to talk about the future. Present simple: a fixed timetable (The train leaves at 5.15). Present continuous: a personal arrangement with a time or a person (I'm meeting Anna at five). Going to: a plan or an intention, or a prediction with evidence now (I'm going to learn the guitar; Look at those clouds, it's going to rain). Will: a decision made at the moment of speaking, a promise, an offer or an opinion (I'll carry your bag; I think she'll love it).",
+        "A good question to ask yourself: who decided it? A timetable (a company) = present simple. We decided and arranged it with someone = present continuous. We decided it, but there is no fixed time = going to. We decide right now, or we are guessing = will.",
+        "Compare: The concert starts at eight (timetable). We're going to the concert with Mark (arrangement). I'm going to buy new shoes for it (plan). I'll take a jacket, it might be cold (decision now)."
+      ],
+      "it": [
+        "Ora conosci quattro modi di parlare del futuro. Present simple: orario fisso. Present continuous: appuntamento personale con un'ora o una persona. Going to: piano o intenzione, oppure previsione con prove nel presente (Look at those clouds, it's going to rain). Will: decisione presa nel momento in cui parli, promessa, offerta o opinione (I'll carry your bag).",
+        "Una buona domanda da farsi: chi l'ha deciso? Un orario (una società) = present simple. Lo abbiamo deciso e organizzato con qualcuno = present continuous. Lo abbiamo deciso, ma senza orario fisso = going to. Lo decidiamo adesso, oppure facciamo una supposizione = will.",
+        "Confronta: The concert starts at eight (orario). We're going to the concert with Mark (appuntamento). I'm going to buy new shoes for it (piano). I'll take a jacket, it might be cold (decisione al momento)."
+      ],
+      "table": {
+        "head": [
+          "Form",
+          "Use",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Present simple",
+            "fixed timetable",
+            "The bus leaves at 7.40."
+          ],
+          [
+            "Present continuous",
+            "personal arrangement",
+            "I'm seeing the dentist at four."
+          ],
+          [
+            "Going to",
+            "plan, or evidence now",
+            "I'm going to paint the kitchen."
+          ],
+          [
+            "Will",
+            "quick decision, promise, opinion",
+            "I'll call a taxi."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "explain",
+      "title": "Articles with places (1): school, hospital, work, bed",
+      "title_it": "Articoli con i luoghi (1): school, hospital, work, bed",
+      "en": [
+        "With some places we do NOT use an article when we talk about the normal purpose of the place: we go there to study, to be treated, to work, to sleep. So we say: go to school (as a student), be in hospital (as a patient), go to work, go to bed, be at home, go to church (to pray), go to prison (as a prisoner), go to university.",
+        "If we talk about the building itself, or we go there for another reason (not as a student, patient, worker...), we use the: I'm going to the school to talk to my son's teacher. She goes to the hospital every day to visit her mother. We use the also when we speak about a specific place: The school in our street is very old.",
+        "Short rule: no article = the normal activity (study, be ill, work, sleep). The = the building, or a visit for another reason."
+      ],
+      "it": [
+        "Con alcuni luoghi NON si usa l'articolo quando parliamo dello scopo normale del luogo: ci andiamo per studiare, per curarci, per lavorare, per dormire. Quindi: go to school (da studente), be in hospital (da paziente), go to work, go to bed, be at home, go to church (per pregare), go to prison (da detenuto), go to university.",
+        "Se parliamo dell'edificio in sé, o ci andiamo per un altro motivo (non da studente, paziente, lavoratore...), usiamo the: I'm going to the school to talk to my son's teacher. She goes to the hospital every day to visit her mother. Usiamo the anche per un luogo preciso: The school in our street is very old.",
+        "Regola breve: niente articolo = attività normale (studiare, essere malati, lavorare, dormire). The = l'edificio, o una visita per un altro motivo."
+      ],
+      "examples": [
+        {
+          "en": "My sister is at university in Leeds.",
+          "it": "Mia sorella è all'università a Leeds."
+        },
+        {
+          "en": "He broke his leg and spent a week in hospital.",
+          "it": "Si è rotto la gamba e ha passato una settimana in ospedale."
+        },
+        {
+          "en": "I'll meet you outside the hospital at six.",
+          "it": "Ci vediamo fuori dall'ospedale alle sei."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Articles with places (2): the cinema, the shops, go home",
+      "title_it": "Articoli con i luoghi (2): the cinema, the shops, go home",
+      "en": [
+        "Many places always take the: the cinema, the theatre, the bank, the post office, the supermarket, the pharmacy, the station, the airport, the beach, the park, the shops. We go to the cinema, to the bank, to the beach. These are places we visit for a service or for fun: we are not talking about a special 'normal activity' like studying or sleeping.",
+        "Home is special: we say go home (no to), be at home, come home, get home. Not go to home. Also: go to town, go to sea (as a sailor) but go to the sea (for a day out), and at the weekend (British English).",
+        "Also remember: the + superlative (the best, the cheapest), the + something we mention for the second time or that is clear (Is there a bank near here? Yes, the bank is next to the station)."
+      ],
+      "it": [
+        "Molti luoghi vogliono sempre the: the cinema, the theatre, the bank, the post office, the supermarket, the pharmacy, the station, the airport, the beach, the park, the shops. Ci andiamo per un servizio o per svago: non è un'attività normale speciale come studiare o dormire.",
+        "Home è speciale: si dice go home (senza to), be at home, come home, get home. Non go to home. In inglese britannico anche at the weekend.",
+        "Ricorda anche: the + superlativo (the best, the cheapest), the con una cosa già nominata o chiara (Is there a bank near here? Yes, the bank is next to the station)."
+      ],
+      "examples": [
+        {
+          "en": "Let's go to the cinema on Friday night.",
+          "it": "Andiamo al cinema venerdì sera."
+        },
+        {
+          "en": "I got home at midnight and went straight to bed.",
+          "it": "Sono arrivato a casa a mezzanotte e sono andato subito a letto."
+        },
+        {
+          "en": "She goes to the gym before work.",
+          "it": "Va in palestra prima del lavoro."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "q": "According to the timetable, the bus ___ at 7.40 tomorrow.",
+      "q_it": "Secondo l'orario, domani l'autobus parte alle 7.40.",
+      "options": [
+        "is going to leave",
+        "leaves",
+        "will have left",
+        "is leaving"
+      ],
+      "answer": 1,
+      "why": "A fixed timetable takes the present simple: leaves.",
+      "why_it": "Un orario fisso vuole il present simple: leaves."
+    },
+    {
+      "type": "fill",
+      "q": "The last train ___ (leave) at 11.50 tonight.",
+      "q_it": "L'ultimo treno parte stasera alle 23.50.",
+      "answers": [
+        "leaves"
+      ],
+      "hint": "present simple, he/she/it",
+      "why": "It is a timetable, so we use the present simple with -s.",
+      "why_it": "È un orario, quindi present simple con -s."
+    },
+    {
+      "type": "fill",
+      "q": "The museum ___ (not open) on Mondays.",
+      "q_it": "Il museo non apre il lunedì.",
+      "answers": [
+        "doesn't open",
+        "does not open"
+      ],
+      "hint": "negativa, present simple",
+      "why": "Opening hours take the present simple: doesn't open.",
+      "why_it": "Gli orari di apertura vogliono il present simple: doesn't open."
+    },
+    {
+      "type": "fill",
+      "q": "___ the bank open on Saturday morning?",
+      "q_it": "La banca apre il sabato mattina?",
+      "answers": [
+        "Does"
+      ],
+      "hint": "does / do",
+      "why": "Questions about opening times use the present simple with does for the bank (it).",
+      "why_it": "Le domande sugli orari usano il present simple con does per the bank (it)."
+    },
+    {
+      "type": "order",
+      "q": "Order the words: what time does the film start tomorrow?",
+      "q_it": "Riordina le parole: a che ora comincia il film domani?",
+      "words": [
+        "What",
+        "time",
+        "does",
+        "the",
+        "film",
+        "start",
+        "tomorrow"
+      ],
+      "answers": [
+        "What time does the film start tomorrow",
+        "What time does the film start tomorrow?"
+      ],
+      "why": "Question word + does + subject + base verb.",
+      "why_it": "Parola interrogativa + does + soggetto + verbo base."
+    },
+    {
+      "type": "mcq",
+      "q": "A: Why are you carrying that suitcase? B: I ___ to Rome tonight. I've bought the ticket.",
+      "q_it": "A: Perché porti quella valigia? B: Stanotte volo a Roma. Ho comprato il biglietto.",
+      "options": [
+        "fly",
+        "will fly",
+        "am flying",
+        "flew"
+      ],
+      "answer": 2,
+      "why": "A personal arrangement (ticket bought) takes the present continuous. Not the present simple (that is for the airline's timetable) and not will (the decision is not made now).",
+      "why_it": "Un impegno personale (biglietto comprato) vuole il present continuous. Non il present simple (è per l'orario della compagnia) e non will (la decisione non è presa adesso)."
+    },
+    {
+      "type": "mcq",
+      "q": "Look at those black clouds! It ___ rain.",
+      "q_it": "Guarda quelle nuvole nere! Sta per piovere.",
+      "options": [
+        "will",
+        "is going to",
+        "rains",
+        "is raining"
+      ],
+      "answer": 1,
+      "why": "We see evidence now (black clouds), so we use going to for the prediction.",
+      "why_it": "Vediamo una prova adesso (nuvole nere), quindi going to per la previsione."
+    },
+    {
+      "type": "mcq",
+      "q": "A: The phone is ringing. B: I ___ it!",
+      "q_it": "A: Il telefono squilla. B: Rispondo io!",
+      "options": [
+        "answer",
+        "am answering",
+        "am going to answer",
+        "'ll answer"
+      ],
+      "answer": 3,
+      "why": "B decides at the moment of speaking, so we use will ('ll).",
+      "why_it": "B decide nel momento in cui parla, quindi will ('ll)."
+    },
+    {
+      "type": "fill",
+      "q": "The film ___ (start) at 7.30, so we need to leave at seven.",
+      "q_it": "Il film comincia alle 19.30, quindi dobbiamo uscire alle sette.",
+      "answers": [
+        "starts"
+      ],
+      "hint": "orario del cinema",
+      "why": "A cinema timetable takes the present simple: starts.",
+      "why_it": "L'orario del cinema vuole il present simple: starts."
+    },
+    {
+      "type": "fill",
+      "q": "I promise I ___ (not tell) anyone your secret.",
+      "q_it": "Prometto che non dirò a nessuno il tuo segreto.",
+      "answers": [
+        "won't tell",
+        "will not tell"
+      ],
+      "hint": "promessa",
+      "why": "A promise takes will: won't tell.",
+      "why_it": "Una promessa vuole will: won't tell."
+    },
+    {
+      "type": "fill",
+      "q": "We ___ (meet) Lucy for lunch tomorrow. We arranged it yesterday.",
+      "q_it": "Domani pranziamo con Lucy. L'abbiamo organizzato ieri.",
+      "answers": [
+        "are meeting",
+        "'re meeting",
+        "are going to meet"
+      ],
+      "hint": "appuntamento organizzato",
+      "why": "An arrangement with a person and a time takes the present continuous (going to is also possible).",
+      "why_it": "Un appuntamento con una persona e un orario vuole il present continuous (anche going to è possibile)."
+    },
+    {
+      "type": "mcq",
+      "q": "'The train leaves at 5.15.' Why do we use the present simple here?",
+      "q_it": "'The train leaves at 5.15.' Perché usiamo il present simple?",
+      "options": [
+        "Because the speaker has just decided",
+        "Because it is happening now",
+        "Because it is a fixed timetable",
+        "Because it is a prediction"
+      ],
+      "answer": 2,
+      "why": "The present simple for the future is used for timetables and schedules that are fixed by someone else.",
+      "why_it": "Il present simple per il futuro si usa per orari fissati da altri."
+    },
+    {
+      "type": "mcq",
+      "q": "Tom is ill, so he isn't at ___ school today.",
+      "q_it": "Tom è malato, quindi oggi non è a scuola.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "(no article)"
+      ],
+      "answer": 3,
+      "why": "Tom is a student and school is used for its normal purpose (studying): no article.",
+      "why_it": "Tom è uno studente e la scuola è usata per il suo scopo normale (studiare): niente articolo."
+    },
+    {
+      "type": "mcq",
+      "q": "I'm going to ___ school to talk to my son's teacher.",
+      "q_it": "Vado a scuola a parlare con l'insegnante di mio figlio.",
+      "options": [
+        "(no article)",
+        "the",
+        "a",
+        "an"
+      ],
+      "answer": 1,
+      "why": "The speaker is a parent, not a student: it is a visit to the building, so we use the.",
+      "why_it": "Chi parla è un genitore, non uno studente: è una visita all'edificio, quindi the."
+    },
+    {
+      "type": "mcq",
+      "q": "My grandfather is in ___ hospital after his operation.",
+      "q_it": "Mio nonno è in ospedale dopo l'operazione.",
+      "options": [
+        "the",
+        "a",
+        "(no article)",
+        "an"
+      ],
+      "answer": 2,
+      "why": "He is a patient, so hospital has no article in British English: in hospital.",
+      "why_it": "È un paziente, quindi hospital non vuole l'articolo in inglese britannico: in hospital."
+    },
+    {
+      "type": "fill",
+      "q": "Let's go to ___ cinema tonight. There's a new comedy.",
+      "q_it": "Andiamo al cinema stasera. C'è una nuova commedia.",
+      "answers": [
+        "the"
+      ],
+      "hint": "articolo",
+      "why": "The cinema is a place we visit for fun, so it takes the.",
+      "why_it": "Il cinema è un luogo che visitiamo per svago, quindi vuole the."
+    },
+    {
+      "type": "order",
+      "q": "Order the words: I go to bed at half past ten.",
+      "q_it": "Riordina le parole: vado a letto alle dieci e mezza.",
+      "words": [
+        "I",
+        "go",
+        "to",
+        "bed",
+        "at",
+        "half",
+        "past",
+        "ten"
+      ],
+      "answers": [
+        "I go to bed at half past ten",
+        "I go to bed at half past ten."
+      ],
+      "why": "Go to bed has no article.",
+      "why_it": "Go to bed non vuole l'articolo."
+    },
+    {
+      "type": "mcq",
+      "q": "Which sentence is correct?",
+      "q_it": "Quale frase è corretta?",
+      "options": [
+        "I go to the work by bus.",
+        "I go to a work by bus.",
+        "I go the work by bus.",
+        "I go to work by bus."
+      ],
+      "answer": 3,
+      "why": "Work (the activity or workplace in general) has no article: go to work.",
+      "why_it": "Work (l'attività o il posto di lavoro in generale) non ha articolo: go to work."
+    },
+    {
+      "type": "fill",
+      "q": "She is ill, so she is ___ home today.",
+      "q_it": "È malata, quindi oggi è a casa.",
+      "answers": [
+        "at"
+      ],
+      "hint": "at / in / to",
+      "why": "With home we say at home (state) and go home (movement, no to).",
+      "why_it": "Con home si dice at home (stato) e go home (movimento, senza to)."
+    },
+    {
+      "type": "fill",
+      "q": "This phone is ___ (cheap) than that one.",
+      "q_it": "Questo telefono costa meno di quello.",
+      "answers": [
+        "cheaper"
+      ],
+      "hint": "comparativo",
+      "why": "Short adjective + -er + than: cheaper.",
+      "why_it": "Aggettivo corto + -er + than: cheaper."
+    },
+    {
+      "type": "mcq",
+      "q": "Our flat is ___ than yours.",
+      "q_it": "Il nostro appartamento è più grande del vostro.",
+      "options": [
+        "more big",
+        "more bigger",
+        "bigger",
+        "the biggest"
+      ],
+      "answer": 2,
+      "why": "Big is a short adjective: double the g and add -er: bigger.",
+      "why_it": "Big è un aggettivo corto: si raddoppia la g e si aggiunge -er: bigger."
+    },
+    {
+      "type": "fill",
+      "q": "It was ___ (bad) film of the year.",
+      "q_it": "È stato il film peggiore dell'anno.",
+      "answers": [
+        "the worst"
+      ],
+      "hint": "superlativo irregolare",
+      "why": "Bad is irregular: bad, worse, the worst.",
+      "why_it": "Bad è irregolare: bad, worse, the worst."
+    },
+    {
+      "type": "mcq",
+      "q": "I ___ in this flat for three years.",
+      "q_it": "Vivo in questo appartamento da tre anni.",
+      "options": [
+        "live",
+        "am living",
+        "have lived",
+        "lived"
+      ],
+      "answer": 2,
+      "why": "For + a period that continues up to now takes the present perfect.",
+      "why_it": "For + un periodo che arriva fino a oggi vuole il present perfect."
+    },
+    {
+      "type": "fill",
+      "q": "While we ___ (have) dinner, the lights went out.",
+      "q_it": "Mentre cenavamo, si è spenta la luce.",
+      "answers": [
+        "were having"
+      ],
+      "hint": "azione in corso nel passato",
+      "why": "Past continuous for the longer action in progress; the lights went out is the shorter action.",
+      "why_it": "Past continuous per l'azione più lunga in corso; la luce che si spegne è l'azione breve."
+    },
+    {
+      "type": "fill",
+      "q": "If it snows tomorrow, we ___ (not drive) to the airport.",
+      "q_it": "Se domani nevica, non andremo in macchina all'aeroporto.",
+      "answers": [
+        "won't drive",
+        "will not drive",
+        "aren't going to drive",
+        "are not going to drive"
+      ],
+      "hint": "first conditional, risultato",
+      "why": "Result of a real condition: will + base verb.",
+      "why_it": "Risultato di una condizione reale: will + verbo base."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "en": "timetable",
+      "it": "orario (mezzi di trasporto, scuola)",
+      "ex": "The bus timetable is on the website."
+    },
+    {
+      "id": "c2",
+      "en": "The train leaves at 5.15.",
+      "it": "present simple per un orario futuro",
+      "ex": "The film starts at 8.30."
+    },
+    {
+      "id": "c3",
+      "en": "What time does it start?",
+      "it": "A che ora comincia?",
+      "ex": "What time does the lesson start?"
+    },
+    {
+      "id": "c4",
+      "en": "go to school / bed / work",
+      "it": "niente articolo: scopo normale",
+      "ex": "I go to work by bus."
+    },
+    {
+      "id": "c5",
+      "en": "in hospital",
+      "it": "in ospedale (da paziente)",
+      "ex": "He spent a week in hospital."
+    },
+    {
+      "id": "c6",
+      "en": "the cinema / the shops",
+      "it": "con the: luoghi che visitiamo",
+      "ex": "Let's go to the cinema."
+    },
+    {
+      "id": "c7",
+      "en": "go home / at home",
+      "it": "niente to con home",
+      "ex": "I got home late."
+    },
+    {
+      "id": "c8",
+      "en": "cheaper / the cheapest",
+      "it": "più economico / il più economico",
+      "ex": "This one is the cheapest."
+    },
+    {
+      "id": "c9",
+      "en": "take off",
+      "it": "decollare",
+      "ex": "The flight takes off at six."
+    },
+    {
+      "id": "c10",
+      "en": "to be on time",
+      "it": "essere puntuali, in orario",
+      "ex": "Don't be late. Be on time."
+    }
+  ]
+}
