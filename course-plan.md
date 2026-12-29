@@ -289,6 +289,7 @@ Esempi originali con una scena di stanza (la lampada e' sopra il tavolo, il gatt
 | 2026-12-28 lun | canzoni | Perfect (Ed Sheeran), Let It Be (The Beatles) | coppia in coda (status proposed) |
 | 2026-12-28 lun | phrasal verbs | take care of, get along with, ask for, look like, get back, get into, put away, cheer up, stand up, move on | dieci verbi nuovi |
 | 2026-12-29 mar | grammatica | Present simple per orari futuri e confronto con present continuous, going to, will (quale futuro?) | Articoli con i luoghi (go to school / the school, in hospital, go to work / bed, at home, go home, the cinema); ripasso di comparativi e superlativi e rotazione dei tempi (6 esercizi). 25 esercizi, 4 schermate. Creata la notte del 28 dicembre |
+| 2026-12-30 mer | listening | Festa di Capodanno (Priya e Tom, cena e regali) | first conditional, as soon as, unless, comparativi e superlativi, going to / will, Shall I; 17 esercizi, 2 ascolti, domande con inferenza e una NOT true. Creata la notte del 29 dicembre |
 
 Reading già fatti: aeroporto, ristorante, indicazioni, hotel, shopping per vestiti, dal medico e in farmacia, biglietti di treno e autobus, piano al telefono, festa e small talk. Canzoni già fatte: Young and Beautiful, Yellow (settimana 2-8 novembre), This Is the Life, Starlight (settimana 9-15 novembre), Have You Ever Seen the Rain?, Haven't Met You Yet (settimana 16-22 novembre).
 

@@ -1,0 +1,563 @@
+{
+ "title": "Listening: a New Year's Eve party",
+ "title_it": "Ascolto: la festa di Capodanno",
+ "goal": "Understand two friends planning a party, and notice the first conditional, as soon as, unless, comparatives and superlatives, and the future with going to and will.",
+ "goal_it": "Capire due amici che organizzano una festa e notare il first conditional, as soon as, unless, comparativi e superlativi e il futuro con going to e will.",
+ "minutes": 25,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Today's situation",
+   "title_it": "La situazione di oggi",
+   "en": [
+    "You will hear two friends, Priya and Tom, planning a New Year's Eve party at home. They talk about the food, the presents and what they will do if something goes wrong.",
+    "Listen for three things: why Tom chooses lasagne, why they are going to buy small presents, and what Tom will do as soon as Sam answers."
+   ],
+   "it": [
+    "Sentirai due amici, Priya e Tom, che organizzano una festa di Capodanno a casa. Parlano del cibo, dei regali e di cosa faranno se qualcosa va storto.",
+    "Ascolta tre cose: perché Tom sceglie le lasagne, perché compreranno regali piccoli e cosa farà Tom appena Sam risponde."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words you need",
+   "title_it": "Le parole che servono",
+   "en": [
+    "Learn these words before you listen."
+   ],
+   "it": [
+    "Impara queste parole prima di ascoltare."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "roast",
+      "arrosto (carne cotta al forno)"
+     ],
+     [
+      "lasagne",
+      "lasagne"
+     ],
+     [
+      "gift",
+      "regalo (più formale di present)"
+     ],
+     [
+      "to text someone",
+      "mandare un messaggio a qualcuno"
+     ],
+     [
+      "to have money left",
+      "avere ancora dei soldi, che avanzano"
+     ],
+     [
+      "the lowest prices",
+      "i prezzi più bassi"
+     ],
+     [
+      "Agreed.",
+      "D'accordo."
+     ],
+     [
+      "Shall I ask him?",
+      "Glielo chiedo io? (offerta)"
+     ],
+     [
+      "as soon as",
+      "appena, non appena"
+     ],
+     [
+      "unless",
+      "a meno che, se non"
+     ],
+     [
+      "That's a plan!",
+      "Ottima idea! Affare fatto!"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Planning with if, as soon as and unless",
+   "title_it": "Organizzare con if, as soon as e unless",
+   "en": [
+    "For things that may happen in the future we use the first conditional: if + present simple, will + base verb. If it snows, we'll stay at home. The will goes in the result part, never after if.",
+    "As soon as, when and before also take the present simple for the future: I'll call you as soon as he answers. Unless means if not: Unless it snows, the party will be fine.",
+    "When friends compare choices they use comparatives and superlatives: lasagne is cheaper than a roast, this shop has the lowest prices. To offer help we say Shall I ...? Shall I ask him?"
+   ],
+   "it": [
+    "Per cose che possono succedere in futuro si usa il first conditional: if + present simple, will + verbo base. If it snows, we'll stay at home. Il will sta nella parte del risultato, mai dopo if.",
+    "As soon as, when e before vogliono il present simple anche per il futuro: I'll call you as soon as he answers. Unless significa if not: Unless it snows, the party will be fine.",
+    "Quando si confrontano le scelte si usano comparativi e superlativi: lasagne is cheaper than a roast, this shop has the lowest prices. Per offrire aiuto si dice Shall I ...? Shall I ask him?"
+   ],
+   "examples": [
+    {
+     "en": "If we leave now, we'll arrive on time.",
+     "it": "Se partiamo adesso, arriveremo in orario."
+    },
+    {
+     "en": "I'll phone you as soon as I get home.",
+     "it": "Ti telefono appena arrivo a casa."
+    },
+    {
+     "en": "We'll cancel the picnic unless the weather gets better.",
+     "it": "Annulleremo il picnic a meno che il tempo migliori."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "What does 'as soon as' mean in 'I'll call you as soon as he answers'?",
+   "q_it": "Cosa significa 'as soon as' in 'I'll call you as soon as he answers'?",
+   "options": [
+    "at the same time as he answers",
+    "in case he does not answer",
+    "immediately after he answers",
+    "until he answers"
+   ],
+   "answer": 2,
+   "why": "As soon as means immediately after something happens. The call comes right after the answer.",
+   "why_it": "As soon as significa subito dopo che succede qualcosa. La chiamata arriva subito dopo la risposta."
+  },
+  {
+   "type": "mcq",
+   "q": "If we ___ late, the guests will start without us.",
+   "q_it": "Se ___ in ritardo, gli ospiti inizieranno senza di noi.",
+   "options": [
+    "will be",
+    "are",
+    "would be",
+    "were"
+   ],
+   "answer": 1,
+   "why": "First conditional: if + present simple, then will in the result. We do not use will after if.",
+   "why_it": "First conditional: if + present simple, poi will nel risultato. Dopo if non si usa will."
+  },
+  {
+   "type": "fill",
+   "q": "I'll text you as soon as I ___ (arrive) at the station.",
+   "q_it": "Ti scrivo appena ___ (arrivare) alla stazione.",
+   "answers": [
+    "arrive",
+    "get"
+   ],
+   "hint": "present simple",
+   "why": "After as soon as we use the present simple for the future, not will arrive.",
+   "why_it": "Dopo as soon as si usa il present simple per il futuro, non will arrive."
+  },
+  {
+   "type": "fill",
+   "q": "Lasagne is ___ (cheap) than a roast.",
+   "q_it": "La lasagna costa ___ (poco) di un arrosto.",
+   "answers": [
+    "cheaper"
+   ],
+   "hint": "comparativo",
+   "why": "Short adjective + -er + than: cheaper than.",
+   "why_it": "Aggettivo corto + -er + than: cheaper than."
+  },
+  {
+   "type": "fill",
+   "q": "We'll have the party in the garden ___ it rains.",
+   "q_it": "Faremo la festa in giardino ___ piova.",
+   "answers": [
+    "unless"
+   ],
+   "hint": "a meno che",
+   "why": "Unless means if not: we will have it in the garden if it does not rain.",
+   "why_it": "Unless significa if not: la faremo in giardino se non piove."
+  },
+  {
+   "type": "listen",
+   "title": "Listen to the conversation",
+   "title_it": "Ascolta la conversazione",
+   "en": [
+    "Press Listen. You can listen as many times as you like. Try to find out: What will they eat? Why are the presents going to be small? What will Tom do after Sam answers?"
+   ],
+   "it": [
+    "Premi Ascolta. Puoi riascoltare quante volte vuoi. Cerca di capire: Cosa mangeranno? Perché i regali saranno piccoli? Cosa farà Tom dopo la risposta di Sam?"
+   ],
+   "showText": false,
+   "script": [
+    {
+     "speaker": "Priya",
+     "text": "Tom, have you decided what to cook for New Year's Eve? There will be eight of us.",
+     "it": "Tom, hai deciso cosa cucinare per la notte di Capodanno? Saremo in otto."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Not yet. If we make lasagne, it will be cheaper than a roast, and it's easier too.",
+     "it": "Non ancora. Se facciamo le lasagne, costeranno meno di un arrosto, e sono anche più facili."
+    },
+    {
+     "speaker": "Priya",
+     "text": "Good idea. But Marco doesn't eat meat, so I'll make a vegetable one as well.",
+     "it": "Buona idea. Ma Marco non mangia carne, quindi ne farò anche una con le verdure."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Fine. What about presents? Last year we spent too much.",
+     "it": "Va bene. E i regali? L'anno scorso abbiamo speso troppo."
+    },
+    {
+     "speaker": "Priya",
+     "text": "This year we're going to buy one small gift for everyone. If we spend more than ten pounds each, we'll have no money left in January.",
+     "it": "Quest'anno compreremo un piccolo regalo per tutti. Se spendiamo più di dieci sterline a testa, a gennaio non ci rimarranno soldi."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Agreed. Sam knows a shop with the lowest prices in town. Shall I ask him?",
+     "it": "D'accordo. Sam conosce un negozio con i prezzi più bassi della città. Glielo chiedo io?"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Yes, please. If it's open tomorrow, we'll go together after work.",
+     "it": "Sì, grazie. Se domani è aperto, andremo insieme dopo il lavoro."
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'll text him now. As soon as he answers, I'll call you.",
+     "it": "Gli scrivo adesso. Appena risponde, ti chiamo."
+    },
+    {
+     "speaker": "Priya",
+     "text": "Great. I think it's going to be the best party of the year.",
+     "it": "Perfetto. Penso che sarà la festa più bella dell'anno."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Unless it snows. Then nobody will come!",
+     "it": "A meno che nevichi. Allora non verrà nessuno!"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Don't worry. If it snows, we'll just eat all the lasagne ourselves.",
+     "it": "Non preoccuparti. Se nevica, mangeremo tutte le lasagne da soli."
+    },
+    {
+     "speaker": "Tom",
+     "text": "That's a plan!",
+     "it": "Ottima idea!"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why does Tom suggest lasagne rather than a roast?",
+   "q_it": "Perché Tom propone le lasagne invece di un arrosto?",
+   "options": [
+    "Marco prefers pasta to meat",
+    "It costs less and is easier to make",
+    "They made lasagne last year and everyone liked it",
+    "It is the best dish for eight people"
+   ],
+   "answer": 1,
+   "why": "Tom says lasagne will be cheaper than a roast and easier too. Marco is the reason for a second dish, not for Tom's choice.",
+   "why_it": "Tom dice che le lasagne costeranno meno di un arrosto e sono più facili. Marco è il motivo del secondo piatto, non della scelta di Tom."
+  },
+  {
+   "type": "mcq",
+   "q": "What can we understand about the lasagne Tom wants to make?",
+   "q_it": "Cosa possiamo capire della lasagna che vuole fare Tom?",
+   "options": [
+    "It will be a vegetable one",
+    "It will be Sam's recipe",
+    "It will cost more than a roast",
+    "It will have meat in it"
+   ],
+   "answer": 3,
+   "why": "Priya says she will make a vegetable one as well because Marco does not eat meat. So Tom's lasagne must contain meat.",
+   "why_it": "Priya dice che ne farà anche una con le verdure perché Marco non mangia carne. Quindi la lasagna di Tom contiene carne."
+  },
+  {
+   "type": "mcq",
+   "q": "Why are Priya and Tom going to buy only small gifts?",
+   "q_it": "Perché Priya e Tom compreranno solo regali piccoli?",
+   "options": [
+    "Sam says small gifts are better",
+    "They have very little time to shop",
+    "They want to avoid the problem they had last year and keep some money for January",
+    "Nobody likes big presents"
+   ],
+   "answer": 2,
+   "why": "Last year they spent too much, and Priya says that spending more than ten pounds each will leave no money in January.",
+   "why_it": "L'anno scorso hanno speso troppo, e Priya dice che spendere più di dieci sterline a testa lascerà senza soldi a gennaio."
+  },
+  {
+   "type": "mcq",
+   "q": "What will Priya and Tom do if Sam's shop is open tomorrow?",
+   "q_it": "Cosa faranno Priya e Tom se il negozio di Sam è aperto domani?",
+   "options": [
+    "Tom will go alone after work",
+    "Sam will buy the presents for them",
+    "They will go at lunchtime",
+    "They will go together after work"
+   ],
+   "answer": 3,
+   "why": "Priya says: if it's open tomorrow, we'll go together after work. Nobody goes alone and Sam only knows the shop.",
+   "why_it": "Priya dice: se domani è aperto, andremo insieme dopo il lavoro. Nessuno va da solo e Sam conosce soltanto il negozio."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true?",
+   "q_it": "Quale affermazione NON è vera?",
+   "options": [
+    "There will be eight people at the dinner.",
+    "Sam knows a shop with low prices.",
+    "Priya will call Sam as soon as he answers.",
+    "Last year they spent too much on presents."
+   ],
+   "answer": 2,
+   "why": "Tom will text Sam, and Tom will call Priya when Sam answers. Priya does not call Sam. The other three things are said in the conversation.",
+   "why_it": "Tom scriverà a Sam e chiamerà Priya quando Sam risponde. Priya non chiama Sam. Le altre tre cose sono dette nella conversazione."
+  },
+  {
+   "type": "mcq",
+   "q": "What does Tom mean by 'Unless it snows. Then nobody will come!'?",
+   "q_it": "Cosa intende Tom con 'Unless it snows. Then nobody will come!'?",
+   "options": [
+    "He is joking about the one thing that could spoil the party",
+    "He wants to cancel the party",
+    "He thinks the snow will bring more guests",
+    "He is afraid the shop will be closed"
+   ],
+   "answer": 0,
+   "why": "He says the party will be great unless it snows, and Priya answers with another joke. He is not serious about cancelling.",
+   "why_it": "Dice che la festa sarà bella a meno che nevichi, e Priya risponde con un'altra battuta. Non parla seriamente di annullare."
+  },
+  {
+   "type": "listen",
+   "title": "Listen again with the text",
+   "title_it": "Riascolta con il testo",
+   "en": [
+    "Now read and listen at the same time. Notice if + present simple with will, as soon as, unless, and the comparatives."
+   ],
+   "it": [
+    "Ora leggi e ascolta insieme. Nota if + present simple con will, as soon as, unless e i comparativi."
+   ],
+   "showText": true,
+   "script": [
+    {
+     "speaker": "Priya",
+     "text": "Tom, have you decided what to cook for New Year's Eve? There will be eight of us.",
+     "it": "Tom, hai deciso cosa cucinare per la notte di Capodanno? Saremo in otto."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Not yet. If we make lasagne, it will be cheaper than a roast, and it's easier too.",
+     "it": "Non ancora. Se facciamo le lasagne, costeranno meno di un arrosto, e sono anche più facili."
+    },
+    {
+     "speaker": "Priya",
+     "text": "Good idea. But Marco doesn't eat meat, so I'll make a vegetable one as well.",
+     "it": "Buona idea. Ma Marco non mangia carne, quindi ne farò anche una con le verdure."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Fine. What about presents? Last year we spent too much.",
+     "it": "Va bene. E i regali? L'anno scorso abbiamo speso troppo."
+    },
+    {
+     "speaker": "Priya",
+     "text": "This year we're going to buy one small gift for everyone. If we spend more than ten pounds each, we'll have no money left in January.",
+     "it": "Quest'anno compreremo un piccolo regalo per tutti. Se spendiamo più di dieci sterline a testa, a gennaio non ci rimarranno soldi."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Agreed. Sam knows a shop with the lowest prices in town. Shall I ask him?",
+     "it": "D'accordo. Sam conosce un negozio con i prezzi più bassi della città. Glielo chiedo io?"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Yes, please. If it's open tomorrow, we'll go together after work.",
+     "it": "Sì, grazie. Se domani è aperto, andremo insieme dopo il lavoro."
+    },
+    {
+     "speaker": "Tom",
+     "text": "I'll text him now. As soon as he answers, I'll call you.",
+     "it": "Gli scrivo adesso. Appena risponde, ti chiamo."
+    },
+    {
+     "speaker": "Priya",
+     "text": "Great. I think it's going to be the best party of the year.",
+     "it": "Perfetto. Penso che sarà la festa più bella dell'anno."
+    },
+    {
+     "speaker": "Tom",
+     "text": "Unless it snows. Then nobody will come!",
+     "it": "A meno che nevichi. Allora non verrà nessuno!"
+    },
+    {
+     "speaker": "Priya",
+     "text": "Don't worry. If it snows, we'll just eat all the lasagne ourselves.",
+     "it": "Non preoccuparti. Se nevica, mangeremo tutte le lasagne da soli."
+    },
+    {
+     "speaker": "Tom",
+     "text": "That's a plan!",
+     "it": "Ottima idea!"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "How much is the limit for each gift?",
+   "q_it": "Qual è il limite di spesa per ogni regalo?",
+   "options": [
+    "Five pounds",
+    "Fifteen pounds",
+    "Twenty pounds",
+    "Ten pounds"
+   ],
+   "answer": 3,
+   "why": "You hear: If we spend more than ten pounds each, we'll have no money left in January.",
+   "why_it": "Si sente: If we spend more than ten pounds each, we'll have no money left in January.",
+   "audio": "If we spend more than ten pounds each, we'll have no money left in January."
+  },
+  {
+   "type": "mcq",
+   "q": "What will they do if it snows?",
+   "q_it": "Cosa faranno se nevica?",
+   "options": [
+    "They will eat the lasagne themselves",
+    "They will move the party to Sam's flat",
+    "They will cancel the party",
+    "They will phone all the guests"
+   ],
+   "answer": 0,
+   "why": "You hear: If it snows, we'll just eat all the lasagne ourselves.",
+   "why_it": "Si sente: If it snows, we'll just eat all the lasagne ourselves.",
+   "audio": "If it snows, we'll just eat all the lasagne ourselves."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "If we make lasagne, it will be cheaper than a roast",
+    "If we make lasagne, it'll be cheaper than a roast"
+   ],
+   "hint": "first conditional",
+   "why": "If + present simple (make), will in the result. Cheaper than is the comparative.",
+   "why_it": "If + present simple (make), will nel risultato. Cheaper than è il comparativo.",
+   "audio": "If we make lasagne, it will be cheaper than a roast."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "As soon as he answers, I'll call you",
+    "As soon as he answers, I will call you"
+   ],
+   "hint": "as soon as",
+   "why": "After as soon as we use the present simple (answers), then will in the main part.",
+   "why_it": "Dopo as soon as si usa il present simple (answers), poi will nella frase principale.",
+   "audio": "As soon as he answers, I'll call you."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "Sam knows a shop with the lowest prices in town"
+   ],
+   "hint": "superlative",
+   "why": "The lowest is the superlative of low: the + adjective + -est.",
+   "why_it": "The lowest è il superlativo di low: the + aggettivo + -est.",
+   "audio": "Sam knows a shop with the lowest prices in town."
+  },
+  {
+   "type": "fill",
+   "q": "Type what you hear.",
+   "q_it": "Scrivi ciò che senti.",
+   "answers": [
+    "Last year we spent too much"
+   ],
+   "hint": "past simple",
+   "why": "Last year is a finished time, so we use the past simple: spent.",
+   "why_it": "Last year è un tempo finito, quindi past simple: spent.",
+   "audio": "Last year we spent too much."
+  },
+  {
+   "type": "explain",
+   "title": "Keep listening this week",
+   "title_it": "Continua ad ascoltare questa settimana",
+   "en": [
+    "Choose one short recording at B1 level and listen twice. The first time, listen without help. The second time, read the transcript if there is one.",
+    "BBC Learning English also has the programme 6 Minute English: you can find it in your podcast app."
+   ],
+   "it": [
+    "Scegli una breve registrazione di livello B1 e ascoltala due volte. La prima volta senza aiuti. La seconda leggi la trascrizione, se c'è.",
+    "Anche BBC Learning English ha il programma 6 Minute English: lo trovi nella tua app di podcast."
+   ],
+   "links": [
+    {
+     "label": "British Council LearnEnglish: B1 listening",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/listening/b1",
+     "note": "short recordings at B1 level with exercises"
+    },
+    {
+     "label": "British Council LearnEnglish: Big City Small World",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-series/bcsw",
+     "note": "an audio series about everyday life"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "roast",
+   "it": "arrosto",
+   "ex": "We usually have a roast on Sunday."
+  },
+  {
+   "id": "c2",
+   "en": "lasagne",
+   "it": "lasagne",
+   "ex": "If we make lasagne, everyone will be happy."
+  },
+  {
+   "id": "c3",
+   "en": "gift",
+   "it": "regalo",
+   "ex": "I'm going to buy a small gift for my sister."
+  },
+  {
+   "id": "c4",
+   "en": "to text someone",
+   "it": "mandare un messaggio a qualcuno",
+   "ex": "I'll text you as soon as I leave."
+  },
+  {
+   "id": "c5",
+   "en": "Shall I ...?",
+   "it": "Vuoi che io ...? (offerta)",
+   "ex": "Shall I open the window?"
+  },
+  {
+   "id": "c6",
+   "en": "as soon as",
+   "it": "appena",
+   "ex": "Call me as soon as you arrive."
+  },
+  {
+   "id": "c7",
+   "en": "unless",
+   "it": "a meno che, se non",
+   "ex": "We'll go out unless it rains."
+  },
+  {
+   "id": "c8",
+   "en": "the lowest prices",
+   "it": "i prezzi più bassi",
+   "ex": "This shop has the lowest prices in town."
+  }
+ ]
+}
