@@ -1,0 +1,553 @@
+{
+ "title": "Used to: past habits and past states",
+ "title_it": "Used to: abitudini e situazioni del passato",
+ "goal": "Use used to for past habits and states, choose between used to, the past simple and the present simple with usually, and review modals, countable and uncountable nouns and the other tenses.",
+ "goal_it": "Usare used to per abitudini e situazioni del passato, scegliere tra used to, past simple e present simple con usually, e ripassare modali, numerabili e non numerabili e gli altri tempi.",
+ "minutes": 30,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Used to: past habits and past states",
+   "title_it": "Used to: abitudini e situazioni del passato",
+   "en": [
+    "We use used to for things that were true in the past but are not true now. It can be a past habit (something we did regularly) or a past state (how things were). I used to play the guitar every day. (I don't play now.) There used to be a cinema in this street. (Now there isn't.)",
+    "Form: used to + base verb, the same for every person. She used to live in Rome. They used to work together. Used to has no present form: to talk about the present we use the present simple, often with usually, now or these days. I usually walk to work.",
+    "Used to always suggests a contrast with now: I used to hate vegetables, but now I love them. It is for repeated or long-lasting things, never for one single event."
+   ],
+   "it": [
+    "Usiamo used to per cose che erano vere nel passato ma adesso non lo sono più. Può essere un'abitudine passata (qualcosa che facevamo regolarmente) o una situazione passata (com'erano le cose). I used to play the guitar every day. (Adesso non suono.) There used to be a cinema in this street. (Adesso non c'è più.)",
+    "Forma: used to + verbo base, uguale per tutte le persone. She used to live in Rome. They used to work together. Used to non ha una forma al presente: per il presente si usa il present simple, spesso con usually, now o these days. I usually walk to work.",
+    "Used to suggerisce sempre un contrasto con adesso: I used to hate vegetables, but now I love them. Si usa per cose ripetute o durature, mai per un singolo evento. In italiano corrisponde spesso all'imperfetto: da bambino giocavo a calcio."
+   ],
+   "examples": [
+    {
+     "en": "When I was a child, I used to collect stamps.",
+     "it": "Da bambino collezionavo francobolli."
+    },
+    {
+     "en": "My uncle used to be a pilot.",
+     "it": "Mio zio faceva il pilota (una volta)."
+    },
+    {
+     "en": "We used to go to the beach every summer.",
+     "it": "Andavamo al mare ogni estate."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Used to: negative, questions and common mistakes",
+   "title_it": "Used to: negativa, domande ed errori frequenti",
+   "en": [
+    "Negative: didn't use to + base verb. I didn't use to like fish. After did or didn't the verb goes back to the base form, so we write use, not used. Not: I didn't used to like fish.",
+    "Questions: Did + subject + use to + base verb? Did you use to live here? What did you use to do at weekends? Short answers: Yes, I did. No, I didn't.",
+    "You can also say never used to: I never used to eat breakfast. In speech, used to sounds like 'yoost-to'. Remember: the spelling used to (with -d) only appears in positive sentences."
+   ],
+   "it": [
+    "Negativa: didn't use to + verbo base. I didn't use to like fish. Dopo did o didn't il verbo torna alla forma base, quindi si scrive use, non used. Non: I didn't used to like fish.",
+    "Domande: Did + soggetto + use to + verbo base? Did you use to live here? What did you use to do at weekends? Risposte brevi: Yes, I did. No, I didn't.",
+    "Si può dire anche never used to: I never used to eat breakfast. Nel parlato used to si pronuncia 'iust-tu'. Ricorda: la forma con la -d (used to) compare solo nelle frasi positive."
+   ],
+   "examples": [
+    {
+     "en": "I didn't use to drink coffee.",
+     "it": "Non bevevo caffè (una volta)."
+    },
+    {
+     "en": "Did you use to have a dog?",
+     "it": "Avevi un cane (una volta)?"
+    },
+    {
+     "en": "Where did they use to live?",
+     "it": "Dove abitavano una volta?"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Used to, past simple or present simple?",
+   "title_it": "Used to, past simple o present simple?",
+   "en": [
+    "The most important question is: which tense do I need? Used to is for a past habit or state that is now over. The past simple is for one finished event, or for something with a precise time or a number of times. The present simple (with usually) is for what happens regularly now.",
+    "Used to cannot go with a precise time or a number of times. Not: I used to go to Paris three times. Not: We used to visit Rome last weekend. Say: I went to Paris three times. We visited Rome last weekend.",
+    "Sometimes both used to and the past simple are possible, for example for a long finished period: We lived in Leeds for ten years. Used to is better when you want to stress the contrast with now: We used to live in Leeds (but we don't now)."
+   ],
+   "it": [
+    "La domanda più importante è: quale tempo mi serve? Used to si usa per un'abitudine o una situazione passata che ora è finita. Il past simple per un evento finito, o per qualcosa con un momento preciso o un numero di volte. Il present simple (con usually) per quello che succede regolarmente adesso.",
+    "Used to non si usa con un momento preciso o con un numero di volte. Non: I used to go to Paris three times. Non: We used to visit Rome last weekend. Si dice: I went to Paris three times. We visited Rome last weekend.",
+    "A volte sono possibili sia used to sia il past simple, per esempio per un lungo periodo finito: We lived in Leeds for ten years. Used to è meglio quando vuoi sottolineare il contrasto con adesso: We used to live in Leeds (ma ora no)."
+   ],
+   "table": {
+    "head": [
+     "Tense",
+     "Use",
+     "Example"
+    ],
+    "rows": [
+     [
+      "used to + verb",
+      "past habit or state, now finished",
+      "I used to cycle to school."
+     ],
+     [
+      "past simple",
+      "one event, precise time, number of times",
+      "I cycled to school yesterday."
+     ],
+     [
+      "present simple + usually",
+      "regular habit now",
+      "I usually take the bus."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I used to run every morning, but now I usually swim.",
+     "it": "Correvo ogni mattina, ma adesso di solito nuoto."
+    },
+    {
+     "en": "I ran ten kilometres last Sunday.",
+     "it": "Domenica scorsa ho corso dieci chilometri."
+    },
+    {
+     "en": "She went to Spain twice last year.",
+     "it": "L'anno scorso è andata in Spagna due volte."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Be used to + -ing, and would for past habits",
+   "title_it": "Be used to + -ing e would per le abitudini passate",
+   "en": [
+    "Be careful: be used to is a different structure. I'm used to getting up early means 'it is normal for me now, I am accustomed to it'. After be used to we use an -ing form or a noun. I'm used to the cold. She isn't used to driving on the left. Compare: I used to get up early (past habit, not now) and I'm used to getting up early (it is normal now).",
+    "We can also use would for repeated actions in the past, especially in stories: When I was little, we would visit my grandma every Sunday. But would does not work for states. Not: There would be a cinema here. For states (be, have, like, live, know) use used to.",
+    "Quick check: if you can add 'in the past, but not now', use used to + base verb. If you mean 'it is normal for me', use be used to + -ing."
+   ],
+   "it": [
+    "Attenzione: be used to è una struttura diversa. I'm used to getting up early significa 'per me è normale adesso, ci sono abituato'. Dopo be used to si usa la forma in -ing o un nome. I'm used to the cold. She isn't used to driving on the left. Confronta: I used to get up early (abitudine passata, ora no) e I'm used to getting up early (adesso è normale).",
+    "Per le azioni ripetute nel passato, soprattutto nei racconti, si può usare anche would: When I was little, we would visit my grandma every Sunday. Ma would non funziona per le situazioni (stati). Non: There would be a cinema here. Per gli stati (be, have, like, live, know) si usa used to.",
+    "Controllo veloce: se puoi aggiungere 'nel passato, ma ora no', usa used to + verbo base. Se intendi 'per me è normale', usa be used to + -ing."
+   ],
+   "examples": [
+    {
+     "en": "I'm used to working at night.",
+     "it": "Sono abituato a lavorare di notte."
+    },
+    {
+     "en": "He isn't used to the heat yet.",
+     "it": "Non è ancora abituato al caldo."
+    },
+    {
+     "en": "In winter we would stay at home and play cards.",
+     "it": "In inverno restavamo a casa a giocare a carte."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "When I was a child, I ___ in a small village.",
+   "q_it": "Quando ero bambino, abitavo in un piccolo villaggio.",
+   "options": [
+    "use to live",
+    "was used to live",
+    "used to live",
+    "am used to live"
+   ],
+   "answer": 2,
+   "why": "Past state that is now finished: used to + base verb.",
+   "why_it": "Situazione passata ormai finita: used to + verbo base."
+  },
+  {
+   "type": "fill",
+   "q": "We ___ (play) football in the street every afternoon when we were kids.",
+   "q_it": "Giocavamo a calcio in strada ogni pomeriggio quando eravamo bambini.",
+   "answers": [
+    "used to play"
+   ],
+   "hint": "used to + verbo base",
+   "why": "A regular past habit that does not happen now: used to play.",
+   "why_it": "Un'abitudine regolare del passato che adesso non c'è più: used to play."
+  },
+  {
+   "type": "fill",
+   "q": "My grandfather ___ (not / like) coffee, but now he drinks three cups a day.",
+   "q_it": "Mio nonno non amava il caffè, ma ora ne beve tre tazze al giorno.",
+   "answers": [
+    "didn't use to like",
+    "did not use to like",
+    "never used to like"
+   ],
+   "hint": "negativa con used to",
+   "why": "Negative: didn't use to + base verb. After didn't the verb is use, not used.",
+   "why_it": "Negativa: didn't use to + verbo base. Dopo didn't il verbo è use, non used."
+  },
+  {
+   "type": "fill",
+   "q": "What ___ you use to do on Sundays when you were a child?",
+   "q_it": "Che cosa facevi di solito la domenica quando eri bambino?",
+   "answers": [
+    "did"
+   ],
+   "hint": "domanda, passato",
+   "why": "Questions about past habits use did + subject + use to + base verb.",
+   "why_it": "Le domande sulle abitudini passate usano did + soggetto + use to + verbo base."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: she used to work in a bank.",
+   "q_it": "Riordina le parole: lavorava in banca (una volta).",
+   "words": [
+    "She",
+    "used",
+    "to",
+    "work",
+    "in",
+    "a",
+    "bank"
+   ],
+   "answers": [
+    "She used to work in a bank",
+    "She used to work in a bank."
+   ],
+   "why": "Subject + used to + base verb + the rest.",
+   "why_it": "Soggetto + used to + verbo base + il resto."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: did you use to walk to school?",
+   "q_it": "Riordina le parole: andavi a scuola a piedi?",
+   "words": [
+    "Did",
+    "you",
+    "use",
+    "to",
+    "walk",
+    "to",
+    "school"
+   ],
+   "answers": [
+    "Did you use to walk to school",
+    "Did you use to walk to school?"
+   ],
+   "why": "Did + subject + use to + base verb. After did, use has no -d.",
+   "why_it": "Did + soggetto + use to + verbo base. Dopo did, use non ha la -d."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "I didn't used to eat fish.",
+    "I didn't use to eat fish.",
+    "I not used to eat fish.",
+    "I don't use to eat fish."
+   ],
+   "answer": 1,
+   "why": "Negative past habit: didn't use to. After didn't the verb has no -d. I don't use to is not a correct form.",
+   "why_it": "Abitudine passata negativa: didn't use to. Dopo didn't il verbo non ha la -d. I don't use to non è una forma corretta."
+  },
+  {
+   "type": "fill",
+   "q": "There ___ (be) a cinema in this street, but it closed ten years ago.",
+   "q_it": "C'era un cinema in questa strada, ma ha chiuso dieci anni fa.",
+   "answers": [
+    "used to be"
+   ],
+   "hint": "situazione passata, used to",
+   "why": "A past state that is now over: there used to be.",
+   "why_it": "Una situazione passata ormai finita: there used to be."
+  },
+  {
+   "type": "order",
+   "q": "Order the words: we didn't use to have a car.",
+   "q_it": "Riordina le parole: non avevamo l'auto (una volta).",
+   "words": [
+    "We",
+    "didn't",
+    "use",
+    "to",
+    "have",
+    "a",
+    "car"
+   ],
+   "answers": [
+    "We didn't use to have a car",
+    "We didn't use to have a car."
+   ],
+   "why": "Subject + didn't + use to + base verb + the rest.",
+   "why_it": "Soggetto + didn't + use to + verbo base + il resto."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ to the dentist last Tuesday.",
+   "q_it": "Martedì scorso sono andato dal dentista.",
+   "options": [
+    "used to go",
+    "went",
+    "was going",
+    "use to go"
+   ],
+   "answer": 1,
+   "why": "One single event with a precise time (last Tuesday): past simple. Used to is for repeated habits, not for one event.",
+   "why_it": "Un solo evento con un momento preciso (last Tuesday): past simple. Used to è per le abitudini ripetute, non per un evento singolo."
+  },
+  {
+   "type": "fill",
+   "q": "My sister usually ___ (go) to work by train now, but she used to drive.",
+   "q_it": "Mia sorella di solito va al lavoro in treno adesso, ma una volta guidava.",
+   "answers": [
+    "goes"
+   ],
+   "hint": "present simple, she",
+   "why": "Usually and now point to a present habit: present simple with -s. Used to is only for the past.",
+   "why_it": "Usually e now indicano un'abitudine presente: present simple con -s. Used to è solo per il passato."
+  },
+  {
+   "type": "mcq",
+   "q": "Last summer we ___ at a lovely hotel in Cornwall.",
+   "q_it": "L'estate scorsa abbiamo soggiornato in un bell'albergo in Cornovaglia.",
+   "options": [
+    "stayed",
+    "used to stay",
+    "are staying",
+    "use to stay"
+   ],
+   "answer": 0,
+   "why": "Last summer is a precise finished time and it was one holiday, so we use the past simple. Used to would suggest a regular habit.",
+   "why_it": "Last summer è un momento preciso e finito e si tratta di una sola vacanza, quindi past simple. Used to suggerirebbe un'abitudine regolare."
+  },
+  {
+   "type": "fill",
+   "q": "When I was young, I ___ (not / watch) much TV, but now I watch it every night.",
+   "q_it": "Da giovane non guardavo molto la TV, ma adesso la guardo ogni sera.",
+   "answers": [
+    "didn't use to watch",
+    "did not use to watch",
+    "didn't watch",
+    "did not watch"
+   ],
+   "hint": "negativa, passato",
+   "why": "A past habit that has changed: didn't use to watch. The past simple didn't watch is also possible, but used to stresses the contrast with now.",
+   "why_it": "Un'abitudine passata che è cambiata: didn't use to watch. Anche il past simple didn't watch è possibile, ma used to sottolinea il contrasto con adesso."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is about a past habit that is now finished?",
+   "q_it": "Quale frase parla di un'abitudine passata ormai finita?",
+   "options": [
+    "I usually have tea at breakfast.",
+    "I am having tea at breakfast.",
+    "I have had tea at breakfast.",
+    "I used to have tea at breakfast, but now I have coffee."
+   ],
+   "answer": 3,
+   "why": "Used to + contrast with now (but now I have coffee) shows a finished habit. Usually is a present habit.",
+   "why_it": "Used to + contrasto con adesso (but now I have coffee) indica un'abitudine finita. Usually è un'abitudine presente."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "q_it": "Quale frase NON è corretta?",
+   "options": [
+    "She used to have a bike, but she sold it.",
+    "He used to go to bed late every night.",
+    "We used to visit Rome last weekend.",
+    "They used to live next door."
+   ],
+   "answer": 2,
+   "why": "Last weekend is a precise time and one event: we visited Rome last weekend. Used to cannot go with a precise time.",
+   "why_it": "Last weekend è un momento preciso e un evento singolo: we visited Rome last weekend. Used to non si usa con un momento preciso."
+  },
+  {
+   "type": "fill",
+   "q": "Yesterday I ___ (see) an old school friend in town.",
+   "q_it": "Ieri ho visto un vecchio compagno di scuola in città.",
+   "answers": [
+    "saw"
+   ],
+   "hint": "past simple di see",
+   "why": "Yesterday = one finished event: past simple. See is irregular: saw.",
+   "why_it": "Yesterday = un evento finito: past simple. See è irregolare: saw."
+  },
+  {
+   "type": "fill",
+   "q": "When I was ten, I ___ the piano every day. (used to)",
+   "q_it": "A dieci anni suonavo il pianoforte ogni giorno.",
+   "answers": [
+    "used to play"
+   ],
+   "hint": "used to + verbo base",
+   "why": "Every day in the past, now finished: used to play.",
+   "why_it": "Ogni giorno nel passato, ora finito: used to play."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm not used to ___ so early.",
+   "q_it": "Non sono abituato ad alzarmi così presto.",
+   "options": [
+    "get up",
+    "getting up",
+    "got up",
+    "to get up"
+   ],
+   "answer": 1,
+   "why": "Be used to (accustomed to) is followed by an -ing form: I'm not used to getting up.",
+   "why_it": "Be used to (abituato a) è seguito dalla forma in -ing: I'm not used to getting up."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ wear a seat belt in a car. It is the law.",
+   "q_it": "In auto bisogna allacciare la cintura. È la legge.",
+   "options": [
+    "should",
+    "must",
+    "can",
+    "don't have to"
+   ],
+   "answer": 1,
+   "why": "A rule or law = must. Should is only advice, can is permission, don't have to means it is not necessary.",
+   "why_it": "Una regola o una legge = must. Should è solo un consiglio, can un permesso, don't have to significa che non è necessario."
+  },
+  {
+   "type": "fill",
+   "q": "Tomorrow is a holiday, so we ___ get up early.",
+   "q_it": "Domani è festa, quindi non dobbiamo alzarci presto.",
+   "answers": [
+    "don't have to",
+    "do not have to"
+   ],
+   "hint": "non è necessario",
+   "why": "No obligation = don't have to. Not mustn't, which means it is forbidden.",
+   "why_it": "Nessun obbligo = don't have to. Non mustn't, che significa che è vietato."
+  },
+  {
+   "type": "mcq",
+   "q": "Can you give me some ___ about trains to Leeds?",
+   "q_it": "Mi puoi dare qualche informazione sui treni per Leeds?",
+   "options": [
+    "informations",
+    "an information",
+    "information",
+    "a information"
+   ],
+   "answer": 2,
+   "why": "Information is uncountable: no plural, no a / an.",
+   "why_it": "Information è non numerabile: niente plurale, niente a / an."
+  },
+  {
+   "type": "fill",
+   "q": "I haven't got ___ luggage, just a small bag.",
+   "q_it": "Non ho molti bagagli, solo una borsa piccola.",
+   "answers": [
+    "much",
+    "any"
+   ],
+   "hint": "una parola",
+   "why": "Luggage is uncountable: much or any in a negative sentence, not many.",
+   "why_it": "Luggage è non numerabile: much o any in una frase negativa, non many."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ for this company since 2020.",
+   "q_it": "Lavoro per questa azienda dal 2020.",
+   "options": [
+    "have worked",
+    "worked",
+    "work",
+    "am working"
+   ],
+   "answer": 0,
+   "why": "Since + a starting point, and it is still true now: present perfect.",
+   "why_it": "Since + un punto di partenza, e vale ancora adesso: present perfect."
+  },
+  {
+   "type": "fill",
+   "q": "While I ___ (wait) for the bus, it started to rain.",
+   "q_it": "Mentre aspettavo l'autobus, ha cominciato a piovere.",
+   "answers": [
+    "was waiting"
+   ],
+   "hint": "past continuous",
+   "why": "A longer action in progress (while) interrupted by a short one (started): past continuous.",
+   "why_it": "Un'azione più lunga in corso (while) interrotta da una breve (started): past continuous."
+  },
+  {
+   "type": "mcq",
+   "q": "If it ___ tomorrow, we will stay at home.",
+   "q_it": "Se domani piove, resteremo a casa.",
+   "options": [
+    "will rain",
+    "rains",
+    "is raining",
+    "rained"
+   ],
+   "answer": 1,
+   "why": "First conditional: if + present simple, will + base verb. No will after if.",
+   "why_it": "First conditional: if + present simple, will + verbo base. Niente will dopo if."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "used to + base verb",
+   "it": "abitudine o situazione del passato, ora finita",
+   "ex": "I used to live in Milan."
+  },
+  {
+   "id": "c2",
+   "en": "didn't use to + base verb",
+   "it": "negativa di used to",
+   "ex": "We didn't use to have a TV."
+  },
+  {
+   "id": "c3",
+   "en": "Did you use to ...?",
+   "it": "domanda con used to",
+   "ex": "Did you use to play an instrument?"
+  },
+  {
+   "id": "c4",
+   "en": "be used to + -ing",
+   "it": "essere abituato a",
+   "ex": "I'm used to waking up early."
+  },
+  {
+   "id": "c5",
+   "en": "when I was a child",
+   "it": "quando ero bambino",
+   "ex": "When I was a child, I used to climb trees."
+  },
+  {
+   "id": "c6",
+   "en": "years ago",
+   "it": "anni fa",
+   "ex": "Years ago, this shop used to be a bank."
+  },
+  {
+   "id": "c7",
+   "en": "these days / nowadays",
+   "it": "oggi, al giorno d'oggi",
+   "ex": "These days I usually cook at home."
+  },
+  {
+   "id": "c8",
+   "en": "a habit",
+   "it": "un'abitudine",
+   "ex": "Biting your nails is a bad habit."
+  },
+  {
+   "id": "c9",
+   "en": "to be over (finished)",
+   "it": "essere finito",
+   "ex": "That time of my life is over."
+  },
+  {
+   "id": "c10",
+   "en": "not any more / no longer",
+   "it": "non più",
+   "ex": "I don't smoke any more."
+  }
+ ]
+}
