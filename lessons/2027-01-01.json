@@ -1,0 +1,652 @@
+{
+ "title": "Writing: A New Year card and three resolutions",
+ "title_it": "Scrittura: un biglietto di Capodanno e tre buoni propositi",
+ "goal": "Write a New Year card with three resolutions, using going to, will and the first conditional.",
+ "goal_it": "Scrivere un biglietto di Capodanno con tre buoni propositi, usando going to, will e il first conditional.",
+ "minutes": 30,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Today: a New Year card and three resolutions",
+   "title_it": "Oggi: un biglietto di auguri e tre buoni propositi",
+   "en": [
+    "Today you write a short card or message for the new year. You say thank you, you wish your friend a good year, and you tell three resolutions: things you want to do in the new year.",
+    "You use three structures from this week and the last one: going to for plans you have already decided, will for promises and decisions, and the first conditional (if + present simple, will) for resolutions that depend on something. It is a light lesson: enjoy it."
+   ],
+   "it": [
+    "Oggi scrivi un breve biglietto o messaggio per l'anno nuovo. Dici grazie, auguri un buon anno al tuo amico e racconti tre buoni propositi: cose che vuoi fare nell'anno nuovo.",
+    "Usi tre strutture di questa settimana e della precedente: going to per i progetti già decisi, will per promesse e decisioni, e il first conditional (if + present simple, will) per i propositi che dipendono da qualcosa. È una lezione leggera: divertiti."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Words for a New Year message",
+   "title_it": "Parole per un messaggio di Capodanno",
+   "en": [
+    "These words and phrases make your card sound natural in British English. Learn five of them and use them in your task."
+   ],
+   "it": [
+    "Queste parole e frasi rendono naturale il tuo biglietto in inglese britannico. Impara cinque di queste e usale nel compito."
+   ],
+   "table": {
+    "head": [
+     "English",
+     "Italiano"
+    ],
+    "rows": [
+     [
+      "Happy New Year!",
+      "Buon anno!"
+     ],
+     [
+      "Best wishes for the new year",
+      "I migliori auguri per l'anno nuovo"
+     ],
+     [
+      "a resolution",
+      "un buon proposito"
+     ],
+     [
+      "to keep a resolution",
+      "mantenere un proposito"
+     ],
+     [
+      "to give up (sweets)",
+      "smettere con (i dolci)"
+     ],
+     [
+      "to take up (a hobby)",
+      "iniziare (un hobby)"
+     ],
+     [
+      "to stay in touch",
+      "restare in contatto"
+     ],
+     [
+      "I hope you have a lovely year",
+      "Spero che tu abbia un anno splendido"
+     ],
+     [
+      "Thank you for your lovely card",
+      "Grazie per il tuo bellissimo biglietto"
+     ],
+     [
+      "With love and best wishes",
+      "Con affetto e i migliori auguri"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "explain",
+   "title": "Model card",
+   "title_it": "Biglietto modello",
+   "en": [
+    "Dear Marta,",
+    "Happy New Year! Thank you for your lovely card, it really made me smile. Last year was busy, but we had some great moments together, and I hope you had a good one too.",
+    "This year I have three resolutions. First, I am going to learn the guitar, because I bought one in December. Second, I will walk to work twice a week, I promise! Third, if I save enough money, I will visit Scotland in the summer. I would love to see you before then, so let's stay in touch.",
+    "I hope 2027 is full of good news for you and your family.",
+    "With love and best wishes,",
+    "Luca"
+   ],
+   "it": [
+    "Cara Marta,",
+    "Buon anno! Grazie per il tuo bellissimo biglietto, mi ha fatto sorridere. L'anno scorso è stato pieno di impegni, ma abbiamo avuto bei momenti insieme e spero che anche per te sia stato un buon anno.",
+    "Quest'anno ho tre propositi. Primo, imparerò a suonare la chitarra, perché ne ho comprata una a dicembre. Secondo, andrò al lavoro a piedi due volte a settimana, lo prometto! Terzo, se risparmio abbastanza, andrò in Scozia in estate. Mi piacerebbe vederti prima di allora, quindi restiamo in contatto.",
+    "Spero che il 2027 sia pieno di buone notizie per te e la tua famiglia.",
+    "Con affetto e i migliori auguri,",
+    "Luca"
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Toolbox: which structure for which job?",
+   "title_it": "Cassetta degli attrezzi: quale struttura per quale scopo?",
+   "en": [
+    "GOING TO: a plan or intention you have already decided. I am going to learn the guitar. We are going to start a new course in February.",
+    "WILL: a promise, an offer or a decision made now. I will walk to work twice a week. I promise I will call you more often.",
+    "FIRST CONDITIONAL: a resolution that depends on a condition. If + present simple, will + base verb. If I save enough money, I will visit Scotland. Never use will after if: not 'If I will save'.",
+    "PAST SIMPLE and PRESENT PERFECT: to look back. Last year I did not read many books. I haven't been to Edinburgh yet."
+   ],
+   "it": [
+    "GOING TO: un piano o un'intenzione già decisi. Imparerò la chitarra. Inizieremo un nuovo corso a febbraio.",
+    "WILL: una promessa, un'offerta o una decisione presa adesso. Andrò al lavoro a piedi due volte a settimana. Prometto che ti chiamerò più spesso.",
+    "FIRST CONDITIONAL: un proposito che dipende da una condizione. If + present simple, will + forma base. Se risparmio abbastanza, andrò in Scozia. Mai will dopo if: non 'If I will save'.",
+    "PAST SIMPLE e PRESENT PERFECT: per guardare indietro. L'anno scorso non ho letto molti libri. Non sono ancora stato a Edimburgo."
+   ],
+   "examples": [
+    {
+     "en": "I am going to take up yoga in January.",
+     "it": "Inizierò yoga a gennaio."
+    },
+    {
+     "en": "If I get up earlier, I will have time for breakfast.",
+     "it": "Se mi alzo prima, avrò il tempo per la colazione."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Good resolutions and linking words",
+   "title_it": "Buoni propositi e parole di collegamento",
+   "en": [
+    "A good resolution is specific. 'I will be better' is vague. 'I will walk to work twice a week' is clear: you can check it.",
+    "Link your ideas: because (reason), so (result), but (contrast), and, also. Use first, second, third for your three resolutions.",
+    "Useful closings for friends: With love and best wishes, / All the best, / Lots of love. Do not use 'Yours faithfully' for a friend."
+   ],
+   "it": [
+    "Un buon proposito è preciso. 'Sarò migliore' è vago. 'Andrò al lavoro a piedi due volte a settimana' è chiaro: si può controllare.",
+    "Collega le idee: because (motivo), so (risultato), but (contrasto), and, also. Usa first, second, third per i tre propositi.",
+    "Chiusure utili per gli amici: With love and best wishes, / All the best, / Lots of love. Non usare 'Yours faithfully' con un amico."
+   ]
+  },
+  {
+   "type": "explain",
+   "title": "Checklist before you write",
+   "title_it": "Controlla prima di scrivere",
+   "en": [
+    "1. Greeting and thank you (Dear..., Thank you for...).",
+    "2. Wish for the new year (Happy New Year! I hope...).",
+    "3. Three resolutions: one with going to, one with will, one with if + present simple, will.",
+    "4. One sentence about last year (past simple or present perfect).",
+    "5. At least two linking words (because, so, but).",
+    "6. A friendly closing and your name.",
+    "7. After if: present simple, never will. After going to: base verb."
+   ],
+   "it": [
+    "1. Saluto e ringraziamento (Dear..., Thank you for...).",
+    "2. Augurio per l'anno nuovo (Happy New Year! I hope...).",
+    "3. Tre propositi: uno con going to, uno con will, uno con if + present simple, will.",
+    "4. Una frase sull'anno scorso (past simple o present perfect).",
+    "5. Almeno due parole di collegamento (because, so, but).",
+    "6. Una chiusura amichevole e il tuo nome.",
+    "7. Dopo if: present simple, mai will. Dopo going to: forma base."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "It is 1 January. Which message is best for a friend?",
+   "q_it": "È il 1 gennaio. Quale messaggio è il migliore per un amico?",
+   "options": [
+    "Happy Christmas and best wishes for your exam!",
+    "Happy New Year! I hope 2027 is a great year for you.",
+    "Happy birthday! I hope the new year is great.",
+    "Merry Christmas next week and good luck!"
+   ],
+   "answer": 1,
+   "why": "Happy New Year! is the greeting for 1 January, and I hope + a clause is a natural wish.",
+   "why_it": "Happy New Year! è l'augurio per il 1 gennaio e I hope + frase è un augurio naturale."
+  },
+  {
+   "type": "mcq",
+   "q": "I will start a new course ___ January.",
+   "q_it": "Inizierò un nuovo corso ___ gennaio.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "answer": 2,
+   "why": "We use in with months: in January, in March.",
+   "why_it": "Con i mesi si usa in: in January, in March."
+  },
+  {
+   "type": "fill",
+   "q": "This year I ___ learn to cook Italian food. I promise!",
+   "q_it": "Quest'anno imparerò a cucinare italiano. Lo prometto!",
+   "answers": [
+    "will",
+    "'ll"
+   ],
+   "hint": "will",
+   "why": "A promise uses will + base verb.",
+   "why_it": "Una promessa usa will + forma base."
+  },
+  {
+   "type": "mcq",
+   "q": "I have already bought the running shoes. I ___ start running next week.",
+   "q_it": "Ho già comprato le scarpe da corsa. ___ a correre la prossima settimana.",
+   "options": [
+    "am going to",
+    "will",
+    "would",
+    "start to"
+   ],
+   "answer": 0,
+   "why": "The decision is already made and there is evidence (the shoes), so we use am going to. 'Would' is not a future form here.",
+   "why_it": "La decisione è già presa e c'è una prova (le scarpe), quindi si usa am going to. Would qui non è un futuro."
+  },
+  {
+   "type": "fill",
+   "q": "We have decided: we ___ (go) to the gym every Tuesday this year.",
+   "q_it": "Abbiamo deciso: quest'anno andremo in palestra ogni martedì.",
+   "answers": [
+    "are going to go",
+    "'re going to go",
+    "are going to"
+   ],
+   "hint": "going to",
+   "why": "A plan already decided: subject + am/is/are + going to + base verb.",
+   "why_it": "Un piano già deciso: soggetto + am/is/are + going to + forma base."
+  },
+  {
+   "type": "mcq",
+   "q": "Your friend says: 'I want to read more, but I don't know which book.' You answer: 'I ___ lend you mine!'",
+   "q_it": "Il tuo amico dice: 'Voglio leggere di più, ma non so quale libro.' Rispondi: '___ il mio in prestito!'",
+   "options": [
+    "am going to",
+    "have",
+    "would to",
+    "will"
+   ],
+   "answer": 3,
+   "why": "You decide at the moment of speaking, as an offer: will. Going to is for plans made before.",
+   "why_it": "Decidi nel momento in cui parli, come offerta: will. Going to è per i piani presi prima."
+  },
+  {
+   "type": "fill",
+   "q": "If I ___ (save) money every month, I will buy a bike in the summer.",
+   "q_it": "Se risparmio soldi ogni mese, comprerò una bici in estate.",
+   "answers": [
+    "save"
+   ],
+   "hint": "present simple",
+   "why": "After if we use the present simple, even for the future.",
+   "why_it": "Dopo if si usa il present simple, anche per il futuro."
+  },
+  {
+   "type": "fill",
+   "q": "If it ___ (not / rain) tomorrow, we will go for a walk.",
+   "q_it": "Se domani non piove, faremo una passeggiata.",
+   "answers": [
+    "doesn't rain",
+    "does not rain"
+   ],
+   "hint": "present simple, negative",
+   "why": "After if: present simple. Negative with it: doesn't + base verb.",
+   "why_it": "Dopo if: present simple. Negativa con it: doesn't + forma base."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "q_it": "Quale frase è corretta?",
+   "options": [
+    "If I have time, I will call you.",
+    "If I will have time, I will call you.",
+    "If I would have time, I call you.",
+    "If I have time, I would call you."
+   ],
+   "answer": 0,
+   "why": "First conditional: if + present simple, will + base verb. No will and no would after if here.",
+   "why_it": "First conditional: if + present simple, will + forma base. Qui niente will né would dopo if."
+  },
+  {
+   "type": "fill",
+   "q": "I will be healthier if I ___ (eat) less sugar.",
+   "q_it": "Sarò più sano se mangio meno zucchero.",
+   "answers": [
+    "eat"
+   ],
+   "hint": "present simple",
+   "why": "The if-clause can come second: the verb after if is still in the present simple.",
+   "why_it": "La frase con if può stare anche dopo: il verbo dopo if resta al present simple."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "I",
+    "am",
+    "going",
+    "to",
+    "learn",
+    "Spanish",
+    "this",
+    "year"
+   ],
+   "answers": [
+    "I am going to learn Spanish this year",
+    "This year I am going to learn Spanish"
+   ],
+   "why": "Plan: I am going to + base verb. The time phrase can go at the end or at the start.",
+   "why_it": "Piano: I am going to + forma base. L'indicazione di tempo può stare in fondo o all'inizio."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "If",
+    "I",
+    "practise",
+    "every",
+    "day",
+    "I",
+    "will",
+    "speak",
+    "better"
+   ],
+   "answers": [
+    "If I practise every day I will speak better",
+    "I will speak better if I practise every day"
+   ],
+   "why": "First conditional: if + present simple, then will + base verb. The two parts can swap places.",
+   "why_it": "First conditional: if + present simple, poi will + forma base. Le due parti possono scambiarsi."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "Happy",
+    "New",
+    "Year",
+    "to",
+    "you",
+    "and",
+    "your",
+    "family"
+   ],
+   "answers": [
+    "Happy New Year to you and your family"
+   ],
+   "why": "A fixed greeting: Happy New Year to you and your family.",
+   "why_it": "Un augurio fisso: Happy New Year to you and your family."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "Next",
+    "year",
+    "we",
+    "are",
+    "going",
+    "to",
+    "visit",
+    "Scotland"
+   ],
+   "answers": [
+    "Next year we are going to visit Scotland",
+    "We are going to visit Scotland next year"
+   ],
+   "why": "Plan with going to; the time phrase can go first or last.",
+   "why_it": "Piano con going to; l'indicazione di tempo può stare all'inizio o alla fine."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "If",
+    "I",
+    "wake",
+    "up",
+    "early",
+    "I",
+    "will",
+    "go",
+    "for",
+    "a",
+    "run"
+   ],
+   "answers": [
+    "If I wake up early I will go for a run",
+    "I will go for a run if I wake up early"
+   ],
+   "why": "If + present simple (wake up), then will + base verb (go).",
+   "why_it": "If + present simple (wake up), poi will + forma base (go)."
+  },
+  {
+   "type": "mcq",
+   "q": "I want to sleep more, ___ I am going to turn off my phone at ten o'clock.",
+   "q_it": "Voglio dormire di più, ___ spegnerò il telefono alle dieci.",
+   "options": [
+    "but",
+    "because",
+    "so",
+    "if"
+   ],
+   "answer": 2,
+   "why": "The second part is the result of the first: so.",
+   "why_it": "La seconda parte è il risultato della prima: so."
+  },
+  {
+   "type": "fill",
+   "q": "I will not buy new clothes this winter ___ I want to save money.",
+   "q_it": "Non comprerò vestiti nuovi quest'inverno ___ voglio risparmiare.",
+   "answers": [
+    "because"
+   ],
+   "hint": "because / so",
+   "why": "The second part is the reason: because.",
+   "why_it": "La seconda parte è il motivo: because."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence has a mistake?",
+   "q_it": "Quale frase contiene un errore?",
+   "options": [
+    "If I finish early, I will call you.",
+    "If I will finish early, I will call you.",
+    "I am going to start yoga in February.",
+    "I will help you with the move."
+   ],
+   "answer": 1,
+   "why": "After if we do not use will: 'If I finish early'.",
+   "why_it": "Dopo if non si usa will: 'If I finish early'."
+  },
+  {
+   "type": "mcq",
+   "q": "Which is the best resolution?",
+   "q_it": "Qual è il miglior proposito?",
+   "options": [
+    "I will be a better person.",
+    "I will change everything.",
+    "I will do more things.",
+    "I will walk to work three times a week."
+   ],
+   "answer": 3,
+   "why": "A good resolution is specific and you can check it: three times a week.",
+   "why_it": "Un buon proposito è preciso e verificabile: tre volte a settimana."
+  },
+  {
+   "type": "fill",
+   "q": "Don't worry, I ___ (not / forget) your birthday this year.",
+   "q_it": "Non preoccuparti, quest'anno non dimenticherò il tuo compleanno.",
+   "answers": [
+    "won't forget",
+    "will not forget"
+   ],
+   "hint": "will, negative",
+   "why": "A promise in the negative: won't + base verb.",
+   "why_it": "Una promessa in negativo: won't + forma base."
+  },
+  {
+   "type": "mcq",
+   "q": "Last year I ___ the gym only three times, so this year I will go more.",
+   "q_it": "L'anno scorso ___ in palestra solo tre volte, quindi quest'anno ci andrò di più.",
+   "options": [
+    "go to",
+    "went to",
+    "have gone to",
+    "was going to"
+   ],
+   "answer": 1,
+   "why": "Last year is a finished time: past simple.",
+   "why_it": "Last year è un tempo finito: past simple."
+  },
+  {
+   "type": "fill",
+   "q": "Last year I ___ (not / read) many books, but this year I am going to read more.",
+   "q_it": "L'anno scorso non ho letto molti libri, ma quest'anno ne leggerò di più.",
+   "answers": [
+    "didn't read",
+    "did not read"
+   ],
+   "hint": "past simple, negative",
+   "why": "Finished time (last year): past simple. Negative: didn't + base verb.",
+   "why_it": "Tempo finito (last year): past simple. Negativa: didn't + forma base."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ to Edinburgh yet, so this year I am going to visit it.",
+   "q_it": "Non sono ancora stato a Edimburgo, quindi quest'anno la visiterò.",
+   "options": [
+    "didn't be",
+    "am not going",
+    "haven't been",
+    "wasn't"
+   ],
+   "answer": 2,
+   "why": "Yet with an experience not done up to now: present perfect negative, haven't been.",
+   "why_it": "Yet con un'esperienza non ancora fatta fino a ora: present perfect negativo, haven't been."
+  },
+  {
+   "type": "fill",
+   "q": "Happy New Year! I hope you ___ (have) a lovely year.",
+   "q_it": "Buon anno! Spero che tu abbia un anno splendido.",
+   "answers": [
+    "have",
+    "will have"
+   ],
+   "hint": "present simple or will",
+   "why": "After I hope we can use the present simple or will for the future.",
+   "why_it": "Dopo I hope si può usare il present simple o will per il futuro."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order.",
+   "q_it": "Metti le parole in ordine.",
+   "words": [
+    "Thank",
+    "you",
+    "for",
+    "your",
+    "lovely",
+    "card"
+   ],
+   "answers": [
+    "Thank you for your lovely card"
+   ],
+   "why": "Fixed phrase: Thank you for + noun.",
+   "why_it": "Frase fissa: Thank you for + nome."
+  },
+  {
+   "type": "mcq",
+   "q": "Which closing is best for a card to a close friend?",
+   "q_it": "Quale chiusura è la migliore per un biglietto a un caro amico?",
+   "options": [
+    "With love and best wishes,",
+    "Yours faithfully,",
+    "To whom it may concern,",
+    "Dear Sir or Madam,"
+   ],
+   "answer": 0,
+   "why": "The others are formal. With love and best wishes is warm and informal.",
+   "why_it": "Le altre sono formali. With love and best wishes è calda e informale."
+  },
+  {
+   "type": "fill",
+   "q": "If you ___ (come) to Italy this summer, I will show you my city.",
+   "q_it": "Se vieni in Italia quest'estate, ti mostrerò la mia città.",
+   "answers": [
+    "come"
+   ],
+   "hint": "present simple",
+   "why": "If-clause: present simple. Result: will + base verb.",
+   "why_it": "Frase con if: present simple. Risultato: will + forma base."
+  },
+  {
+   "type": "fill",
+   "q": "I like running, ___ I hate running in the rain.",
+   "q_it": "Mi piace correre, ___ odio correre sotto la pioggia.",
+   "answers": [
+    "but"
+   ],
+   "hint": "but / so",
+   "why": "Two ideas in contrast: but.",
+   "why_it": "Due idee in contrasto: but."
+  },
+  {
+   "type": "explain",
+   "title": "Your writing task",
+   "title_it": "Il tuo compito di scrittura",
+   "en": [
+    "Write a card or message for the new year to a friend or a family member, in eight to ten sentences. Include: a greeting and thanks, a wish for the new year, three resolutions (one with going to, one with will, one with if + present simple, will), one sentence about last year (past simple or present perfect), at least two linking words (because, so or but), and a warm closing.",
+    "Write on paper or in your notes app. This app does not correct your text, so read it again with the checklist and check each sentence. If you want, send it to a friend in the class and compare your resolutions.",
+    "Happy New Year!"
+   ],
+   "it": [
+    "Scrivi un biglietto o un messaggio di auguri per l'anno nuovo a un amico o a un familiare, in otto dieci frasi. Includi: un saluto e un ringraziamento, un augurio per l'anno nuovo, tre propositi (uno con going to, uno con will, uno con if + present simple, will), una frase sull'anno scorso (past simple o present perfect), almeno due parole di collegamento (because, so o but) e una chiusura affettuosa.",
+    "Scrivi su carta o nell'app note. L'app non corregge il testo, quindi rileggilo con la checklist e controlla ogni frase. Se vuoi, mandalo a un compagno del corso e confrontate i propositi.",
+    "Buon anno!"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "Happy New Year!",
+   "it": "Buon anno!",
+   "ex": "Happy New Year! I hope it is a great one."
+  },
+  {
+   "id": "c2",
+   "en": "a resolution",
+   "it": "un buon proposito",
+   "ex": "My resolution is to walk more."
+  },
+  {
+   "id": "c3",
+   "en": "to keep a resolution",
+   "it": "mantenere un proposito",
+   "ex": "It is hard to keep a resolution in February."
+  },
+  {
+   "id": "c4",
+   "en": "to give up",
+   "it": "smettere con",
+   "ex": "I am going to give up sweets in January."
+  },
+  {
+   "id": "c5",
+   "en": "to take up",
+   "it": "iniziare (un hobby)",
+   "ex": "She wants to take up yoga."
+  },
+  {
+   "id": "c6",
+   "en": "to stay in touch",
+   "it": "restare in contatto",
+   "ex": "Let's stay in touch this year."
+  },
+  {
+   "id": "c7",
+   "en": "I am going to + verb",
+   "it": "piano già deciso",
+   "ex": "I am going to learn the guitar."
+  },
+  {
+   "id": "c8",
+   "en": "I will + verb",
+   "it": "promessa o decisione",
+   "ex": "I will call you every Sunday, I promise."
+  },
+  {
+   "id": "c9",
+   "en": "If + present simple, will",
+   "it": "first conditional",
+   "ex": "If I save money, I will visit Scotland."
+  },
+  {
+   "id": "c10",
+   "en": "With love and best wishes",
+   "it": "Con affetto e i migliori auguri",
+   "ex": "With love and best wishes, Luca"
+  }
+ ]
+}
