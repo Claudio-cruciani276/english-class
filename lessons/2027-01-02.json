@@ -1,0 +1,363 @@
+{
+ "title": "Weekly check: future, conditionals, used to and mixed tenses",
+ "title_it": "Verifica della settimana: futuro, condizionali, used to e scelta dei tempi",
+ "goal": "Check the week: choose between the present simple for timetables, the first conditional, when and as soon as, used to, the past simple, the present perfect, the past continuous, will and going to, plus articles with places and a short reading.",
+ "goal_it": "Verificare la settimana: scelta tra present simple per gli orari, first conditional, when e as soon as, used to, past simple, present perfect, past continuous, will e going to, più articoli con i luoghi e una breve lettura.",
+ "minutes": 60,
+ "steps": [
+  {
+   "type": "explain",
+   "title": "Weekly check",
+   "title_it": "Verifica della settimana",
+   "en": [
+    "Well done for working all week! This check has 20 points: 16 grammar questions and 4 reading questions. Take your time, answer on your own and read each explanation afterwards.",
+    "The most important part is the choice of tense: present simple for timetables, the first conditional, when and as soon as with the present, used to and the past simple, the present perfect and the past continuous, will and going to. The other questions are on articles with places and be used to."
+   ],
+   "it": [
+    "Bravi per il lavoro di tutta la settimana! Questa verifica vale 20 punti: 16 domande di grammatica e 4 di comprensione. Prendetevi il vostro tempo, rispondete da soli e leggete ogni spiegazione dopo.",
+    "La parte più importante è la scelta del tempo: present simple per gli orari, first conditional, when e as soon as con il presente, used to e past simple, present perfect e past continuous, will e going to. Le altre domande riguardano gli articoli con i luoghi e be used to."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "According to the timetable, the last train ___ at 11.40.",
+   "q_it": "Secondo l'orario, l'ultimo treno ___ alle 23.40.",
+   "options": [
+    "leaves",
+    "will leave",
+    "is going to leave",
+    "has left"
+   ],
+   "answer": 0,
+   "why": "A timetable is a fixed schedule, so we use the present simple for the future. Will and going to are for predictions, decisions and plans; has left is about the past.",
+   "why_it": "Un orario è un programma fisso: present simple per il futuro. Will e going to servono per previsioni, decisioni e piani; has left è passato."
+  },
+  {
+   "type": "fill",
+   "q": "If it ___ (rain) tomorrow, we will stay at home.",
+   "q_it": "Se domani piove, resteremo a casa.",
+   "answers": [
+    "rains"
+   ],
+   "hint": "rain",
+   "why": "First conditional: if + present simple, will + base verb. We never use will after if, so not 'will rain'.",
+   "why_it": "First conditional: if + present simple, will + verbo base. Dopo if non si usa will, quindi non 'will rain'."
+  },
+  {
+   "type": "mcq",
+   "q": "I'll text you as soon as I ___ home.",
+   "q_it": "Ti scrivo appena arrivo a casa.",
+   "options": [
+    "will get",
+    "am getting",
+    "get",
+    "got"
+   ],
+   "answer": 2,
+   "why": "After as soon as we use the present simple for a future action, not will. The action is in the future, so the past simple got is wrong.",
+   "why_it": "Dopo as soon as si usa il present simple per un'azione futura, non will. L'azione è nel futuro, quindi il past simple got è sbagliato."
+  },
+  {
+   "type": "mcq",
+   "q": "When I was a child, we ___ a dog, but he died many years ago.",
+   "q_it": "Quando ero bambino avevamo un cane, ma è morto molti anni fa.",
+   "options": [
+    "use to have",
+    "used to have",
+    "were used to have",
+    "are used to having"
+   ],
+   "answer": 1,
+   "why": "Used to + base verb describes a past state that is not true now. Use to is only for questions and negatives (did you use to...), and be used to + -ing means 'be accustomed to'.",
+   "why_it": "Used to + verbo base indica una situazione passata che ora non c'è più. Use to si usa solo in domande e negative (did you use to...), be used to + -ing significa 'essere abituato a'."
+  },
+  {
+   "type": "fill",
+   "q": "Did you ___ to walk to school when you were ten?",
+   "q_it": "Andavi a scuola a piedi quando avevi dieci anni?",
+   "answers": [
+    "use"
+   ],
+   "hint": "use",
+   "why": "After did we use the base form: did you use to..., not 'did you used to'.",
+   "why_it": "Dopo did si usa la forma base: did you use to..., non 'did you used to'."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ Tom since last March.",
+   "q_it": "Conosco Tom da marzo scorso.",
+   "options": [
+    "know",
+    "knew",
+    "am knowing",
+    "have known"
+   ],
+   "answer": 3,
+   "why": "Since + a starting point needs the present perfect, because the situation started in the past and is still true. Know is a state verb, so no continuous form.",
+   "why_it": "Since + un punto di partenza richiede il present perfect: la situazione è iniziata nel passato ed è ancora vera. Know è un verbo di stato, quindi niente forma continua."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ to Lisbon two years ago.",
+   "q_it": "Siamo andati a Lisbona due anni fa.",
+   "options": [
+    "went",
+    "have been",
+    "have gone",
+    "were going"
+   ],
+   "answer": 0,
+   "why": "'Two years ago' is a finished time, so we use the past simple. The present perfect cannot be used with ago.",
+   "why_it": "'Two years ago' è un tempo finito: past simple. Il present perfect non si usa con ago."
+  },
+  {
+   "type": "fill",
+   "q": "While we ___ (walk) home, it started to rain.",
+   "q_it": "Mentre tornavamo a casa a piedi, ha iniziato a piovere.",
+   "answers": [
+    "were walking"
+   ],
+   "hint": "walk",
+   "why": "An action in progress (walking) was interrupted by a shorter one (it started). The long action is the past continuous, the short one the past simple.",
+   "why_it": "Un'azione in corso (camminare) è stata interrotta da una più breve (ha iniziato a piovere). L'azione lunga è past continuous, quella breve past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "Look at the sky! It ___ snow.",
+   "q_it": "Guarda il cielo! Sta per nevicare.",
+   "options": [
+    "will",
+    "snows",
+    "is going to",
+    "used to"
+   ],
+   "answer": 2,
+   "why": "We can see clouds now, so we use going to for a prediction based on evidence. Will is for opinions without evidence; used to is about the past.",
+   "why_it": "Vediamo le nuvole adesso: going to per una previsione basata su prove. Will è per opinioni senza prove; used to è passato."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order: a first conditional sentence.",
+   "q_it": "Metti le parole in ordine: una frase del first conditional.",
+   "words": [
+    "If",
+    "you",
+    "study",
+    "hard,",
+    "you",
+    "will",
+    "pass",
+    "the",
+    "exam."
+   ],
+   "answers": [
+    "If you study hard, you will pass the exam.",
+    "If you study hard, you'll pass the exam.",
+    "If you study hard you will pass the exam.",
+    "If you study hard you'll pass the exam."
+   ],
+   "why": "First conditional: if + present simple, then will + base verb in the result part.",
+   "why_it": "First conditional: if + present simple, poi will + verbo base nella parte del risultato."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "q_it": "Quale frase NON è corretta?",
+   "options": [
+    "I will wait here until you finish.",
+    "Unless you hurry, you will miss the bus.",
+    "If it rains, I will take an umbrella.",
+    "I will call you when I will arrive."
+   ],
+   "answer": 3,
+   "why": "After when, until, unless and if we use the present simple for the future. 'When I will arrive' is the mistake; it should be 'when I arrive'.",
+   "why_it": "Dopo when, until, unless e if si usa il present simple per il futuro. L'errore è 'when I will arrive': deve essere 'when I arrive'."
+  },
+  {
+   "type": "fill",
+   "q": "I'll have a shower before I ___ (go) to bed.",
+   "q_it": "Mi faccio una doccia prima di andare a letto.",
+   "answers": [
+    "go"
+   ],
+   "hint": "go",
+   "why": "After before we use the present simple for a future action, not will go.",
+   "why_it": "Dopo before si usa il present simple per un'azione futura, non will go."
+  },
+  {
+   "type": "fill",
+   "q": "I am used to ___ (get) up early now, but it was hard at first.",
+   "q_it": "Adesso sono abituato ad alzarmi presto, ma all'inizio era dura.",
+   "answers": [
+    "getting"
+   ],
+   "hint": "get",
+   "why": "Be used to is followed by the -ing form: it means 'to be accustomed to'. It is different from used to + base verb.",
+   "why_it": "Be used to è seguito dalla forma -ing: significa 'essere abituato a'. È diverso da used to + verbo base."
+  },
+  {
+   "type": "mcq",
+   "q": "My uncle is ill. He is in ___ hospital.",
+   "q_it": "Mio zio è malato. È in ospedale.",
+   "options": [
+    "the",
+    "(no article)",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "why": "We say 'in hospital' with no article when we mean a patient. 'The hospital' is the building, for example when you visit someone.",
+   "why_it": "Si dice 'in hospital' senza articolo per un paziente. 'The hospital' è l'edificio, per esempio quando vai a trovare qualcuno."
+  },
+  {
+   "type": "mcq",
+   "q": "Anna is a student. Which sentence is correct?",
+   "q_it": "Anna è una studentessa. Quale frase è corretta?",
+   "options": [
+    "Anna goes to the school by bike.",
+    "Anna goes at school by bike.",
+    "Anna goes the school by bike.",
+    "Anna goes to school by bike."
+   ],
+   "answer": 3,
+   "why": "When we talk about the normal purpose of a place (studying), we say 'to school' without the. 'To the school' would mean a visit to the building.",
+   "why_it": "Quando parliamo dello scopo normale di un luogo (studiare) si dice 'to school' senza the. 'To the school' indica una visita all'edificio."
+  },
+  {
+   "type": "fill",
+   "q": "Let's go to ___ cinema tonight.",
+   "q_it": "Andiamo al cinema stasera.",
+   "answers": [
+    "the"
+   ],
+   "hint": "the",
+   "why": "We say 'the cinema' (and the theatre, the bank, the post office) for places in a town that we use. Home, bed, school and work are different.",
+   "why_it": "Si dice 'the cinema' (e the theatre, the bank, the post office) per i luoghi della città che usiamo. Home, bed, school e work sono diversi."
+  },
+  {
+   "type": "explain",
+   "title": "Read this message",
+   "title_it": "Leggi questo messaggio",
+   "en": [
+    "Hi Ben, happy New Year! Thanks for your message. We had a quiet New Year's Eve in the end. We were going to go to a party at Lucy's flat, but Dad got a cold, so we stayed at home instead. I cooked pasta while Mum and Dad watched an old film. At midnight we watched the fireworks on TV, which was nice, although I used to prefer going out when I was younger.",
+    "This year I'm going to start running. If the weather is good, I'll join the park group on Saturday mornings. I have never run more than two kilometres, so I'm not sure I can do it. Unless you have other plans, why don't you come with me? I'll call you as soon as I know the time. Grace"
+   ],
+   "it": [
+    "Ciao Ben, buon anno! Grazie per il messaggio. Alla fine abbiamo passato un Capodanno tranquillo. Dovevamo andare a una festa a casa di Lucy, ma papà si è preso il raffreddore, così siamo rimasti a casa. Io ho cucinato la pasta mentre mamma e papà guardavano un vecchio film. A mezzanotte abbiamo guardato i fuochi d'artificio in TV, ed è stato bello, anche se da giovane preferivo uscire.",
+    "Quest'anno comincerò a correre. Se il tempo è bello, mi unirò al gruppo del parco il sabato mattina. Non ho mai corso più di due chilometri, quindi non sono sicura di farcela. A meno che tu non abbia altri programmi, perché non vieni con me? Ti chiamo appena so l'orario. Grace"
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why did Grace not go to Lucy's party?",
+   "q_it": "Perché Grace non è andata alla festa di Lucy?",
+   "options": [
+    "Lucy cancelled the party because of the cold weather.",
+    "Grace preferred a quiet evening to a party.",
+    "The family changed their plan when her father was not well.",
+    "Grace had to cook dinner for her parents."
+   ],
+   "answer": 2,
+   "why": "She says they were going to go, but Dad got a cold, so they stayed at home. The party was not cancelled, and she does not say she preferred staying in.",
+   "why_it": "Dice che volevano andare, ma papà ha preso il raffreddore e sono rimasti a casa. La festa non è stata annullata e non dice di preferire restare a casa."
+  },
+  {
+   "type": "mcq",
+   "q": "What does 'I used to prefer going out' suggest about Grace now?",
+   "q_it": "Che cosa suggerisce 'I used to prefer going out' su Grace adesso?",
+   "options": [
+    "She likes going out less than she did before.",
+    "She never goes out at all.",
+    "She still prefers going out to staying at home.",
+    "She is used to going out every weekend."
+   ],
+   "answer": 0,
+   "why": "Used to talks about a past state that has changed, so today her preference is different. It does not say she never goes out, and be used to would mean something else.",
+   "why_it": "Used to indica una situazione passata che è cambiata: oggi la sua preferenza è diversa. Non dice che non esce mai, e be used to avrebbe un altro significato."
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement is NOT true?",
+   "q_it": "Quale affermazione NON è vera?",
+   "options": [
+    "Grace cooked pasta at home.",
+    "The family watched the fireworks on television.",
+    "Grace's parents watched a film.",
+    "Grace went to Lucy's party for a short time."
+   ],
+   "answer": 3,
+   "why": "Grace stayed at home all evening, so she did not go to the party at all. The other three things are in the message.",
+   "why_it": "Grace è rimasta a casa tutta la sera, quindi non è andata alla festa. Le altre tre cose sono nel messaggio."
+  },
+  {
+   "type": "mcq",
+   "q": "Why is Grace not sure about the running group?",
+   "q_it": "Perché Grace non è sicura del gruppo di corsa?",
+   "options": [
+    "The weather forecast is bad.",
+    "She has never run a long distance.",
+    "She has other plans on Saturday.",
+    "Ben does not want to come with her."
+   ],
+   "answer": 1,
+   "why": "She writes 'I have never run more than two kilometres, so I'm not sure I can do it'. The weather is only a condition (if it is good), and she invites Ben, so his answer is not known yet.",
+   "why_it": "Scrive 'I have never run more than two kilometres, so I'm not sure I can do it'. Il tempo è solo una condizione (se è bello) e invita Ben: la sua risposta non è ancora nota."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "en": "present simple for timetables",
+   "it": "present simple per gli orari",
+   "ex": "The last train leaves at 11.40."
+  },
+  {
+   "id": "c2",
+   "en": "if + present, will + verb",
+   "it": "first conditional",
+   "ex": "If it rains, we will stay in."
+  },
+  {
+   "id": "c3",
+   "en": "as soon as / when / before + present",
+   "it": "tempo futuro dopo queste parole: present simple",
+   "ex": "I'll call you as soon as I arrive."
+  },
+  {
+   "id": "c4",
+   "en": "unless = if ... not",
+   "it": "a meno che",
+   "ex": "Unless you hurry, you will miss it."
+  },
+  {
+   "id": "c5",
+   "en": "used to + base verb",
+   "it": "abitudine o stato passato che non c'è più",
+   "ex": "I used to have long hair."
+  },
+  {
+   "id": "c6",
+   "en": "did you use to...?",
+   "it": "domanda e negativa con used to: use senza -d",
+   "ex": "Did you use to play football?"
+  },
+  {
+   "id": "c7",
+   "en": "be used to + -ing",
+   "it": "essere abituato a",
+   "ex": "I am used to getting up early."
+  },
+  {
+   "id": "c8",
+   "en": "in hospital / at school / at home / go to bed",
+   "it": "niente articolo",
+   "ex": "He is in hospital."
+  },
+  {
+   "id": "c9",
+   "en": "the cinema / the bank / the post office",
+   "it": "luoghi della città: the",
+   "ex": "Let's go to the cinema."
+  }
+ ]
+}
